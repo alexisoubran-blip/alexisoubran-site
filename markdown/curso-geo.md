@@ -58,43 +58,25 @@ La solución
 
 Es el mismo proceso que aplicamos en Minimalist: identificar qué le preguntan a la IA tus clientes, estar en las fuentes que consulta, tener un sitio que entiende y medir el avance frente a tu competencia. Lo implementas sobre tu propia empresa, en vivo y con tareas revisadas.
 
-### Hay cursos gratis que explican qué es GEO. Este es para implementarlo.
+### Lo que vas a encontrar en otros cursos, y lo que haces aquí.
 
-Cursos gratis o grabados
+En otros cursosAquí
 
-### Teoría y técnica del sitio
+Te explican qué es GEO, con glosario y teoría.Lo implementas sobre tu empresa y sales con 6 entregables listos para operar.
 
-- Qué es GEO y en qué se diferencia del SEO
+Te prometen aparecer en ChatGPT en 30 días.Nadie puede garantizar que la IA te recomiende. Aprendes lo que sí se puede mover y medir.
 
-- Ajustes técnicos a tu web
+GEO es optimizar tu sitio y escribir más blog.GEO es reputación fuera de tu sitio: rankings, directorios, medios y reseñas.
 
-- Sin caso medido ni presupuesto real
+Casos ajenos y capturas genéricas.Mi propia agencia como caso, medida frente a su competencia: de #2 a #1.
 
-- Lo ves solo, a tu ritmo
+“Depende”, cuando preguntas cuánto cuesta.Costos reales de cada ranking, directorio y guest post.
 
-Programas de escuela de negocios
+Contenido pensado para Estados Unidos.Hecho para empresas de servicios B2B en México y LATAM.
 
-### Académico y largo
+Grabado para verlo solo, o programas académicos de varios meses.En vivo, 4 semanas, con tareas revisadas en cada sesión.
 
-- Varios meses de duración
-
-- Enfoque conceptual y certificado de la institución
-
-- Inversión de miles de euros
-
-- Pocas cifras de casos reales
-
-Que la IA te recomiende
-
-### Implementación con datos reales
-
-- Reputación fuera de tu sitio: rankings, directorios, guest posts y reseñas con costos reales
-
-- Caso medido frente a competencia (#2 → #1)
-
-- En vivo, 4 semanas, con tareas revisadas
-
-- Pensado para servicios B2B en México y LATAM
+“El SEO murió.”GEO complementa al SEO; no lo reemplaza.
 
 Temario · 6 módulos · 4 semanas
 

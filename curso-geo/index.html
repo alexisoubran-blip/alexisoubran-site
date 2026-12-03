@@ -294,6 +294,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .cg-cost strong{font-size:22px}
 .cg-window{margin-top:22px;max-width:760px;color:var(--text-dim,#b8b8b8);font-size:16px;line-height:1.65}
 .cg-why-h{margin:34px 0 0;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em}
+.cg-vs{margin-top:26px;border:1px solid rgba(255,255,255,.1);border-radius:22px;overflow:hidden;background:rgba(255,255,255,.02)}
+.cg-vs-row{display:grid;grid-template-columns:1fr 1fr}
+.cg-vs-row+.cg-vs-row{border-top:1px solid rgba(255,255,255,.08)}
+.cg-vs-row>span{padding:16px 22px;font-size:15.5px;line-height:1.55}
+.cg-vs-them{color:#9aa6ad}
+.cg-vs-us{color:#f3f0eb;background:linear-gradient(90deg,rgba(22,180,236,.10),rgba(22,180,236,.03));border-left:1px solid rgba(22,180,236,.35);position:relative;padding-left:46px!important}
+.cg-vs-us::before{content:"✓";position:absolute;left:22px;top:16px;color:#16b4ec;font-weight:700}
+.cg-vs-head>span{padding:12px 22px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#9aa6ad}
+.cg-vs-head>span:last-child{color:#16b4ec;background:rgba(22,180,236,.08);border-left:1px solid rgba(22,180,236,.35)}
+@media(max-width:700px){
+  .cg-vs-head{display:none}
+  .cg-vs-row{grid-template-columns:1fr}
+  .cg-vs-row>span::after{content:none}
+  .cg-vs-them{padding-bottom:8px!important}
+  .cg-vs-them::before{content:attr(data-label);display:block;font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#7d8a92;margin-bottom:4px}
+  .cg-vs-us{border-left:0;border-top:1px dashed rgba(22,180,236,.3)}
+}
+
 .cg-steps-h{margin:40px 0 0;font-size:clamp(20px,2.2vw,26px);letter-spacing:-.02em}
 .cg-steps--4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:900px){.cg-steps--4{grid-template-columns:1fr 1fr}}
@@ -386,23 +404,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <span class="kicker">La solución</span>
     <h2>Un método de 4 semanas para que la IA te encuentre, te entienda y te recomiende.</h2>
     <p class="lead">Es el mismo proceso que aplicamos en Minimalist: identificar qué le preguntan a la IA tus clientes, estar en las fuentes que consulta, tener un sitio que entiende y medir el avance frente a tu competencia. Lo implementas sobre tu propia empresa, en vivo y con tareas revisadas.</p>
-    <h3 class="cg-why-h">Hay cursos gratis que explican qué es GEO. Este es para implementarlo.</h3>
-    <div class="cg-compare">
-      <div>
-        <div class="eyebrow">Cursos gratis o grabados</div>
-        <h3>Teoría y técnica del sitio</h3>
-        <ul><li>Qué es GEO y en qué se diferencia del SEO</li><li>Ajustes técnicos a tu web</li><li>Sin caso medido ni presupuesto real</li><li>Lo ves solo, a tu ritmo</li></ul>
-      </div>
-      <div>
-        <div class="eyebrow">Programas de escuela de negocios</div>
-        <h3>Académico y largo</h3>
-        <ul><li>Varios meses de duración</li><li>Enfoque conceptual y certificado de la institución</li><li>Inversión de miles de euros</li><li>Pocas cifras de casos reales</li></ul>
-      </div>
-      <div class="cg-us">
-        <div class="eyebrow" style="color:#16b4ec">Que la IA te recomiende</div>
-        <h3>Implementación con datos reales</h3>
-        <ul><li>Reputación fuera de tu sitio: rankings, directorios, guest posts y reseñas con costos reales</li><li>Caso medido frente a competencia (#2 → #1)</li><li>En vivo, 4 semanas, con tareas revisadas</li><li>Pensado para servicios B2B en México y LATAM</li></ul>
-      </div>
+    <h3 class="cg-why-h">Lo que vas a encontrar en otros cursos, y lo que haces aquí.</h3>
+    <div class="cg-vs" role="table" aria-label="Diferencias entre otros cursos de GEO y este curso">
+      <div class="cg-vs-row cg-vs-head" role="row"><span role="columnheader">En otros cursos</span><span role="columnheader">Aquí</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">Te explican qué es GEO, con glosario y teoría.</span><span class="cg-vs-us" role="cell" data-label="Aquí">Lo implementas sobre tu empresa y sales con 6 entregables listos para operar.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">Te prometen aparecer en ChatGPT en 30 días.</span><span class="cg-vs-us" role="cell" data-label="Aquí">Nadie puede garantizar que la IA te recomiende. Aprendes lo que sí se puede mover y medir.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">GEO es optimizar tu sitio y escribir más blog.</span><span class="cg-vs-us" role="cell" data-label="Aquí">GEO es reputación fuera de tu sitio: rankings, directorios, medios y reseñas.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">Casos ajenos y capturas genéricas.</span><span class="cg-vs-us" role="cell" data-label="Aquí">Mi propia agencia como caso, medida frente a su competencia: de #2 a #1.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">“Depende”, cuando preguntas cuánto cuesta.</span><span class="cg-vs-us" role="cell" data-label="Aquí">Costos reales de cada ranking, directorio y guest post.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">Contenido pensado para Estados Unidos.</span><span class="cg-vs-us" role="cell" data-label="Aquí">Hecho para empresas de servicios B2B en México y LATAM.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">Grabado para verlo solo, o programas académicos de varios meses.</span><span class="cg-vs-us" role="cell" data-label="Aquí">En vivo, 4 semanas, con tareas revisadas en cada sesión.</span></div>
+      <div class="cg-vs-row" role="row"><span class="cg-vs-them" role="cell" data-label="En otros cursos">“El SEO murió.”</span><span class="cg-vs-us" role="cell" data-label="Aquí">GEO complementa al SEO; no lo reemplaza.</span></div>
     </div>
   </div>
 </section>
