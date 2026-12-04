@@ -145,3 +145,6 @@ h3{font-family:var(--head);text-transform:none;letter-spacing:0;font-weight:500}
 .exercise .scorer input[type=range]{accent-color:var(--g-blue)}
 .exercise .scorer .total strong{color:var(--g-blue);font-family:var(--head);font-weight:500}
 .dark .exercise .btn:not(.primary){color:var(--g-blue)}
+.bar .gp-badge{height:46px;width:auto;border-radius:4px}
+.prof .gp-card{width:110px;height:auto;margin:14px auto 0;border-radius:6px}
+@media (max-width:760px){.bar .gp-badge{display:none}}

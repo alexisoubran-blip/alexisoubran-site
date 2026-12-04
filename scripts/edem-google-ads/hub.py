@@ -12,7 +12,7 @@ HERO = r'''
   <div class="cover-grid">
     <div>
       <div class="logos"><img class="edem" src="/edem/img/edem-logo-dark.png" alt="EDEM Escuela de Mercadotecnia"><span class="sep"></span><img class="mini" src="/edem/img/minimalist-logo-white.webp" alt="Minimalist"></div>
-      <span class="pill">Programa Directivo · 3 semanas · 12 horas · online</span>
+      <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><span class="pill">Programa Directivo · 3 semanas · 12 horas · online</span><img src="/edem/img/google-premier-partner-2026.png" alt="Google Partner Premier 2026" style="height:64px;width:auto"></div>
       <h1 style="margin-top:24px">Dominio estratégico en <em>Google Ads &amp; Analytics</em></h1>
       <p class="lead">Estructura, puja, audiencias, datos, conversión, automatización e integraciones, enseñado por Alexis Soubran y Marlon Vazquez, de Minimalist, Google Premier Partner.</p>
       <div class="row" style="margin-top:26px"><a class="btn primary" href="/edem/google-ads/sesion-1/">Empezar en la sesión 1</a></div>

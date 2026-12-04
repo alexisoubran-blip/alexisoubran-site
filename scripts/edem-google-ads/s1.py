@@ -43,7 +43,7 @@ BODY = r'''
   <h2>Aprendes con un <em>Google Premier Partner</em></h2>
   <div class="grid g3">
     <div class="card"><span class="k">Google Partner</span><h3>Agencias certificadas</h3><p>Google reconoce a las agencias que cumplen requisitos de desempeño de sus clientes, inversión administrada y certificación de su equipo.</p></div>
-    <div class="card hl"><span class="k">Premier Partner</span><h3>El nivel más alto</h3><p>Según Google, se otorga cada año al 3% superior de las empresas participantes del programa en cada país. Minimalist tiene esta insignia.</p></div>
+    <div class="card hl"><img src="/edem/img/google-premier-partner-2026.png" alt="Google Partner Premier 2026" style="width:110px;border-radius:8px"><span class="k">Premier Partner</span><h3>El nivel más alto</h3><p>Según Google, se otorga cada año al 3% superior de las empresas participantes del programa en cada país. Minimalist tiene esta insignia.</p></div>
     <div class="card"><span class="k">Lo que significa para ti</span><h3>Práctica, no teoría</h3><p>Todo lo que verán aquí lo aplicamos todos los días en cuentas reales de marcas en México y LATAM.</p></div>
   </div>
   <p class="note">Preséntate y presenta a Minimalist en 2 minutos (Marlon da la sesión 2): Premier Partner de Google, Meta Business Partner y TikTok Marketing Partner. Pide a cada participante su rol y si hoy administra una cuenta de Google Ads.</p>

@@ -48,7 +48,7 @@ def bar(crumb, deck=True):
     return f"""{prog}<nav class="bar" aria-label="Navegación">
   <a class="home" href="/edem/google-ads/"><img src="/edem/img/edem-logo-dark.png" alt="EDEM Escuela de Mercadotecnia" width="96" height="30"><span class="x">×</span><img class="mlogo" src="/edem/img/minimalist-logo-white.webp" alt="Minimalist" width="66" height="15"></a>
   <span class="crumb">{crumb}</span>
-  <span class="gp">{G_ICON}Premier Partner</span>
+  <img class="gp-badge" src="/edem/img/google-premier-partner-2026.png" alt="Google Partner Premier 2026" width="54" height="50">
   {extra}
 </nav>
 """
@@ -75,7 +75,7 @@ PROFS = {
       <strong>Alexis Soubran</strong>
       <span>CEO &amp; Partner · Minimalist</span>
       <small>Fractional CMO · autor de <i>Oops, I Bought It</i> · profesor en EDEM y Colectivo 23</small>
-      <div class="gpbadge">{G_ICON}Minimalist · Google Premier Partner</div>
+      <img class="gp-card" src="/edem/img/google-premier-partner-2026.png" alt="Google Partner Premier 2026" width="120" height="112">
       <small style="margin-top:14px;color:#202124;font-weight:500">{date}</small>
     </div>''',
  'marlon': '''<div class="prof">
@@ -83,7 +83,7 @@ PROFS = {
       <strong>Marlon Vazquez</strong>
       <span>Director de Performance Marketing · Minimalist</span>
       <small>9 años en campañas de alto rendimiento · conferencista en Merca2.0</small>
-      <div class="gpbadge">{G_ICON}Minimalist · Google Premier Partner</div>
+      <img class="gp-card" src="/edem/img/google-premier-partner-2026.png" alt="Google Partner Premier 2026" width="120" height="112">
       <small style="margin-top:14px;color:#202124;font-weight:500">{date}</small>
     </div>''',
 }
