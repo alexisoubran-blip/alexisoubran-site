@@ -52,7 +52,7 @@
     var a=f(cr),b=f(cr2);var eq=margen>0?1/margen:0;
     set(rc,'clics',nf.format(clics));set(rc,'eq',eq?eq.toFixed(2)+'×':'—');
     ['a','b'].forEach(function(s){var r=s==='a'?a:b;set(rc,s+'conv',nf.format(r.conv));set(rc,s+'roas',r.roas.toFixed(2)+'×');set(rc,s+'cpa',r.conv?mx.format(r.cpa):'—');
-      set(rc,s+'util','<span style="color:'+(r.util>=0?'#188038':'#d93025')+'">'+mx.format(r.util)+'</span>');});
+      set(rc,s+'util','<b style="color:'+(s==='b'?'#fff':(r.util>=0?'#188038':'#d93025'))+'">'+mx.format(r.util)+'</b>');});
     saveC();};rc.querySelectorAll('input').forEach(function(i){i.addEventListener('input',runC);});runC();}
 
   /* Rúbrica del proyecto final (S3) */

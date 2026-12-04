@@ -138,3 +138,10 @@ h3{font-family:var(--head);text-transform:none;letter-spacing:0;font-weight:500}
 .kpi.main{background:var(--g-blue);border-color:var(--g-blue)}
 .kpi.main > span,.kpi.main strong{color:#fff}
 .kpi small{display:block;color:var(--g-gray);font-size:13px;margin-top:4px}
+.exercise .scorer .crit{border-bottom-color:var(--g-line)}
+.exercise .scorer .crit b{color:var(--g-ink);font-family:var(--head);text-transform:none}
+.exercise .scorer .crit span{color:var(--g-gray)}
+.exercise .scorer output{color:var(--g-ink);font-family:var(--head);font-weight:500}
+.exercise .scorer input[type=range]{accent-color:var(--g-blue)}
+.exercise .scorer .total strong{color:var(--g-blue);font-family:var(--head);font-weight:500}
+.dark .exercise .btn:not(.primary){color:var(--g-blue)}

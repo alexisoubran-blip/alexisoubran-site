@@ -67,20 +67,19 @@
     /* S2 · Embudo GA4 */
     embudo:function(){
       var rows=[['session_start','Sesiones',100],['view_item','Vio producto',58],['add_to_cart','Agregó al carrito',21],['begin_checkout','Inició pago',11],['purchase','Compró',4.2]],o='';
-      rows.forEach(function(r,i){var w=620*r[2]/100,x=330+(620-w)/2,y=10+i*62;o+='<rect class="grow" style="transition-delay:'+(i*.12)+'s;transform-origin:center" x="'+x+'" y="'+y+'" width="'+w+'" height="48" rx="8" fill="'+COL[i%4]+'"/>'+t(300,y+22,r[1],'t-strong','end',16)+t(300,y+40,r[0],'','end',12)+t(640,y+31,r[2]+'%','t-strong','middle',15,'#fff');
+      rows.forEach(function(r,i){var w=620*r[2]/100,x=330+(620-w)/2,y=10+i*62;o+='<rect class="grow" style="transition-delay:'+(i*.12)+'s;transform-origin:center" x="'+x+'" y="'+y+'" width="'+w+'" height="48" rx="8" fill="'+COL[i%4]+'"/>'+t(300,y+22,r[1],'t-strong','end',16)+t(300,y+40,r[0],'','end',12)+(w>90?t(640,y+31,r[2]+'%','t-strong','middle',15,'#fff'):t(x+w+12,y+31,r[2]+'%','t-strong','start',15));
         if(i){var drop=Math.round((1-r[2]/rows[i-1][2])*100);o+=t(960,y+30,'−'+drop+'%','','end',13);}});
       return svg(1000,330,o,'Embudo de compra con eventos de GA4')+'<p class="cap">Cifras ilustrativas. El paso con la caída más grande es la primera hipótesis de optimización.</p>';
     },
     /* S2 · Atribución */
     atribucion:function(){
-      var tp=[['YouTube','Demand Gen'],['Búsqueda','genérica'],['Display','remarketing'],['Búsqueda','marca']],o='';
-      tp.forEach(function(p,i){var x=80+i*230;o+=box(x,20,180,60,COL[i],p[0],p[1],i*.1);if(i<3)o+='<path class="draw" style="stroke:var(--fg);fill:none" stroke-width="2" d="M'+(x+182)+' 50 L'+(x+228)+' 50"/>';});
-      o+=t(980,56,'Venta','t-strong','end',16);
+      var tp=[['YouTube','Demand Gen'],['Búsqueda','genérica'],['Display','remarketing'],['Búsqueda','marca']],o='',X=function(i){return 200+i*190;};
+      tp.forEach(function(p,i){var x=X(i);o+=box(x,20,160,60,COL[i],p[0],p[1],i*.1);o+='<path class="draw" style="stroke:var(--fg);fill:none" stroke-width="2" d="M'+(x+162)+' 50 L'+(x+188)+' 50"/>';});
+      o+=t(X(4),56,'Venta','t-strong','start',17);
       var models=[['Último clic',[0,0,0,100]],['Basado en datos',[20,35,15,30]]];
-      models.forEach(function(m,j){var y=130+j*90;o+=t(70,y+30,m[0],'t-strong','end',14).replace('x="70"','x="70"');
-        m[1].forEach(function(v,i){var x=80+i*230,h=60*v/100;o+='<rect class="growy" style="transition-delay:'+(.3+i*.08)+'s" x="'+(x+50)+'" y="'+(y+60-h)+'" width="80" height="'+Math.max(h,1)+'" rx="4" fill="'+COL[i]+'"/>'+t(x+90,y+76,v+'%','t-strong','middle',13);});});
-      o='<g transform="translate(70,0)">'+o+'</g>';
-      return svg(1100,330,o,'Crédito de conversión según modelo de atribución')+'<p class="cap">Repartos ilustrativos. El modelo basado en datos es el predeterminado en Google Ads y GA4.</p>';
+      models.forEach(function(m,j){var y=120+j*120;o+=t(180,y+50,m[0],'t-strong','end',15);
+        m[1].forEach(function(v,i){var x=X(i),h=80*v/100;o+='<rect class="growy" style="transition-delay:'+(.3+i*.08)+'s" x="'+(x+40)+'" y="'+(y+80-h)+'" width="80" height="'+Math.max(h,2)+'" rx="4" fill="'+COL[i]+'"/>'+t(x+80,y+100,v+'%','t-strong','middle',14);});});
+      return svg(1000,360,o,'Crédito de conversión según modelo de atribución')+'<p class="cap">Repartos ilustrativos. El modelo basado en datos es el predeterminado en Google Ads y GA4.</p>';
     },
     /* S2 · Impacto de CRO */
     cro:function(){
@@ -108,7 +107,7 @@
     },
     /* S3 · Integraciones */
     integraciones:function(){
-      var cx=500,cy=200,o='',it=[['GA4','eventos clave y audiencias',B],['Tag Manager','etiquetas y conversiones mejoradas',R],['Merchant Center','catálogo para Shopping y PMax',Y],['CRM','conversiones offline',G],['Looker Studio','tableros',B],['BigQuery','datos crudos de GA4',R],['Search Console','orgánico + pagado',Y],['YouTube','audiencias y video',G]];
+      var cx=500,cy=200,o='',it=[['GA4','eventos clave y audiencias',B],['Tag Manager','etiquetas y conversiones',R],['Merchant Center','catálogo · Shopping y PMax',Y],['CRM','conversiones offline',G],['Looker Studio','tableros',B],['BigQuery','datos crudos de GA4',R],['Search Console','orgánico + pagado',Y],['YouTube','audiencias y video',G]];
       it.forEach(function(s,i){var a=-Math.PI/2+i*2*Math.PI/it.length,x=cx+Math.cos(a)*350,y=cy+Math.sin(a)*155;o+='<line class="draw" style="stroke:'+s[2]+'" stroke-width="2" x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'"/>';o+=box(x-95,y-27,190,54,s[2],s[0],s[1],.2+i*.06);});
       o+='<g class="pop"><circle cx="'+cx+'" cy="'+cy+'" r="70" fill="#1a73e8"/>'+t(cx,cy-2,'Google','t-strong','middle',18,'#fff')+t(cx,cy+20,'Ads','t-strong','middle',18,'#fff')+'</g>';
       return svg(1000,410,o,'Integraciones de Google Ads');
