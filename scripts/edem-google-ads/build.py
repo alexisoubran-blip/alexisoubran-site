@@ -53,7 +53,7 @@ def bar(crumb, deck=True):
 </nav>
 """
 
-def cover(n, date, title, lead, chips):
+def cover(n, date, title, lead, chips, prof='alexis'):
     ch = ''.join(f'<span>{c}</span>' for c in chips)
     return f"""<section class="slide light" id="inicio">
   <div class="cover-grid">
@@ -64,17 +64,29 @@ def cover(n, date, title, lead, chips):
       <p class="lead">{lead}</p>
       <div class="chips">{ch}</div>
     </div>
-    <div class="prof">
+    {PROFS[prof].format(G_ICON=G_ICON, date=date)}
+  </div>
+</section>
+"""
+
+PROFS = {
+ 'alexis': '''<div class="prof">
+      <div class="ph"><img src="/assets/photos/portrait-studio-640.webp" alt="Alexis Soubran" width="640" height="640"></div>
+      <strong>Alexis Soubran</strong>
+      <span>CEO &amp; Partner · Minimalist</span>
+      <small>Fractional CMO · autor de <i>Oops, I Bought It</i> · profesor en EDEM y Colectivo 23</small>
+      <div class="gpbadge">{G_ICON}Minimalist · Google Premier Partner</div>
+      <small style="margin-top:14px;color:#202124;font-weight:500">{date}</small>
+    </div>''',
+ 'marlon': '''<div class="prof">
       <div class="ph"><span class="mono">MV</span></div>
       <strong>Marlon Vazquez</strong>
       <span>Director de Performance Marketing · Minimalist</span>
       <small>9 años en campañas de alto rendimiento · conferencista en Merca2.0</small>
       <div class="gpbadge">{G_ICON}Minimalist · Google Premier Partner</div>
       <small style="margin-top:14px;color:#202124;font-weight:500">{date}</small>
-    </div>
-  </div>
-</section>
-"""
+    </div>''',
+}
 
 def foot_scripts(extra=''):
     return f"""

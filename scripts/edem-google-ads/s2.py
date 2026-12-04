@@ -5,7 +5,7 @@ def build(head, bar, cover, foot, code, write):
     h += '<main>\n' + cover(2, 'Viernes 11 dic 2026 · 9:00 – 13:00',
         'Pujar mejor empieza por <em>medir mejor</em>.',
         'Estrategias de puja avanzadas y ajustes de rendimiento, cómo leer los datos para decidir, y cómo convertir más del tráfico que ya pagas.',
-        ['Smart Bidding', 'Valor de conversión', 'Experimentos', 'GA4', 'Atribución', 'CRO', 'Embudos'])
+        ['Smart Bidding', 'Valor de conversión', 'Experimentos', 'GA4', 'Atribución', 'CRO', 'Embudos'], prof='marlon')
     h += BODY + '</main>\n'
     h += foot()
     write('sesion-2/index.html', h)

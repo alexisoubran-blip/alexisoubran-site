@@ -1,6 +1,6 @@
 def build(head, bar, cover, foot, code, write):
     h = head('Sesión 1 · Estructura, oferta, audiencias y anuncios · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
-             'Sesión 1 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estructura de campañas, estrategias de oferta y presupuesto, segmentación de audiencias, anuncios dinámicos y recursos. Imparte Minimalist, Google Premier Partner.')
+             'Sesión 1 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estructura de campañas, estrategias de oferta y presupuesto, segmentación de audiencias, anuncios dinámicos y recursos. Imparte Alexis Soubran (Minimalist, Google Premier Partner).')
     h += bar('Sesión 1 · Estructura y estrategia')
     h += '<main>\n' + cover(1, 'Viernes 4 dic 2026 · 9:00 – 13:00',
         'Una cuenta que la <em>IA de Google</em> puede hacer crecer.',
@@ -46,7 +46,7 @@ BODY = r'''
     <div class="card hl"><span class="k">Premier Partner</span><h3>El nivel más alto</h3><p>Según Google, se otorga cada año al 3% superior de las empresas participantes del programa en cada país. Minimalist tiene esta insignia.</p></div>
     <div class="card"><span class="k">Lo que significa para ti</span><h3>Práctica, no teoría</h3><p>Todo lo que verán aquí lo aplicamos todos los días en cuentas reales de marcas en México y LATAM.</p></div>
   </div>
-  <p class="note">Presenta a Minimalist en 2 minutos: Premier Partner de Google, Meta Business Partner y TikTok Marketing Partner. Pide a cada participante su rol y si hoy administra una cuenta de Google Ads.</p>
+  <p class="note">Preséntate y presenta a Minimalist en 2 minutos (Marlon da la sesión 2): Premier Partner de Google, Meta Business Partner y TikTok Marketing Partner. Pide a cada participante su rol y si hoy administra una cuenta de Google Ads.</p>
 </section>
 
 <section class="slide light" id="como">

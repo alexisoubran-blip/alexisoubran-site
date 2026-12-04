@@ -1,6 +1,6 @@
 def build(head, bar, cover, foot, code, write):
     h = head('Sesión 3 · Retargeting, automatización e integraciones · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
-             'Sesión 3 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: retargeting y estrategias post-click, automatización con scripts y reglas, herramientas avanzadas e integraciones. Imparte Minimalist, Google Premier Partner.')
+             'Sesión 3 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: retargeting y estrategias post-click, automatización con scripts y reglas, herramientas avanzadas e integraciones. Imparte Alexis Soubran (Minimalist, Google Premier Partner).')
     h += bar('Sesión 3 · Post-click, automatización e integraciones')
     body = BODY.replace('{{SCRIPT}}', code('Secuencia de comandos · alerta de gasto sin conversiones', SCRIPT)) \
                .replace('{{GCLID}}', code('Tu sitio · guardar el gclid en el formulario', GCLID))
