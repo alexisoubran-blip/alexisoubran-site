@@ -188,7 +188,7 @@
     var cd=card('','▲ Vercel · mi-landing','Esperando cambios'); wrap.appendChild(cd);
     var badge=cd.querySelector('.sc-badge'), list=h('div','sc-checks'); cd.appendChild(list);
     var prog=h('i','sc-prog','<em></em>'); cd.appendChild(prog); var live=h('div','sc-live','🌐 mi-landing.vercel.app · en producción'); cd.appendChild(live);
-    var cmds=[['git add .',[]],['git commit -m "Formulario con gclid y GTM"',['[main 4f2a9c1] Formulario con gclid y GTM',' 3 files changed, 48 insertions(+)']],['git push origin main',['Enumerating objects: 9, done.','Writing objects: 100% (5/5), 1.2 KiB','To github.com:alumno/mi-landing.git','   9be31d0..4f2a9c1  main → main']]];
+    var cmds=[['git add .',[]],['git commit -m "Formulario que califica leads"',['[main 4f2a9c1] Formulario que califica leads',' 3 files changed, 48 insertions(+)']],['git push origin main',['Enumerating objects: 9, done.','Writing objects: 100% (5/5), 1.2 KiB','To github.com:alumno/mi-landing.git','   9be31d0..4f2a9c1  main → main']]];
     var steps=['Commit recibido desde GitHub','Instalando dependencias','Construyendo el sitio','Asignando el dominio'];
     return async function(run){
       for(;;){
