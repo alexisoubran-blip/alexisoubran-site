@@ -112,6 +112,26 @@
       o+='<g class="pop"><circle cx="'+cx+'" cy="'+cy+'" r="70" fill="#1a73e8"/>'+t(cx,cy-2,'Google','t-strong','middle',18,'#fff')+t(cx,cy+20,'Ads','t-strong','middle',18,'#fff')+'</g>';
       return svg(1000,410,o,'Integraciones de Google Ads');
     },
+    /* Curva de madurez (marco de Google para Partners) */
+    madurez:function(){
+      var st=[['1','Objetivos',B],['2','Medición y fundamentos',R],['3','Rendimiento con IA',Y],['4','Evaluar y crecer',G]],o='';
+      var pts=[[110,230],[380,180],[650,110],[900,40]];
+      o+='<path class="draw" style="stroke:var(--line);fill:none" stroke-width="3" d="M40 250 C320 230 560 160 960 20"/>';
+      st.forEach(function(s,i){var p=pts[i];o+='<g class="pop" style="transition-delay:'+(i*.15)+'s"><circle cx="'+p[0]+'" cy="'+p[1]+'" r="24" fill="'+s[2]+'"/>'+t(p[0],p[1]+8,s[0],'t-strong','middle',20,'#fff')+'</g>'+t(p[0],p[1]+56,s[1],'t-strong','middle',16);});
+      return svg(1000,300,o,'Curva de madurez digital de Google en cuatro etapas');
+    },
+    /* Binet & Field: activación vs construcción de marca */
+    binet:function(){
+      var L=70,R2=960,T=30,Bt=300,o='',X=function(v){return L+(R2-L)*v;},Yv=function(v){return Bt-(Bt-T)*v;};
+      o+='<line class="axis" x1="'+L+'" x2="'+R2+'" y1="'+Bt+'" y2="'+Bt+'"/><line class="axis" x1="'+L+'" x2="'+L+'" y1="'+T+'" y2="'+Bt+'"/>';
+      var act=[[0,0],[.05,.55],[.12,.6],[.2,.35],[.3,.42],[.36,.62],[.45,.38],[.55,.5],[.62,.66],[.72,.42],[.82,.56],[.9,.64],[1,.46]];
+      var brand=[[0,0],[.25,.18],[.5,.38],[.75,.6],[1,.86]];
+      o+='<path class="draw" style="stroke:#9aa0a6;fill:none" stroke-width="3" d="'+act.map(function(p,i){return (i?'L':'M')+X(p[0])+' '+Yv(p[1]);}).join(' ')+'"/>';
+      o+='<path class="draw" style="stroke:'+B+';fill:none" stroke-width="5" d="M'+X(0)+' '+Yv(0)+' C'+X(.4)+' '+Yv(.2)+' '+X(.7)+' '+Yv(.5)+' '+X(1)+' '+Yv(.86)+'"/>';
+      o+=t(X(1),Yv(.86)-14,'Construcción de marca: crecimiento a largo plazo','t-strong','end',15,B)+t(X(.62),Yv(.66)-14,'Activación: picos de corto plazo','t-strong','middle',14);
+      o+=t((L+R2)/2,Bt+28,'Tiempo →','','middle',13)+'<text x="28" y="'+((T+Bt)/2)+'" transform="rotate(-90 28 '+((T+Bt)/2)+')" text-anchor="middle" font-size="13">ventas sobre la base</text>';
+      return svg(1000,340,o,'Efecto de la activación de ventas contra la construcción de marca en el tiempo')+'<p class="cap">Basado en la investigación de Les Binet y Peter Field (Media in Focus). Curvas ilustrativas.</p>';
+    },
     /* Mapa del programa */
     programa:function(){
       var o='',s=[['S1','Medición: la base','4 dic'],['S2','Google Ads a fondo','11 dic'],['S3','Datos, remarketing, automatización e IA','18 dic']];

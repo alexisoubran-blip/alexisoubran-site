@@ -7,7 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def _pool():
     pool = {}
-    for n in ('s1', 's2', 's3'):
+    for n in ('s1', 's2', 's3', 'x'):
         body = open(os.path.join(HERE, 'src', n + '.html')).read()
         for m in re.finditer(r'<section class="slide[^"]*" id="([^"]+)">.*?</section>', body, re.S):
             pool[(n, m.group(1))] = m.group(0)
@@ -94,19 +94,20 @@ S2 = '\n\n'.join([
         ('12:50 – 13:00', 'Checklist de lanzamiento y tarea', 0),
     ], note='Contexto para Marlon: en la sesión 1 Alexis dedicó la clase al setup de medición (sitio con GitHub + Vercel, Tag Manager, GA4, formulario que califica y la conversión lead_calificado en Google Ads) porque varios empiezan desde cero. Casi no se vio Google Ads: estructura, ofertas, audiencias y anuncios quedan para hoy. Datos, CRO y embudos pasan a la sesión 3. Lo más valioso: crear en vivo una campaña de Búsqueda que optimice hacia lead_calificado. El grupo (5): un especialista de campañas con experiencia y su socia de una consultoría que empezó en pharma y ahora tiene clientes de consumo; una social media manager de agencia con 6 meses en Google Ads (se le hizo rápida la parte de conexiones); y dos personas de una empresa de logística automotriz B2B que empiezan desde cero.'),
     sec('s2', 'repaso-setup'),
+    sec('x', 'madurez'),
     retag('s1', 'b1', 1).replace('<span class="time">9:20</span>', ''),
-] + [retag('s1', i, 1) for i in ['tipos', 'estructura', 'reglas-estructura', 'concordancias', 'negativas', 'ai-max']] + [
+] + [sec('x', 'objetivos')] + [retag('s1', 'tipos', 1), sec('x', 'pmax'), sec('x', 'binet')] + [retag('s1', i, 1) for i in ['estructura', 'reglas-estructura', 'concordancias', 'negativas', 'ai-max']] + [sec('x', 'search-ahora')] + [
     sec('s1', 'taller-1', eyebrow='Taller <span class="time">10:10 · 30 min</span>').replace(
         'Al final, 3 personas la presentan en 2 minutos.',
         'Después, una persona la crea en vivo en Google Ads: campaña de Búsqueda optimizando hacia lead_calificado.'),
     brk('10:40 – 10:55', 'hablar de dinero.'),
     stmt('b2', 'Bloque 2 · Oferta y presupuesto', 'No compras clics. Compras la <em>probabilidad de una venta.</em>', '10:55'),
-] + [retag('s1', i, 2) for i in ['adrank', 'calidad', 'estrategias', 'escalera']] + [retag('s2', i, 2) for i in ['senales', 'metas', 'valor', 'casos', 'ajustes', 'experimentos']] + [
+] + [retag('s1', i, 2) for i in ['adrank', 'calidad', 'estrategias', 'escalera']] + [retag('s2', i, 2) for i in ['senales', 'metas', 'valor']] + [sec('x', 'senal-negocio'), sec('x', 'algoritmo'), sec('x', 'hipotesis')] + [retag('s2', i, 2) for i in ['casos', 'ajustes', 'experimentos']] + [
     retag('s1', 'presupuesto', 2), retag('s1', 'calculadora', 2),
     stmt('b3', 'Bloque 3 · Audiencias', 'La palabra clave dice <em>qué</em> quieren. La audiencia dice <em>quiénes</em> son.', '11:45'),
     retag('s1', 'tipos-audiencia', 3), retag('s1', 'observacion', 3),
     stmt('b4', 'Bloque 4 · Anuncios y recursos', 'Tu anuncio es un set de piezas. <em>Google lo arma</em> para cada búsqueda.', '12:10'),
-] + [retag('s1', i, 4) for i in ['rsa-reglas', 'recursos', 'dinamicos']] + [
+] + [retag('s1', i, 4) for i in ['rsa-reglas', 'recursos', 'dinamicos']] + [sec('x', 'abcd')] + [
     sec('s1', 'taller-rsa', eyebrow='Taller <span class="time">12:30 · 15 min</span>'),
     sec('s1', 'checklist'),
     cierre('gray', 'Tres ideas para llevarse', [
@@ -136,14 +137,14 @@ S3 = '\n\n'.join([
     ]),
     sec('s3', 'repaso').replace('De la estructura <em>al embudo</em>', 'De la medición <em>a la campaña</em>').replace('¿quién terminó la certificación? ¿Quién creó su audiencia del embudo? La vamos a usar en 15 minutos.', '¿quién creó su campaña? ¿Quién avanzó la certificación? Veamos 2 cuentas en pantalla.'),
     stmt('b1', 'Bloque 1 · Datos y conversión', 'Una métrica sin decisión <em>es decoración.</em>', '9:15'),
-] + [retag('s2', i, 1) for i in ['jerarquia', 'cpa-formula', 'ga4', 'ads-vs-ga4', 'embudo', 'embudo-leads', 'cro', 'landing', 'herramientas-cro']] + [
+] + [retag('s2', i, 1) for i in ['jerarquia']] + [sec('x', 'demanda')] + [retag('s2', i, 1) for i in ['cpa-formula', 'ga4', 'ads-vs-ga4']] + [sec('x', 'incrementalidad')] + [retag('s2', i, 1) for i in ['embudo', 'embudo-leads', 'cro', 'landing', 'herramientas-cro']] + [
     sec('s2', 'taller-roas', eyebrow='Bloque 1 · Calculadora'),
     sec('s2', 'taller-embudo', eyebrow='Bloque 1 · Taller GA4 <span class="time">15 min</span>').replace('data-timer="20">Iniciar 20 min', 'data-timer="15">Iniciar 15 min').replace('La usamos para remarketing en la sesión 3.', 'La usamos para remarketing en el siguiente bloque.'),
     stmt('b2', 'Bloque 2 · Retargeting y post-click', 'El remarketing no persigue a la gente. <em>Continúa la conversación.</em>', '10:05'),
 ] + [retag('s3', i, 2) for i in ['ventanas', 'segmentos', 'mensajes', 'post-click', 'whatsapp']] + [
     brk('10:45 – 11:00', 'automatizar.'),
     stmt('b3', 'Bloque 3 · Automatización e integraciones', 'Automatiza lo repetible. <em>Revisa lo importante.</em>', '11:00'),
-] + [retag('s3', i, 3) for i in ['niveles', 'reglas', 'script', 'recomendaciones', 'offline', 'pharma', 'wordpress-meta', 'herramientas']] + [
+] + [retag('s3', i, 3) for i in ['niveles', 'reglas', 'script', 'recomendaciones', 'offline']] + [sec('x', 'ec4l')] + [retag('s3', i, 3) for i in ['pharma', 'wordpress-meta', 'herramientas']] + [
     retag('s3', 'geo', 4).replace('<p class="eyebrow">Bloque 4 · Lo prometido</p>', '<p class="eyebrow">Bloque 4 · Lo prometido <span class="time">11:45</span></p>'),
     retag('s3', 'geo-pasos', 4),
     sec('s3', 'proyecto', eyebrow='Proyecto final <span class="time">12:10 · 20 min de trabajo</span>').replace('data-timer="25">Iniciar 25 min', 'data-timer="20">Iniciar 20 min'),
