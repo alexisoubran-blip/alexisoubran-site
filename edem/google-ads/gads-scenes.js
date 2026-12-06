@@ -579,6 +579,39 @@
     };
   };
 
+  /* S1 · El ejercicio de la paleta */
+  S.paleta = function(root){
+    var box=h('div','sc-pal'); root.appendChild(box);
+    var st=[['☀️ 8:00 a.m.','📺','La tele en la mañana','Te enteraste de que existía.','#1a73e8'],['🕐 1:00 p.m.','🪧','El anuncio en la calle','Se te antojó más.','#ea4335'],['🌙 8:00 p.m.','📺','La tele en la noche','Te recordó pedir los 10 pesos.','#188038'],['☀️ Al día siguiente','🏪','La tienda de la esquina','Estaba disponible: ahí la compraste.','#e37400']];
+    var track=h('div','sc-ptrack','<span class="sc-kid">🧒</span>'); box.appendChild(track); var kid=track.firstChild;
+    var grid=h('div','sc-pcards'); box.appendChild(grid);
+    var cards=st.map(function(s){ var c=h('div','sc-pcard','<span class="sc-offb">Apagado</span><small>'+s[0]+'</small><span class="ic">'+s[1]+'</span><span class="sc-k" style="color:'+s[4]+'">'+s[2]+'</span><p>'+s[3]+'</p><div class="sc-cred"><i><em style="background:'+s[4]+'"></em></i><b>0%</b></div>'); grid.appendChild(c); return c; });
+    var foot=h('div','sc-pfoot','<div class="sc-sold"><svg viewBox="0 0 40 80" class="sc-pop"><rect x="6" y="2" width="28" height="52" rx="14" fill="#ea4335"/><rect x="6" y="18" width="28" height="7" fill="#fff" opacity=".35"/><rect x="6" y="32" width="28" height="7" fill="#fff" opacity=".35"/><rect x="17" y="52" width="6" height="25" rx="3" fill="#d7a86e"/></svg><div><strong>0</strong><span>paletas vendidas esta semana</span></div></div><div><div class="sc-phase"><span>1 · El recorrido</span><span>2 · ¿Y si apago uno?</span><span>3 · ¿Quién se lleva el crédito?</span></div><div class="sc-verdict"></div></div>'); box.appendChild(foot);
+    var sold=foot.querySelector('.sc-sold'), num=sold.querySelector('strong'), pop=sold.querySelector('.sc-pop'), ph=foot.querySelectorAll('.sc-phase span'), note=foot.querySelector('.sc-verdict');
+    function phase(i){ ph.forEach(function(s,k){ s.classList.toggle('on',k===i); }); }
+    async function say(t,run){ note.classList.remove('in'); await wait(220,run); note.innerHTML=t; note.classList.add('in'); }
+    function credit(v){ cards.forEach(function(c,i){ var cr=c.querySelector('.sc-cred'); cr.classList.add('in'); cr.querySelector('em').style.width=v[i]+'%'; cr.querySelector('b').textContent=v[i]+'%'; }); }
+    return async function(run){
+      for(;;){
+        phase(0); num.textContent='0'; sold.classList.remove('down'); note.className='sc-verdict';
+        cards.forEach(function(c){ c.className='sc-pcard'; var cr=c.querySelector('.sc-cred'); cr.classList.remove('in'); cr.querySelector('em').style.width='0'; });
+        kid.style.transition='none'; kid.style.left='12.5%'; await wait(60,run); kid.style.transition='';
+        await say('Un niño, un día normal y cuatro contactos con la marca.',run);
+        for (var i=0;i<4;i++){ kid.style.left=((i+.5)/4*100)+'%'; kid.classList.add('walk'); await wait(i?950:350,run); kid.classList.remove('walk'); cards[i].classList.add('lit'); await wait(1000,run); }
+        pop.classList.add('pop'); await countTo(num,0,100,700,run); await wait(300,run); pop.classList.remove('pop');
+        await say('Cuatro contactos, <b>100 paletas</b> vendidas. ¿Cuál de los cuatro las vendió?',run); await wait(2800,run);
+        phase(1);
+        var sc=[[0,35,'Sin la tele de la mañana casi nadie sabe que existe: <b>35 paletas</b>.'],[1,70,'Sin el anuncio de la calle se antoja menos: <b>70 paletas</b>.'],[2,78,'Sin el recordatorio de la noche nadie pide los 10 pesos: <b>78 paletas</b>.']];
+        for (var k=0;k<sc.length;k++){ var c=cards[sc[k][0]]; c.classList.remove('lit'); c.classList.add('off'); sold.classList.add('down'); await say(sc[k][2],run); await countTo(num,100,sc[k][1],600,run); await wait(2200,run);
+          c.classList.remove('off'); c.classList.add('lit'); sold.classList.remove('down'); await countTo(num,sc[k][1],100,400,run); await wait(400,run); }
+        await say('Si apagas uno, los demás venden menos. <b>Todos contribuyen.</b>',run); await wait(2600,run);
+        phase(2);
+        credit([0,0,0,100]); await say('<b>Último clic:</b> la tienda se lleva el 100% del crédito solo porque ahí se pagó.',run); await wait(3600,run);
+        credit([30,22,20,28]); await say('<b>Basado en datos:</b> cada contacto recibe lo que aportó. En Google Ads, YouTube es la tele y la búsqueda de marca es la tienda.',run); await wait(5000,run);
+      }
+    };
+  };
+
   var io='IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(e){ var sc=e.target._sc; if(!sc) return;
       if (e.isIntersecting && !sc.run){ sc.run={alive:true}; sc.loop(sc.run).catch(function(){}); }
       else if (!e.isIntersecting && sc.run){ sc.run.alive=false; sc.run=null; } }); }, {threshold:.3}) : null;
