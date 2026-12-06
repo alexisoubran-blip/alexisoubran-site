@@ -19,7 +19,7 @@
       var par=[190,190,500,500,840];
       ags.forEach(function(a,i){var w=a[2];o+=line(par[i],170,a[0]+w/2,226);o+=box(a[0],226,w,48,'var(--line)',a[1],'',.35+i*.06);});
       o+=t(500,312,'Dentro de cada grupo: palabras clave del mismo tema + 1 anuncio RSA fuerte + recursos','','middle',14);
-      return svg(1000,330,o,'Estructura de una cuenta de Google Ads')+'<p class="cap">Regla: cada campaña existe porque necesita un presupuesto, una estrategia de puja o una segmentación distinta. Si no, va como grupo de anuncios.</p>';
+      return svg(1000,330,o,'Estructura de una cuenta de Google Ads')+'<p class="cap">Regla: cada campaña existe porque necesita un presupuesto, una estrategia de oferta o una segmentación distinta. Si no, va como grupo de anuncios.</p>';
     },
     /* S1 · Concordancias */
     match:function(){
@@ -30,13 +30,13 @@
     },
     /* S1 · Ad Rank */
     adrank:function(){
-      var o='',parts=[['Puja máxima','lo que estás dispuesto a pagar',B],['Calidad del anuncio','CTR esperado · relevancia · landing',G],['Umbrales','calidad mínima para aparecer',Y],['Contexto','búsqueda, dispositivo, hora, ubicación',R],['Recursos','impacto esperado de extensiones y formatos','#9aa0a6']];
+      var o='',parts=[['Oferta máxima','lo que estás dispuesto a pagar',B],['Calidad del anuncio','CTR esperado · relevancia · landing',G],['Umbrales','calidad mínima para aparecer',Y],['Contexto','búsqueda, dispositivo, hora, ubicación',R],['Recursos','impacto esperado de extensiones y formatos','#9aa0a6']];
       parts.forEach(function(p,i){var y=20+i*64;o+='<rect class="grow" style="transition-delay:'+(i*.1)+'s" x="40" y="'+y+'" width="12" height="48" rx="4" fill="'+p[2]+'"/>'+t(70,y+22,p[0],'t-strong','start',18)+t(70,y+42,p[1],'','start',14);});
       o+='<path class="draw" style="stroke:var(--fg);fill:none" stroke-width="2" d="M540 50 C600 50 600 180 660 180 M540 310 C600 310 600 180 660 180"/>';
       o+='<g class="pop" style="transition-delay:.6s"><circle cx="790" cy="180" r="120" fill="#1a73e8"/>'+t(790,170,'AD RANK','t-strong','middle',24,'#fff')+t(790,198,'posición y si apareces','','middle',14,'rgba(255,255,255,.9)')+'</g>';
-      return svg(1000,350,o,'Componentes del Ad Rank')+'<p class="cap">Con mejor calidad puedes ganar posiciones más altas pagando menos por clic que un competidor con más puja.</p>';
+      return svg(1000,350,o,'Componentes del Ad Rank')+'<p class="cap">Con mejor calidad puedes ganar posiciones más altas pagando menos por clic que un competidor con más oferta.</p>';
     },
-    /* S1 · Escalera de puja */
+    /* S1 · Escalera de oferta */
     pujas:function(){
       var L=70,R2=960,T=30,Bt=330,o='',X=function(v){return L+(R2-L)*v;},Yv=function(v){return Bt-(Bt-T)*v;};
       o+='<line class="axis" x1="'+L+'" x2="'+R2+'" y1="'+Bt+'" y2="'+Bt+'"/><line class="axis" x1="'+L+'" x2="'+L+'" y1="'+T+'" y2="'+Bt+'"/>';
@@ -44,7 +44,7 @@
       s.forEach(function(p,i){var x=X(p[2]),w=X(p[2]+.18)-x,y=Yv(p[3]);o+='<rect class="growy" style="transition-delay:'+(i*.12)+'s" x="'+x+'" y="'+y+'" width="'+w+'" height="'+(Bt-y)+'" rx="8" fill="'+p[4]+'" fill-opacity=".85"/>'+t(x+w/2,y-26,p[0],'t-strong','middle',13)+t(x+w/2,y-9,p[1],'','middle',12);});
       o+=t((L+R2)/2,Bt+30,'Más conversiones y datos de valor confiables →','t-strong','middle',14);
       o+='<text x="28" y="'+((T+Bt)/2)+'" transform="rotate(-90 28 '+((T+Bt)/2)+')" text-anchor="middle" font-size="14" class="t-strong">Qué tanto decide la IA →</text>';
-      return svg(1000,370,o,'Escalera de estrategias de puja según madurez de datos')+'<p class="cap">Ilustrativo: subes de escalón cuando la medición es confiable y hay volumen de conversiones constante.</p>';
+      return svg(1000,370,o,'Escalera de estrategias de oferta según madurez de datos')+'<p class="cap">Ilustrativo: subes de escalón cuando la medición es confiable y hay volumen de conversiones constante.</p>';
     },
     /* S1 · Presupuesto diario promedio */
     presupuesto:function(){
@@ -88,7 +88,7 @@
       bars.forEach(function(b,i){var x=L+i*400,h=sc(b[3]);o+='<rect class="growy" style="transition-delay:'+(i*.2)+'s" x="'+x+'" y="'+(Bt-h)+'" width="220" height="'+h+'" rx="10" fill="'+b[4]+'"/>'+t(x+110,Bt-h-34,b[1],'t-strong','middle',20)+t(x+110,Bt-h-12,b[2],'','middle',15)+t(x+110,Bt+26,b[0],'t-strong','middle',14);});
       o+='<line class="axis" x1="80" x2="920" y1="'+Bt+'" y2="'+Bt+'"/>';
       o+=t(960,120,'Mismo tráfico','t-strong','end',16)+t(960,142,'20,000 clics · $150,000','','end',14)+t(960,174,'2× conversiones','t-strong','end',16,G)+t(960,196,'½ CPA','t-strong','end',16,G);
-      return svg(1000,340,o,'Impacto de duplicar la tasa de conversión')+'<p class="cap">Ejemplo con números redondos: mejorar la landing puede mover más el CPA que cualquier ajuste de puja.</p>';
+      return svg(1000,340,o,'Impacto de duplicar la tasa de conversión')+'<p class="cap">Ejemplo con números redondos: mejorar la landing puede mover más el CPA que cualquier ajuste de oferta.</p>';
     },
     /* S3 · Ventanas de remarketing */
     retargeting:function(){
@@ -114,7 +114,7 @@
     },
     /* Mapa del programa */
     programa:function(){
-      var o='',s=[['S1','Estructura y estrategia','4 dic'],['S2','Puja, datos y conversión','11 dic'],['S3','Post-click, automatización e integraciones','18 dic']];
+      var o='',s=[['S1','Estructura y estrategia','4 dic'],['S2','Oferta, datos y conversión','11 dic'],['S3','Post-click, automatización e integraciones','18 dic']];
       s.forEach(function(x,i){var cx=170+i*330;if(i<2)o+='<line class="draw" style="stroke:var(--line)" stroke-width="3" x1="'+(cx+66)+'" y1="80" x2="'+(cx+264)+'" y2="80"/>';
         o+='<g class="pop" style="transition-delay:'+(i*.15)+'s"><circle cx="'+cx+'" cy="80" r="64" fill="'+[B,R,G][i]+'"/>'+t(cx,94,x[0],'t-strong','middle',36,'#fff')+'</g>'+t(cx,180,x[1],'t-strong','middle',17)+t(cx,204,x[2],'','middle',14);});
       return svg(1000,220,o,'Las tres sesiones del programa');

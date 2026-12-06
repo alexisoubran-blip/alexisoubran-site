@@ -1,10 +1,10 @@
 def build(head, bar, cover, foot, code, write):
-    h = head('Sesión 2 · Puja avanzada, datos y conversión · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
-             'Sesión 2 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estrategias de puja avanzadas, interpretación de datos en GA4, optimización de conversiones y embudos. Imparte Minimalist, Google Premier Partner.')
-    h += bar('Sesión 2 · Puja, datos y conversión')
+    h = head('Sesión 2 · Oferta avanzada, datos y conversión · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
+             'Sesión 2 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estrategias de oferta avanzadas, interpretación de datos en GA4, optimización de conversiones y embudos. Imparte Minimalist, Google Premier Partner.')
+    h += bar('Sesión 2 · Oferta, datos y conversión')
     h += '<main>\n' + cover(2, 'Viernes 11 dic 2026 · 9:00 – 13:00',
-        'Pujar mejor empieza por <em>medir mejor</em>.',
-        'Estrategias de puja avanzadas y ajustes de rendimiento, cómo leer los datos para decidir, y cómo convertir más del tráfico que ya pagas.',
+        'Para ofertar mejor, primero hay que <em>medir mejor</em>.',
+        'Estrategias de oferta avanzadas y ajustes de rendimiento, cómo leer los datos para decidir, y cómo convertir más del tráfico que ya pagas.',
         ['Smart Bidding', 'Valor de conversión', 'Experimentos', 'GA4', 'Atribución', 'CRO', 'Embudos'], prof='marlon')
     h += BODY + '</main>\n'
     h += foot()
@@ -16,7 +16,7 @@ BODY = r'''
   <h2>9:00 a 13:00</h2>
   <table class="agenda">
     <tr><td>9:00 – 9:15</td><td>Repaso de la sesión 1 y sus números</td></tr>
-    <tr><td>9:15 – 10:15</td><td><b>Bloque 1 ·</b> Estrategias de puja avanzadas y ajustes de rendimiento</td></tr>
+    <tr><td>9:15 – 10:15</td><td><b>Bloque 1 ·</b> Estrategias de oferta avanzadas y ajustes de rendimiento</td></tr>
     <tr><td>10:15 – 10:45</td><td><b>Taller ·</b> Calcula tu meta de ROAS y el efecto de convertir mejor <span class="tag live">calculadora</span></td></tr>
     <tr class="brk"><td>10:45 – 11:00</td><td>Break</td></tr>
     <tr><td>11:00 – 11:50</td><td><b>Bloque 2 ·</b> Interpretación de datos: métricas para decidir</td></tr>
@@ -30,8 +30,8 @@ BODY = r'''
   <p class="eyebrow">Repaso · Sesión 1</p>
   <h2>Lo que ya tenemos</h2>
   <div class="grid g3">
-    <div class="card"><span class="k">Estructura</span><p>Cada campaña existe por un presupuesto, una puja o una segmentación distinta. Marca separada.</p></div>
-    <div class="card"><span class="k">Puja y presupuesto</span><p>La estrategia depende de la madurez de los datos. CPA máximo = ticket × margen.</p></div>
+    <div class="card"><span class="k">Estructura</span><p>Cada campaña existe por un presupuesto, una estrategia de oferta o una segmentación distinta. Marca separada.</p></div>
+    <div class="card"><span class="k">Oferta y presupuesto</span><p>La estrategia depende de la madurez de los datos. CPA máximo = ticket × margen.</p></div>
     <div class="card"><span class="k">Anuncios</span><p>RSA con titulares independientes, recursos completos y AI Max con controles.</p></div>
   </div>
   <div class="exercise"><div class="head"><h3>Ronda rápida: ¿quién trajo ticket, margen y tasa de conversión de su negocio? Los usamos en el taller.</h3><button class="btn primary" data-timer="5">Iniciar 5 min</button></div></div>
@@ -53,21 +53,21 @@ BODY = r'''
 
 <!-- ============ BLOQUE 1 ============ -->
 <section class="slide red" id="b1">
-  <p class="eyebrow">Bloque 1 · Puja avanzada <span class="time">9:15</span></p>
+  <p class="eyebrow">Bloque 1 · Oferta avanzada <span class="time">9:15</span></p>
   <p class="statement">Smart Bidding no adivina. <em>Aprende de lo que le enseñas.</em></p>
 </section>
 
 <section class="slide light" id="senales">
-  <p class="eyebrow">Bloque 1 · Puja en el momento de la subasta</p>
-  <h2>Una puja distinta <em>para cada búsqueda</em></h2>
-  <p class="lead">Smart Bidding ajusta la puja en cada subasta combinando señales que ningún humano puede pesar a mano.</p>
+  <p class="eyebrow">Bloque 1 · Oferta en el momento de la subasta</p>
+  <h2>Una oferta distinta <em>para cada búsqueda</em></h2>
+  <p class="lead">Smart Bidding ajusta la oferta en cada subasta combinando señales que ningún humano puede pesar a mano.</p>
   <div class="grid g4">
     <div class="card"><span class="k">Quién</span><p>Listas de audiencia, datos demográficos, si ya es cliente.</p></div>
     <div class="card"><span class="k">Dónde</span><p>Ubicación física, intención de ubicación, idioma.</p></div>
     <div class="card"><span class="k">Cuándo y cómo</span><p>Hora, día, dispositivo, sistema operativo, navegador.</p></div>
     <div class="card"><span class="k">Qué busca</span><p>La búsqueda exacta, el anuncio y la landing que se mostrarían.</p></div>
   </div>
-  <p class="note">Por eso los ajustes de puja manuales por dispositivo, horario o ubicación se ignoran con CPA/ROAS objetivo y Maximizar conversiones; la excepción es excluir un dispositivo con −100%.</p>
+  <p class="note">Por eso los ajustes de oferta manuales por dispositivo, horario o ubicación se ignoran con CPA/ROAS objetivo y Maximizar conversiones; la excepción es excluir un dispositivo con −100%.</p>
 </section>
 
 <section class="slide gray" id="metas">
@@ -87,7 +87,7 @@ BODY = r'''
   <div class="grid g2">
     <div class="card"><span class="k">Valores reales</span><p>En e-commerce, el valor de la compra. En leads, un valor por tipo de lead según su probabilidad de cierre.</p></div>
     <div class="card"><span class="k">Reglas de valor de conversión</span><p>Ajusta el valor según ubicación, dispositivo o audiencia cuando sabes que valen distinto.</p></div>
-    <div class="card"><span class="k">Adquisición de clientes nuevos</span><p>Objetivo para pujar más (o solo) por clientes nuevos, usando tus listas de clientes.</p></div>
+    <div class="card"><span class="k">Adquisición de clientes nuevos</span><p>Objetivo para ofertar más (o solo) por clientes nuevos, usando tus listas de clientes.</p></div>
     <div class="card hl"><span class="k">Conversiones offline</span><p>Importa desde tu CRM qué leads se volvieron ventas. Es la señal más valiosa en B2B y servicios; lo configuramos en la sesión 3.</p></div>
   </div>
 </section>
@@ -95,7 +95,7 @@ BODY = r'''
 
 <section class="slide light" id="casos">
   <p class="eyebrow">Bloque 1 · Aplicado a sus negocios</p>
-  <h2>La misma puja, <em>tres negocios distintos</em></h2>
+  <h2>La misma estrategia de oferta, <em>tres negocios distintos</em></h2>
   <div class="grid g3">
     <div class="card"><span class="k">Logística B2B</span><h3>Venta larga, pocos leads</h3><ul><li>Primaria: lead_calificado con valor (ticket × tasa de cierre)</li><li>Ventana de clic de 90 días</li><li>Maximizar conversiones → CPA objetivo cuando haya volumen</li><li>Importar desde el CRM las cotizaciones y contratos ganados</li></ul></div>
     <div class="card"><span class="k">Consultoría · pharma y consumo</span><h3>Políticas y varias cuentas</h3><ul><li>Una cuenta por cliente, bajo un administrador (MCC)</li><li>Consumo: Maximizar valor con compras reales</li><li>Pharma: cambios graduales de presupuesto; los picos bruscos detonan revisiones</li></ul></div>
@@ -121,7 +121,7 @@ BODY = r'''
   <p class="eyebrow">Bloque 1 · Experimentos</p>
   <h2>Prueba antes de <em>creer</em></h2>
   <div class="grid g3">
-    <div class="card num-card"><span class="k">01</span><h3>Una sola variable</h3><p>Estrategia de puja, AI Max, landing o recursos. Si cambias dos cosas, no sabes cuál funcionó.</p></div>
+    <div class="card num-card"><span class="k">01</span><h3>Una sola variable</h3><p>Estrategia de oferta, AI Max, landing o recursos. Si cambias dos cosas, no sabes cuál funcionó.</p></div>
     <div class="card num-card"><span class="k">02</span><h3>División 50/50</h3><p>Los experimentos de Google Ads dividen el tráfico entre la campaña original y la de prueba.</p></div>
     <div class="card num-card"><span class="k">03</span><h3>Tiempo suficiente</h3><p>Varias semanas y conversiones suficientes en ambos brazos. Google te marca cuando un resultado es significativo.</p></div>
   </div>
@@ -169,9 +169,9 @@ BODY = r'''
   <div class="tblwrap"><table class="tbl">
     <tr><th>Nivel</th><th>Métricas</th><th>Decisión que habilita</th></tr>
     <tr><td>Negocio</td><td>Ventas, margen, costo de adquisición, valor de vida del cliente</td><td>Cuánto invertir en total</td></tr>
-    <tr><td>Eficiencia</td><td>CPA, ROAS, costo por valor de conversión</td><td>Metas de puja y dónde mover presupuesto</td></tr>
+    <tr><td>Eficiencia</td><td>CPA, ROAS, costo por valor de conversión</td><td>Metas de oferta y dónde mover presupuesto</td></tr>
     <tr><td>Calidad del tráfico</td><td>CTR, tasa de conversión, tasa de interacción en GA4</td><td>Anuncios, palabras clave y landings</td></tr>
-    <tr><td>Entrega</td><td>Impresiones, porcentaje de impresiones, CPC</td><td>Presupuesto, puja y competencia</td></tr>
+    <tr><td>Entrega</td><td>Impresiones, porcentaje de impresiones, CPC</td><td>Presupuesto, oferta y competencia</td></tr>
   </table></div>
   <p class="lead">A dirección se reporta el primer nivel. Los otros tres explican <b>por qué</b> se movió.</p>
 </section>
@@ -185,7 +185,7 @@ BODY = r'''
   </div>
   <div class="grid g2">
     <div class="card"><span class="k">Porcentaje de impresiones perdido por presupuesto</span><p>Hay demanda que no estás cubriendo: más presupuesto o meta menos estricta.</p></div>
-    <div class="card"><span class="k">Porcentaje de impresiones perdido por ranking</span><p>Pierdes subastas por puja o calidad: mejora anuncios y landing antes de pujar más.</p></div>
+    <div class="card"><span class="k">Porcentaje de impresiones perdido por ranking</span><p>Pierdes subastas por oferta o calidad: mejora anuncios y landing antes de ofertar más.</p></div>
   </div>
 </section>
 
@@ -218,7 +218,7 @@ BODY = r'''
     <tr><td>Fuente de la conversión</td><td>Etiqueta de Google Ads o eventos clave importados</td><td>Eventos del sitio o app</td></tr>
     <tr><td>Consentimiento y bloqueos</td><td>Puede modelar conversiones faltantes</td><td>Puede modelar o dejar datos fuera según la configuración</td></tr>
   </table></div>
-  <p class="lead">No buscan el mismo número. Elige <b>una fuente de verdad por decisión</b>: Google Ads para pujar, GA4 para entender el recorrido completo.</p>
+  <p class="lead">No buscan el mismo número. Elige <b>una fuente de verdad por decisión</b>: Google Ads para ofertar, GA4 para entender el recorrido completo.</p>
 </section>
 
 <!-- ============ BLOQUE 3 ============ -->
@@ -235,7 +235,7 @@ BODY = r'''
 
 <section class="slide gray" id="landing">
   <p class="eyebrow">Bloque 3 · La landing que convierte</p>
-  <h2>Seis revisiones antes de <em>tocar la puja</em></h2>
+  <h2>Seis revisiones antes de <em>tocar la oferta</em></h2>
   <div class="grid g3">
     <div class="card"><span class="k">Coincidencia de mensaje</span><p>El titular de la página repite la promesa del anuncio y la búsqueda.</p></div>
     <div class="card"><span class="k">Velocidad en móvil</span><p>Mídela con PageSpeed Insights. Cada segundo extra cuesta conversiones.</p></div>
@@ -315,7 +315,7 @@ AUDIENCIA PARA REMARKETING: {audiencia}">
   <h2>Tres ideas para llevarse</h2>
   <ol class="steps">
     <li><div><b>Smart Bidding optimiza lo que mides.</b><span>Valores reales, metas desde el historial y cambios graduales.</span></div></li>
-    <li><div><b>CPA = CPC ÷ tasa de conversión.</b><span>Antes de tocar la puja, averigua cuál de los dos se movió.</span></div></li>
+    <li><div><b>CPA = CPC ÷ tasa de conversión.</b><span>Antes de tocar la oferta, averigua cuál de los dos se movió.</span></div></li>
     <li><div><b>Convertir mejor es la palanca más barata.</b><span>El embudo de GA4 te dice dónde; la landing y el experimento te dicen cómo.</span></div></li>
   </ol>
 </section>
