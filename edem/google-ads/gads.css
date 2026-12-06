@@ -148,3 +148,67 @@ h3{font-family:var(--head);text-transform:none;letter-spacing:0;font-weight:500}
 .bar .gp-badge{height:46px;width:auto;border-radius:4px}
 .prof .gp-card{width:110px;height:auto;margin:14px auto 0;border-radius:6px}
 @media (max-width:760px){.bar .gp-badge{display:none}}
+
+/* ===================== Logos ===================== */
+.flow .lg{display:block;height:34px;width:auto;margin-bottom:14px}
+.flow .lgrow{display:flex;gap:10px;align-items:center;margin-bottom:14px}
+.flow .lgrow .lg{margin:0}
+.flow .lg.wide,.card .lg.wide{height:22px}
+.flow > div:last-child .lg{background:#fff;border-radius:8px;padding:4px;height:40px}
+.card .lg{height:30px;width:auto;margin-bottom:6px;align-self:flex-start}
+.hlogos{display:flex;gap:14px;align-items:center;margin:-4px 0 18px}
+.hlogos .hl{height:44px;width:auto;padding:8px;background:#fff;border:1px solid var(--g-line);border-radius:12px;box-shadow:0 1px 2px rgba(60,64,67,.12)}
+.hlogos .hl.wide{height:44px;padding:13px 12px}
+.toolstrip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:14px;margin-top:36px;width:100%}
+.toolstrip figure{margin:0;display:grid;place-items:center;gap:12px;padding:26px 14px;background:#fff;border:1px solid var(--g-line);border-radius:20px;box-shadow:0 1px 2px rgba(60,64,67,.12);transition:transform .25s,box-shadow .25s}
+.toolstrip figure:hover{transform:translateY(-4px);box-shadow:0 10px 24px -10px rgba(60,64,67,.35)}
+.toolstrip img{height:52px;width:auto;max-width:100%;object-fit:contain}
+.toolstrip img.wide{height:26px;margin:13px 0}
+.toolstrip figcaption{font:500 13px/1.2 var(--head);color:var(--g-gray);text-align:center}
+@media (max-width:900px){.toolstrip{grid-template-columns:repeat(4,1fr)}}
+
+/* ===================== Efectos ===================== */
+.progress{background:linear-gradient(90deg,#4285f4,#ea4335,#fbbc04,#34a853)}
+.card,.kpi,.session,.flow > div{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s}
+.light .card:hover,.gray .card:hover,.flow > div:hover,.kpi:hover{transform:translateY(-4px);box-shadow:0 12px 28px -12px rgba(60,64,67,.4);border-color:#c6dafc}
+.dark .card:hover{transform:translateY(-4px);border-color:#8ab4f8}
+.flow > div:not(:last-child)::after{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{50%{transform:translate(4px,-50%)}}
+@media (max-width:900px){.flow > div:not(:last-child)::after{animation:none}}
+.tbl tr{transition:background .2s}
+.tbl tr:hover td{background:rgba(66,133,244,.06)}
+
+/* Entradas animadas: solo cuando el JS marca html.fx */
+html.fx .slide > *,html.fx .slide .grid > *,html.fx .slide .steps > li,html.fx .slide .flow > div,html.fx .slide .tbl tr,html.fx .slide .agenda tr,html.fx .toolstrip > figure,html.fx .sessions > a,html.fx .stats > div{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.7,.2,1),transform .6s cubic-bezier(.2,.7,.2,1)}
+html.fx .slide.on > *,html.fx .slide.on .grid > *,html.fx .slide.on .steps > li,html.fx .slide.on .flow > div,html.fx .slide.on .tbl tr,html.fx .slide.on .agenda tr,html.fx .slide.on .toolstrip > figure,html.fx .slide.on .sessions > a,html.fx .slide.on .stats > div{opacity:1;transform:none}
+html.fx .slide.on .grid > *:hover,html.fx .slide.on .flow > div:hover,html.fx .slide.on .sessions > a:hover,html.fx .slide.on .toolstrip > figure:hover{transform:translateY(-4px)}
+html.fx .slide > .note{transform:none}
+
+/* Enunciados azules: brillo en movimiento y subrayado amarillo que crece */
+.slide.red{background:radial-gradient(800px 500px at 15% 20%,rgba(255,255,255,.14),transparent 60%),radial-gradient(700px 500px at 90% 90%,rgba(52,168,83,.35),transparent 60%),linear-gradient(120deg,#1a73e8,#1967d2 55%,#185abc);background-size:140% 140%,140% 140%,100% 100%;animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{background-position:30% 20%,70% 80%,0 0}}
+.slide.red .statement em{background:linear-gradient(transparent 62%,rgba(251,188,4,.45) 62%) no-repeat 0 0/0% 100%;color:#fff;transition:background-size 1s .5s cubic-bezier(.2,.7,.2,1)}
+.slide.red.on .statement em,html:not(.fx) .slide.red .statement em{background-size:100% 100%}
+
+/* Portada: manchas de color de Google flotando */
+#inicio{position:relative;isolation:isolate}
+#inicio::before,#inicio::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.28;pointer-events:none}
+#inicio::before{width:420px;height:420px;right:4%;top:8%;background:conic-gradient(#4285f4,#ea4335,#fbbc04,#34a853,#4285f4);animation:spin 24s linear infinite}
+#inicio::after{width:260px;height:260px;left:-60px;bottom:6%;background:#34a853;opacity:.16;animation:float 9s ease-in-out infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{to{transform:translate(40px,-40px)}}
+.prof .ph{animation:ring 10s linear infinite}
+@keyframes ring{to{filter:hue-rotate(0)}}
+.prof .ph::after{content:"";position:absolute;inset:-6px;border-radius:50%;background:conic-gradient(from var(--a,0deg),transparent 0 75%,rgba(255,255,255,.9) 85%,transparent 95%);mask:radial-gradient(circle,transparent 66%,#000 67%);-webkit-mask:radial-gradient(circle,transparent 66%,#000 67%);animation:sheen 4s linear infinite}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes sheen{to{--a:360deg}}
+
+/* Números del hub */
+.stats strong{font-variant-numeric:tabular-nums}
+
+@media (prefers-reduced-motion:reduce){
+  html.fx .slide *{opacity:1!important;transform:none!important;transition:none!important}
+  .slide.red,#inicio::before,#inicio::after,.prof .ph::after,.flow > div::after{animation:none!important}
+}
+@media print{html.fx .slide *{opacity:1!important;transform:none!important}}
+.steps span b{display:inline;font:inherit;font-weight:600;text-transform:none;margin:0;color:var(--fg)}

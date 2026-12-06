@@ -3,8 +3,8 @@ def build(head, bar, cover, foot, code, write):
              'Material de clase del Programa Directivo de EDEM Dominio estratégico en Google Ads & Analytics: 3 sesiones, 12 horas. Imparte Minimalist, Google Premier Partner.')
     h = h.replace('</head>', '<style>html{scroll-snap-type:none}.slide{min-height:auto}</style>\n</head>')
     h += bar('Programa Directivo · Google Ads &amp; Analytics', deck=False)
-    h += '<main>\n' + HERO + SESSIONS + '</main>\n'
-    h += FOOT + '\n<script src="/edem/google-ads/gads-charts.js" defer></script>\n</body>\n</html>\n'
+    h += '<main>\n' + HERO + SESSIONS + TOOLS + '</main>\n'
+    h += FOOT + '\n<script src="/edem/google-ads/gads-charts.js" defer></script>\n<script src="/edem/google-ads/gads-fx.js" defer></script>\n</body>\n</html>\n'
     write('index.html', h)
 
 HERO = r'''
@@ -66,3 +66,19 @@ SESSIONS = r'''
 '''
 
 FOOT = '<footer class="foot"><img src="/edem/img/edem-logo-dark.png" alt="EDEM Escuela de Mercadotecnia"><span>Programa Directivo · Imparte Minimalist, Google Premier Partner · <a href="/">alexisoubran.com</a></span><img class="mini" src="/edem/img/minimalist-logo-white.webp" alt="Minimalist" style="height:20px"></footer>'
+
+TOOLS = r'''
+<section class="slide light">
+  <p class="eyebrow">Con qué vamos a trabajar</p>
+  <h2>Las herramientas <em>del programa</em></h2>
+  <div class="toolstrip">
+    <figure><img src="/edem/img/logos/google-ads.png" alt=""><figcaption>Google Ads</figcaption></figure>
+    <figure><img src="/edem/img/logos/ga4.png" alt=""><figcaption>Google Analytics 4</figcaption></figure>
+    <figure><img src="/edem/img/logos/gtm.png" alt=""><figcaption>Tag Manager</figcaption></figure>
+    <figure><img src="/edem/img/logos/github.png" alt=""><figcaption>GitHub</figcaption></figure>
+    <figure><img class="wide" src="/edem/img/logos/vercel.png" alt=""><figcaption>Vercel</figcaption></figure>
+    <figure><img class="wide" src="/edem/img/logos/meta.png" alt=""><figcaption>Meta</figcaption></figure>
+    <figure><img src="/edem/img/logos/linkedin.png" alt=""><figcaption>LinkedIn</figcaption></figure>
+  </div>
+</section>
+'''
