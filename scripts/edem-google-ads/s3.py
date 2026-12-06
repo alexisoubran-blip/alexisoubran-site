@@ -1,13 +1,13 @@
 def build(head, bar, cover, foot, code, write):
     h = head('Sesión 3 · Retargeting, automatización e integraciones · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
              'Sesión 3 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: retargeting y estrategias post-click, automatización con scripts y reglas, herramientas avanzadas e integraciones. Imparte Alexis Soubran (Minimalist, Google Premier Partner).')
-    h += bar('Sesión 3 · Post-click, automatización e integraciones')
+    h += bar('Sesión 3 · Datos, remarketing, automatización e IA')
     body = BODY.replace('{{SCRIPT}}', code('Secuencia de comandos · alerta de gasto sin conversiones', SCRIPT)) \
                .replace('{{GCLID}}', code('Tu sitio · guardar el gclid en el formulario', GCLID))
     h += '<main>\n' + cover(3, 'Viernes 18 dic 2026 · 9:00 – 13:00',
         'Que la cuenta <em>trabaje sola</em> y con buenos datos.',
-        'Retargeting y estrategias post-click, automatización con reglas y scripts, e integraciones que le dan a Google Ads los datos que necesita para crecer.',
-        ['Remarketing', 'Post-click', 'Reglas', 'Scripts', 'Conversiones mejoradas', 'Offline', 'Looker Studio'])
+        'Datos, embudos y conversión, retargeting y post-click, automatización con reglas y scripts, y cómo aparecer en las respuestas de la IA.',
+        ['GA4 y embudos', 'CRO', 'Remarketing', 'Scripts', 'Conversiones offline', 'GEO'])
     h += body + '</main>\n'
     h += foot()
     write('sesion-3/index.html', h)
@@ -372,3 +372,9 @@ META A 90 DÍAS: {meta}">
   <p class="lead">El material del programa se queda aquí: <a href="/edem/google-ads/">alexisoubran.com/edem/google-ads</a></p>
 </section>
 '''
+
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import compose as _compose
+BODY = _compose.S3

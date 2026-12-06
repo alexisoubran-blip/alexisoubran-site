@@ -114,7 +114,7 @@
     },
     /* Mapa del programa */
     programa:function(){
-      var o='',s=[['S1','Estructura y estrategia','4 dic'],['S2','Oferta, datos y conversión','11 dic'],['S3','Post-click, automatización e integraciones','18 dic']];
+      var o='',s=[['S1','Medición: la base','4 dic'],['S2','Google Ads a fondo','11 dic'],['S3','Datos, remarketing, automatización e IA','18 dic']];
       s.forEach(function(x,i){var cx=170+i*330;if(i<2)o+='<line class="draw" style="stroke:var(--line)" stroke-width="3" x1="'+(cx+66)+'" y1="80" x2="'+(cx+264)+'" y2="80"/>';
         o+='<g class="pop" style="transition-delay:'+(i*.15)+'s"><circle cx="'+cx+'" cy="80" r="64" fill="'+[B,R,G][i]+'"/>'+t(cx,94,x[0],'t-strong','middle',36,'#fff')+'</g>'+t(cx,180,x[1],'t-strong','middle',17)+t(cx,204,x[2],'','middle',14);});
       return svg(1000,220,o,'Las tres sesiones del programa');

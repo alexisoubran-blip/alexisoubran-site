@@ -1,11 +1,11 @@
 def build(head, bar, cover, foot, code, write):
     h = head('Sesión 2 · Oferta avanzada, datos y conversión · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
              'Sesión 2 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estrategias de oferta avanzadas, interpretación de datos en GA4, optimización de conversiones y embudos. Imparte Minimalist, Google Premier Partner.')
-    h += bar('Sesión 2 · Oferta, datos y conversión')
+    h += bar('Sesión 2 · Google Ads a fondo')
     h += '<main>\n' + cover(2, 'Viernes 11 dic 2026 · 9:00 – 13:00',
-        'Para ofertar mejor, primero hay que <em>medir mejor</em>.',
-        'Estrategias de oferta avanzadas y ajustes de rendimiento, cómo leer los datos para decidir, y cómo convertir más del tráfico que ya pagas.',
-        ['Smart Bidding', 'Valor de conversión', 'Experimentos', 'GA4', 'Atribución', 'CRO', 'Embudos'], prof='marlon')
+        'Google Ads a fondo: <em>de la estructura al anuncio</em>.',
+        'Estructura de campañas, concordancias y AI Max, estrategias de oferta y presupuesto, audiencias, anuncios y recursos, sobre la medición que dejamos lista en la sesión 1.',
+        ['Estructura', 'AI Max', 'Ad Rank', 'Smart Bidding', 'Presupuesto', 'Audiencias', 'RSA y recursos'], prof='marlon')
     h += BODY + '</main>\n'
     h += foot()
     write('sesion-2/index.html', h)
@@ -336,3 +336,9 @@ AUDIENCIA PARA REMARKETING: {audiencia}">
   <p class="lead">Todo el material del programa vive aquí: <a href="/edem/google-ads/">alexisoubran.com/edem/google-ads</a></p>
 </section>
 '''
+
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import compose as _compose
+BODY = _compose.S2

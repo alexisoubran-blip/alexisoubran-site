@@ -1,11 +1,11 @@
 def build(head, bar, cover, foot, code, write):
     h = head('Sesión 1 · Estructura, oferta, audiencias y anuncios · Programa Directivo Google Ads & Analytics | EDEM × Minimalist',
              'Sesión 1 del Programa Directivo Dominio estratégico en Google Ads & Analytics de EDEM: estructura de campañas, estrategias de oferta y presupuesto, segmentación de audiencias, anuncios dinámicos y recursos. Imparte Alexis Soubran (Minimalist, Google Premier Partner).')
-    h += bar('Sesión 1 · Estructura y estrategia')
+    h += bar('Sesión 1 · Medición: la base')
     h += '<main>\n' + cover(1, 'Viernes 4 dic 2026 · 9:00 – 13:00',
         'Una cuenta que la <em>IA de Google</em> puede hacer crecer.',
-        'Estructura de campañas, estrategias de oferta y presupuesto, audiencias, anuncios dinámicos y recursos: la base sobre la que se construye todo lo demás.',
-        ['Estructura', 'Concordancias y AI Max', 'Ad Rank', 'Smart Bidding', 'Audiencias', 'RSA y recursos'])
+        'Antes de la primera campaña: un sitio que convierte, Tag Manager, GA4 y la conversión de lead calificado. La base sobre la que se construye todo lo demás.',
+        ['Sitio con IA', 'GitHub + Vercel', 'Tag Manager', 'GA4', 'Lead calificado', 'Atribución'])
     h += BODY + '</main>\n'
     h += foot()
     write('sesion-1/index.html', h)
@@ -516,3 +516,9 @@ CONVENCIÓN DE NOMBRES: {naming}">
   <p class="lead">Todo el material del programa vive aquí: <a href="/edem/google-ads/">alexisoubran.com/edem/google-ads</a></p>
 </section>
 '''
+
+
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import compose as _compose
+BODY = _compose.S1
