@@ -23,7 +23,7 @@ HERO = r'''
         <div><strong style="font-size:22px">Alexis Soubran</strong><span>CEO &amp; Partner · Minimalist</span><small>Fractional CMO · autor de <i>Oops, I Bought It</i></small><small style="color:#1a73e8;font-weight:500">Sesiones 1 y 3</small></div>
       </div>
       <div class="prof" style="display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;text-align:left;padding:20px">
-        <div class="ph" style="width:120px;margin:0"><span class="mono" style="font-size:40px">MV</span></div>
+        <div class="ph" style="width:120px;margin:0"><img src="/edem/img/marlon-vazquez.jpg" alt="Marlon Vazquez"></div>
         <div><strong style="font-size:22px">Marlon Vazquez</strong><span>Director de Performance Marketing · Minimalist</span><small>9 años en campañas de alto rendimiento · Merca2.0</small><small style="color:#1a73e8;font-weight:500">Sesión 2</small></div>
       </div>
     </div>

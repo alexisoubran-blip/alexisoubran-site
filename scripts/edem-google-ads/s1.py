@@ -378,6 +378,118 @@ CONVENCIÓN DE NOMBRES: {naming}">
   </div>
 </section>
 
+
+<!-- ============ SOP · LO QUE HICIMOS EN CLASE ============ -->
+<section class="slide red" id="sop">
+  <p class="eyebrow">Paso a paso de la sesión del 4 de diciembre</p>
+  <p class="statement">Antes de la primera campaña, <em>el setup.</em> Si esto no está, la inversión se pierde.</p>
+  <p class="note">Esta sección es el SOP de lo que hicimos en vivo con el sitio de un participante. Repásenla con la grabación.</p>
+</section>
+
+<section class="slide light" id="sop-mapa">
+  <p class="eyebrow">SOP · El orden correcto</p>
+  <h2>Cinco piezas que se conectan <em>en este orden</em></h2>
+  <div class="flow" style="--n:5">
+    <div><span class="k">01</span><h3>Cuenta de Google Ads</h3><p>ads.google.com → Comenzar ahora → datos de la empresa y facturación.</p></div>
+    <div><span class="k">02</span><h3>Sitio web</h3><p>GitHub guarda los archivos, Vercel los publica. La IA lo construye.</p></div>
+    <div><span class="k">03</span><h3>Tag Manager</h3><p>El "chismoso": avisa cada clic, scroll y formulario a las plataformas.</p></div>
+    <div><span class="k">04</span><h3>Google Analytics 4</h3><p>Guarda y te muestra lo que pasa en el sitio.</p></div>
+    <div><span class="k">05</span><h3>Conversión en Google Ads</h3><p>El lead calificado como objetivo de las campañas.</p></div>
+  </div>
+  <p class="lead">Tag Manager <b>no guarda nada</b>: solo envía. Quien almacena es GA4, Google Ads, Meta, TikTok…</p>
+</section>
+
+<section class="slide gray" id="sop-sitio">
+  <p class="eyebrow">SOP · Paso 2 · Un sitio en una hora</p>
+  <h2>GitHub + Vercel + IA <em>(gratis)</em></h2>
+  <div class="split" style="margin-top:20px">
+    <ol class="steps" style="margin-top:0">
+      <li><div><b>GitHub: nuevo repositorio</b><span>Ponlo en <b>privado</b>. Es tu folder en internet.</span></div></li>
+      <li><div><b>Conecta GitHub y Vercel a tu IA</b><span>En Claude: conectores oficiales (verificados) de GitHub y Vercel.</span></div></li>
+      <li><div><b>Dale contexto, no un prompt eterno</b><span>Tu LinkedIn en captura completa (extensión GoFullPage), tu foto y una referencia visual de Pinterest.</span></div></li>
+      <li><div><b>Vercel: importar el repositorio</b><span>Framework "Other" y Deploy. Activa la verificación en dos pasos en todo.</span></div></li>
+      <li><div><b>Itera hablando</b><span>"Agrega un formulario", "optimiza para conversión con CTAs".</span></div></li>
+    </ol>
+    <div class="grid" style="margin-top:0">
+      <div class="card"><span class="k">Esfuerzo de la IA</span><p>Alto la primera vez, para que planee bien. Bajo para cambios pequeños: misma calidad, más rápido y más barato.</p></div>
+      <div class="card"><span class="k">¿Y Lovable?</span><p>Para apps con usuarios y base de datos (Supabase). Para sitios: GitHub + Vercel.</p></div>
+      <div class="card"><span class="k">¿Y WordPress?</span><p>Tag Manager se instala con un plugin. Para B2B conviene migrar a algo más ligero (Framer o GitHub + Vercel).</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide light" id="sop-gtm">
+  <p class="eyebrow">SOP · Paso 3 · Tag Manager</p>
+  <h2>Variables, activadores y etiquetas</h2>
+  <div class="grid g3">
+    <div class="card"><span class="k">Variables</span><h3>Lo que describe cada acción</h3><p>Como tu estatura o tu idioma te describen a ti. Habilita al menos las de <b>clics, formularios y desplazamiento</b> (Variables → Configurar).</p></div>
+    <div class="card"><span class="k">Activadores</span><h3>Cuándo pasa algo</h3><p>"Clic en todos los elementos", "envío de formulario", "lead_calificado".</p></div>
+    <div class="card"><span class="k">Etiquetas</span><h3>A quién se lo cuenta</h3><p>GA4, Google Ads, Meta… Cada etiqueta se dispara con un activador.</p></div>
+  </div>
+  <ol class="steps">
+    <li><div><b>Crear cuenta y contenedor Web</b><span>tagmanager.google.com · nombre, país, URL.</span></div></li>
+    <li><div><b>Instalar el código</b><span>Con CMS: plugin. Sin CMS: pídele a la IA que pegue los dos fragmentos (head y body) del ID GTM-XXXX.</span></div></li>
+    <li><div><b>Vista previa (Tag Assistant)</b><span>Navega tu sitio y mira qué se dispara antes de publicar.</span></div></li>
+    <li><div><b>Enviar y publicar</b><span>Sin publicar, nada de esto existe para las plataformas.</span></div></li>
+  </ol>
+</section>
+
+<section class="slide gray" id="sop-form">
+  <p class="eyebrow">SOP · El formulario que califica</p>
+  <h2>Un formulario es una herramienta de <em>perfilamiento</em></h2>
+  <div class="grid g2">
+    <div class="card"><span class="k">Paso a paso (priming)</span><p>Primero lo fácil (qué necesitas), luego lo que califica (tamaño, urgencia, volumen) y al final el contacto. Íconos, progreso y selección visual.</p></div>
+    <div class="card"><span class="k">Campos que califican</span><p>En logística: industria, contenedores al año, aduanas, recurrencia. Define qué es un buen cliente para tu negocio.</p></div>
+    <div class="card"><span class="k">Dos eventos</span><p><b>lead_calificado</b> y <b>lead_no_calificado</b>. Google debe aprender la diferencia.</p></div>
+    <div class="card hl"><span class="k">Caso real</span><p>Un cliente B2B de servicios financieros agregó RFC al formulario: bajó el volumen, subió la calidad y ventas recibía leads ya perfilados.</p></div>
+  </div>
+  <p class="small" style="margin-top:14px">Más campos = menos respuestas. Se prueba con dos versiones y gana la que trae más clientes, no más formularios.</p>
+</section>
+
+<section class="slide light" id="sop-ga4">
+  <p class="eyebrow">SOP · Pasos 4 y contenedor con IA</p>
+  <h2>GA4 y el contenedor que antes <em>tomaba semanas</em></h2>
+  <div class="split" style="margin-top:20px">
+    <ol class="steps" style="margin-top:0">
+      <li><div><b>GA4: Admin → Crear cuenta</b><span>Propiedad con país México y moneda MXN. Flujo de datos Web con la URL.</span></div></li>
+      <li><div><b>Etiqueta de Google en GTM</b><span>Con el ID de medición G-XXXX. Revisa en Informes → Tiempo real.</span></div></li>
+    </ol>
+    <ol class="steps" style="margin-top:0">
+      <li><div><b>Pide a la IA el contenedor</b><span>Con captura del sitio: "todas las etiquetas y activadores, con el scoring del formulario, en un contenedor para importar".</span></div></li>
+      <li><div><b>Admin → Importar contenedor</b><span>Sitio nuevo: <b>sobrescribir</b>. Sitio con etiquetas existentes: <b>combinar</b>.</span></div></li>
+      <li><div><b>Vista previa y publicar</b><span>Verifica form_start, form_step, form_submit y lead_calificado.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide gray" id="sop-conversion">
+  <p class="eyebrow">SOP · Paso 5 · La conversión en Google Ads</p>
+  <h2>Objetivos → Conversiones → <em>Nueva acción de conversión</em></h2>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Configuración</th><th>Qué elegimos</th><th>Por qué</th></tr>
+    <tr><td>Nombre</td><td>El mismo del evento: lead_calificado</td><td>Estandarizar para que cualquiera lo entienda</td></tr>
+    <tr><td>Valor</td><td>Ticket × tasa de cierre (en clase: $3,000)</td><td>Le dice a Google cuánto vale cada lead</td></tr>
+    <tr><td>Recuento</td><td>Una (leads) · Cada una (compras)</td><td>Un formulario repetido no son dos clientes</td></tr>
+    <tr><td>Acción</td><td>Primaria: lead calificado o venta · Secundaria: lead no calificado, carrito</td><td>La IA optimiza solo hacia las primarias</td></tr>
+    <tr><td>Ventana de clic</td><td>90 días en B2B con decisión larga</td><td>Ajusta al tiempo real de decisión de tu cliente</td></tr>
+    <tr><td>Ventana de vista con interacción</td><td>1 a 3 días (máximo 7 en B2B pesado)</td><td>Ventanas largas = conversiones "fantasma" que cada plataforma se atribuye</td></tr>
+    <tr><td>Atribución</td><td>Basada en datos</td><td>Una sola fuente de verdad para todas las plataformas</td></tr>
+  </table></div>
+  <p class="small" style="margin-top:12px">Después: en GTM, etiqueta de conversión de Google Ads con el ID y la etiqueta de conversión, disparada por el activador lead_calificado.</p>
+</section>
+
+<section class="slide light" id="sop-paleta">
+  <p class="eyebrow">SOP · El ejercicio de la paleta</p>
+  <h2>¿Qué anuncio <em>vendió la paleta?</em></h2>
+  <div class="grid g4">
+    <div class="card"><span class="k">La tele en la mañana</span><p>Te enteraste de que existía.</p></div>
+    <div class="card"><span class="k">El anuncio en la calle</span><p>Se te antojó más.</p></div>
+    <div class="card"><span class="k">La tienda de la esquina</span><p>Estaba disponible.</p></div>
+    <div class="card"><span class="k">La tele en la noche</span><p>Te recordó pedir los 10 pesos.</p></div>
+  </div>
+  <p class="lead">Todos contribuyeron. Si apagas uno, los demás venden menos. Eso es la <b>atribución</b>: si YouTube genera la búsqueda de marca y lo apagas, la búsqueda de marca se cae.</p>
+</section>
+
 <section class="slide gray" id="cierre">
   <p class="eyebrow">Cierre <span class="time">12:50</span></p>
   <h2>Tres ideas para llevarse</h2>
@@ -393,8 +505,8 @@ CONVENCIÓN DE NOMBRES: {naming}">
   <h2>Tarea</h2>
   <div class="grid g3">
     <div class="card num-card"><span class="k">01</span><h3>Certificación en Skillshop</h3><p>Empieza la certificación de Google Ads de Búsqueda en Skillshop. Es gratuita y es la misma que exige Google a las agencias Partner.</p></div>
-    <div class="card num-card"><span class="k">02</span><h3>Acceso a GA4</h3><p>Ten a la mano tu propiedad de GA4 o entra a la cuenta de demostración de Google Analytics. La sesión 2 es de datos.</p></div>
-    <div class="card num-card"><span class="k">03</span><h3>Tus números</h3><p>Ticket promedio, margen y tasa de conversión de tu negocio. Los vamos a usar en la calculadora de ROAS.</p></div>
+    <div class="card num-card"><span class="k">02</span><h3>Tu setup completo</h3><p>Cuentas de GitHub y Vercel, tu sitio (personal o de la empresa), Tag Manager y GA4 instalados y un formulario que califique. Comparte el link en el grupo.</p></div>
+    <div class="card num-card"><span class="k">03</span><h3>Tus números</h3><p>Ticket promedio, margen, tasa de cierre y cuánto tarda tu cliente en decidir. Los usamos en la sesión 2.</p></div>
   </div>
 </section>
 

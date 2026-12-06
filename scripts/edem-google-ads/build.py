@@ -79,7 +79,7 @@ PROFS = {
       <small style="margin-top:14px;color:#202124;font-weight:500">{date}</small>
     </div>''',
  'marlon': '''<div class="prof">
-      <div class="ph"><span class="mono">MV</span></div>
+      <div class="ph"><img src="/edem/img/marlon-vazquez.jpg" alt="Marlon Vazquez" width="640" height="640"></div>
       <strong>Marlon Vazquez</strong>
       <span>Director de Performance Marketing · Minimalist</span>
       <small>9 años en campañas de alto rendimiento · conferencista en Merca2.0</small>
