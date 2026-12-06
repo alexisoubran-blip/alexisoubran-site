@@ -96,18 +96,18 @@ S2 = '\n\n'.join([
     sec('s2', 'repaso-setup'),
     sec('x', 'madurez'),
     retag('s1', 'b1', 1).replace('<span class="time">9:20</span>', ''),
-] + [sec('x', 'objetivos')] + [retag('s1', 'tipos', 1), sec('x', 'pmax'), sec('x', 'binet')] + [retag('s1', i, 1) for i in ['estructura', 'reglas-estructura', 'concordancias', 'negativas', 'ai-max']] + [sec('x', 'search-ahora')] + [
+] + [sec('x', 'objetivos'), sec('x', 'escena-busqueda')] + [retag('s1', 'tipos', 1), sec('x', 'escena-shopping'), sec('x', 'pmax'), sec('x', 'escena-pmax'), sec('x', 'binet')] + [retag('s1', i, 1) for i in ['estructura', 'reglas-estructura', 'concordancias']] + [sec('x', 'escena-match')] + [retag('s1', i, 1) for i in ['negativas', 'ai-max']] + [sec('x', 'search-ahora')] + [
     sec('s1', 'taller-1', eyebrow='Taller <span class="time">10:10 · 30 min</span>').replace(
         'Al final, 3 personas la presentan en 2 minutos.',
         'Después, una persona la crea en vivo en Google Ads: campaña de Búsqueda optimizando hacia lead_calificado.'),
     brk('10:40 – 10:55', 'hablar de dinero.'),
     stmt('b2', 'Bloque 2 · Oferta y presupuesto', 'No compras clics. Compras la <em>probabilidad de una venta.</em>', '10:55'),
-] + [retag('s1', i, 2) for i in ['adrank', 'calidad', 'estrategias', 'escalera']] + [retag('s2', i, 2) for i in ['senales', 'metas', 'valor']] + [sec('x', 'senal-negocio'), sec('x', 'algoritmo'), sec('x', 'hipotesis')] + [retag('s2', i, 2) for i in ['casos', 'ajustes', 'experimentos']] + [
+] + [retag('s1', 'adrank', 2), sec('x', 'escena-subasta')] + [retag('s1', i, 2) for i in ['calidad', 'estrategias', 'escalera']] + [retag('s2', i, 2) for i in ['senales', 'metas', 'valor']] + [sec('x', 'senal-negocio'), sec('x', 'algoritmo'), sec('x', 'hipotesis')] + [retag('s2', i, 2) for i in ['casos', 'ajustes', 'experimentos']] + [
     retag('s1', 'presupuesto', 2), retag('s1', 'calculadora', 2),
     stmt('b3', 'Bloque 3 · Audiencias', 'La palabra clave dice <em>qué</em> quieren. La audiencia dice <em>quiénes</em> son.', '11:45'),
     retag('s1', 'tipos-audiencia', 3), retag('s1', 'observacion', 3),
     stmt('b4', 'Bloque 4 · Anuncios y recursos', 'Tu anuncio es un set de piezas. <em>Google lo arma</em> para cada búsqueda.', '12:10'),
-] + [retag('s1', i, 4) for i in ['rsa-reglas', 'recursos', 'dinamicos']] + [sec('x', 'abcd')] + [
+] + [retag('s1', 'rsa-reglas', 4), sec('x', 'escena-anuncio')] + [retag('s1', i, 4) for i in ['recursos', 'dinamicos']] + [sec('x', 'abcd')] + [
     sec('s1', 'taller-rsa', eyebrow='Taller <span class="time">12:30 · 15 min</span>'),
     sec('s1', 'checklist'),
     cierre('gray', 'Tres ideas para llevarse', [
@@ -144,7 +144,7 @@ S3 = '\n\n'.join([
 ] + [retag('s3', i, 2) for i in ['ventanas', 'segmentos', 'mensajes', 'post-click', 'whatsapp']] + [
     brk('10:45 – 11:00', 'automatizar.'),
     stmt('b3', 'Bloque 3 · Automatización e integraciones', 'Automatiza lo repetible. <em>Revisa lo importante.</em>', '11:00'),
-] + [retag('s3', i, 3) for i in ['niveles', 'reglas', 'script', 'recomendaciones', 'offline']] + [sec('x', 'ec4l')] + [retag('s3', i, 3) for i in ['pharma', 'wordpress-meta', 'herramientas']] + [
+] + [retag('s3', i, 3) for i in ['niveles', 'reglas', 'script', 'recomendaciones', 'offline']] + [sec('x', 'escena-offline'), sec('x', 'ec4l')] + [retag('s3', i, 3) for i in ['pharma', 'wordpress-meta', 'herramientas']] + [
     retag('s3', 'geo', 4).replace('<p class="eyebrow">Bloque 4 · Lo prometido</p>', '<p class="eyebrow">Bloque 4 · Lo prometido <span class="time">11:45</span></p>'),
     retag('s3', 'geo-pasos', 4),
     sec('s3', 'proyecto', eyebrow='Proyecto final <span class="time">12:10 · 20 min de trabajo</span>').replace('data-timer="25">Iniciar 25 min', 'data-timer="20">Iniciar 20 min'),

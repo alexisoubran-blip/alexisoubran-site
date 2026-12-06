@@ -95,6 +95,7 @@ def foot_scripts(extra=''):
 <script src="/edem/google-ads/gads-charts.js" defer></script>
 <script src="/edem/google-ads/gads.js" defer></script>
 <script src="/edem/google-ads/gads-fx.js" defer></script>
+<script src="/edem/google-ads/gads-scenes.js" defer></script>
 {extra}
 </body>
 </html>
