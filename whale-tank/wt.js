@@ -203,7 +203,7 @@
 /* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
 (function(){
   var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
-  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq,.agenda > li,.fnl > li,.hslist > li,.gantt li,.route > li,.ofl > .col,.tecl > li,.rl > li,.fx3 > div,.tri > div,.sr';
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq,.agenda > li,.fnl > li,.hslist > li,.gantt li,.route > li,.ofl > .col,.tecl > li,.rl > li,.fx3 > div,.tri > div,.sr,.recs > li';
   var SKIP={'hero-media':1,'hero-shade':1,'note':1};
   var secs=[].slice.call(document.querySelectorAll('.sec'));
   secs.forEach(function(s){
