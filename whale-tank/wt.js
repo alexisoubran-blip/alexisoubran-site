@@ -32,7 +32,7 @@
     var d=secs.length>1?i/(secs.length-1):0;rail.style.setProperty('--depth',d);
     var mn=$('#mnow');if(mn&&ci>-1)mn.textContent=links[ci].textContent;var mp=$('#mprog');if(mp)mp.style.width=(d*100)+'%';}
   addEventListener('scroll',paint,{passive:true});
-  function go(n){var i=Math.max(0,Math.min(secs.length-1,cur()+n));secs[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+  function go(n){var c=secs[cur()];if(c&&c.__step&&c.__step(n))return;var i=Math.max(0,Math.min(secs.length-1,cur()+n));secs[i].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
   document.addEventListener('keydown',function(e){var t=e.target.tagName;if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT'||e.metaKey||e.ctrlKey||e.altKey)return;
     if(['ArrowDown','PageDown',' ','ArrowRight'].indexOf(e.key)>-1&&!(t==='BUTTON'&&e.key===' ')){e.preventDefault();go(1);}
     else if(['ArrowUp','PageUp','ArrowLeft'].indexOf(e.key)>-1){e.preventDefault();go(-1);}
@@ -191,11 +191,11 @@
 /* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
 (function(){
   var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
-  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.plat > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow';
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow';
   var SKIP={'hero-media':1,'hero-shade':1,'note':1};
   var secs=[].slice.call(document.querySelectorAll('.sec'));
   secs.forEach(function(s){
-    if(s.id==='inicio')return;
+    if(s.id==='inicio'||s.hasAttribute('data-scrolly'))return;
     var items=[].slice.call(s.querySelectorAll(GRID)),parents=[];
     items.forEach(function(x){if(parents.indexOf(x.parentNode)<0)parents.push(x.parentNode);});
     var list=[];
@@ -234,4 +234,28 @@
   // Al reordenar la tabla, las barras vuelven a crecer en cascada
   var mt=document.getElementById('matrix');
   if(mt&&window.MutationObserver)new MutationObserver(function(){[].slice.call(mt.querySelectorAll('tbody tr')).forEach(function(r,i){r.style.setProperty('--r',i);});}).observe(mt,{childList:true,subtree:true});
+})();
+
+
+/* ===== Secciones por pasos: una cosa por scroll ===== */
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [].slice.call(document.querySelectorAll('[data-scrolly]')).forEach(function(sec){
+    var items=[].slice.call(sec.querySelectorAll('.st')),n=items.length,btns=[].slice.call(sec.querySelectorAll('.srail button')),cnt=sec.querySelector('.cnt b'),last=-1;
+    if(!n)return;
+    sec.classList.add('scrolly');sec.style.setProperty('--n',n);
+    for(var k=1;k<n;k++){var a=document.createElement('span');a.className='snap';a.style.top='calc('+k+' * var(--step))';a.setAttribute('aria-hidden','true');sec.appendChild(a);}
+    function stepH(){return innerHeight*.7;}
+    function top(){return scrollY+sec.getBoundingClientRect().top;}
+    function idx(){var p=(scrollY-top())/stepH();return Math.max(0,Math.min(n-1,Math.floor(p+.5)));}
+    function paint(){var i=idx();if(i===last)return;last=i;
+      items.forEach(function(it,k){it.classList.toggle('on',k===i);it.classList.toggle('past',k<i);it.setAttribute('aria-hidden',k===i?'false':'true');});
+      btns.forEach(function(b,k){b.classList.toggle('on',k===i);b.classList.toggle('done',k<i);});
+      if(cnt)cnt.textContent=('0'+(i+1)).slice(-2);
+      if(sec.getBoundingClientRect().top<innerHeight*.6)sec.classList.add('in');}
+    function goTo(i){scrollTo({top:top()+i*stepH()+1,behavior:reduce?'auto':'smooth'});}
+    btns.forEach(function(b,k){b.addEventListener('click',function(){goTo(k);});});
+    sec.__step=function(d){var r=sec.getBoundingClientRect();if(r.top>innerHeight*.4)return false;var i=idx()+d;if(i<0||i>n-1)return false;goTo(i);return true;};
+    addEventListener('scroll',paint,{passive:true});addEventListener('resize',function(){last=-1;paint();});paint();
+  });
 })();
