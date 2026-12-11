@@ -543,3 +543,101 @@ html[data-lang="es"] .tbtn.lang [data-l="es"],html[data-lang="en"] .tbtn.lang [d
 .ck label:has(input:checked) span{color:var(--kelp);text-decoration:line-through;text-decoration-color:rgba(167,177,170,.5)}
 @media (max-width:1000px){.ckgrid{column-count:2}}
 @media (max-width:640px){.ckgrid{column-count:1}}
+
+/* ===================== Pulido v2: escala y ritmo ===================== */
+body{font-size:clamp(16px,1.08vw,18px);font-weight:350}
+h2{font-size:clamp(28px,3.25vw,56px);line-height:1.02;max-width:22ch}
+h3{font-size:clamp(18px,1.3vw,22px);line-height:1.25}
+.lbl,.where{font-size:12px;letter-spacing:.2em;margin-bottom:22px}
+.lead{font-size:clamp(18px,1.38vw,23px);line-height:1.5;font-weight:300;color:rgba(242,241,234,.8);max-width:58ch;margin-top:26px}
+.say + .lead{margin-top:30px}
+#inicio h1{font-size:clamp(38px,5vw,92px);line-height:.98;max-width:19ch}
+#inicio .lead{font-size:clamp(20px,1.75vw,30px);color:var(--lime);font-weight:300;margin-top:34px;max-width:34ch}
+.pull{font-size:clamp(20px,1.65vw,27px);line-height:1.4;margin-top:40px}
+.cols p,.cols ul,.leaks p,.plat p,.trio p,.big4 p,.chain p,.tl p,.stage li,.stage p,.who p,.case-n span{font-size:16px;line-height:1.55}
+.leaks .fix{font-size:15.5px}
+.ck label{font-size:15.5px}
+.small,.src,.case figcaption,.strip figcaption,figcaption{font-size:14px;line-height:1.55}
+.mx{font-size:15px}
+.mx td{padding:10px 6px}
+.mx td:first-child small{font-size:12.5px}
+.tl time{font-size:clamp(22px,1.8vw,30px)}
+.tl li{padding-right:22px}
+.chain{margin-top:56px}
+.chain h3{margin:14px 0 8px}
+.cols,.leaks,.plat,.ckgrid,.big4,.trio{margin-top:48px}
+.who{margin-top:40px}
+.who a{font-size:14.5px}
+.fnums strong{font-size:clamp(34px,3.4vw,56px)}
+.case-n strong{font-size:clamp(40px,4vw,68px)}
+@media (min-width:1500px){.sec > *{max-width:1180px}}
+@media (max-width:640px){
+  .lead{font-size:18px}
+  #inicio .lead{font-size:21px}
+  .cols p,.leaks p,.plat p,.trio p,.big4 p,.chain p,.tl p{font-size:16px}
+}
+
+/* ===================== Animaciones ===================== */
+@media (prefers-reduced-motion:no-preference){
+  html.anim .rv{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 75ms + 60ms)}
+  html.anim .sec.in .rv{opacity:1;transform:none}
+  html.anim h2.rv{transform:translateY(34px);clip-path:inset(0 0 100% 0);transition:opacity .8s,transform 1s cubic-bezier(.2,.7,.2,1),clip-path 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 75ms + 60ms)}
+  html.anim .sec.in h2.rv{clip-path:inset(0 0 -10% 0)}
+
+  /* Portada: una sola secuencia */
+  html.anim #inicio .hero-media img{animation:wtKen 16s cubic-bezier(.2,.6,.2,1) both}
+  html.anim #inicio .where{animation:wtFade .8s .1s both}
+  html.anim #inicio h1{animation:wtRise 1.2s cubic-bezier(.2,.7,.2,1) .3s both}
+  html.anim #inicio .lead{animation:wtUp 1s cubic-bezier(.2,.7,.2,1) 1.3s both}
+  @keyframes wtKen{from{transform:scale(1.14)}to{transform:scale(1)}}
+  @keyframes wtFade{from{opacity:0}}
+  @keyframes wtUp{from{opacity:0;transform:translateY(22px)}}
+  @keyframes wtRise{from{opacity:0;transform:translateY(46px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(0 0 -10% 0)}}
+
+  /* Bitso: la flecha se dibuja y 3M aterriza */
+  html.anim #bitso .jump > i{transform:scaleX(0);transform-origin:left center;transition:transform 1.4s cubic-bezier(.65,0,.25,1) .6s}
+  html.anim #bitso.in .jump > i{transform:none}
+  html.anim .jump .to strong.land{animation:wtLand .7s cubic-bezier(.2,1.4,.4,1)}
+  @keyframes wtLand{0%{transform:scale(1)}40%{transform:scale(1.06);text-shadow:0 0 90px rgba(233,122,67,.7)}100%{transform:scale(1)}}
+
+  /* Línea de tiempo */
+  html.anim .tl::before{transform:scaleX(0);transform-origin:left center;transition:transform 1.8s cubic-bezier(.65,0,.25,1) .2s}
+  html.anim .sec.in .tl::before{transform:none}
+  html.anim .sec.in .tl li.peak::before{animation:wtPulse 2.6s ease-in-out 1.8s infinite}
+  @keyframes wtPulse{0%,100%{box-shadow:0 0 0 8px rgba(209,68,20,.2),0 0 42px rgba(209,68,20,.28)}50%{box-shadow:0 0 0 16px rgba(209,68,20,.08),0 0 70px rgba(209,68,20,.45)}}
+
+  /* Curva de Bitso: se dibuja */
+  html.anim #bitso-curva .ln{stroke-dasharray:1;stroke-dashoffset:1}
+  html.anim #bitso-curva .ar{opacity:0;transition:opacity 1s 1.8s}
+  html.anim #bitso-curva.in .ln{animation:wtDraw 2.4s cubic-bezier(.55,0,.2,1) .3s forwards}
+  html.anim #bitso-curva.in .ar{opacity:1}
+  @keyframes wtDraw{to{stroke-dashoffset:0}}
+
+  /* Tabla: barras de visibilidad crecen en cascada */
+  html.anim #tabla .bar2 em{transform-origin:left center}
+  html.anim #tabla.in .bar2 em{animation:wtGrow 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--r,0) * 40ms + .35s)}
+  @keyframes wtGrow{from{transform:scaleX(0)}}
+  html.anim #tabla.in .mx tbody tr{animation:wtFade .5s both;animation-delay:calc(var(--r,0) * 40ms + .2s)}
+
+  /* Pasos numerados: el círculo aparece */
+  html.anim .chain li.rv::before{transform:scale(0);transition:transform .5s cubic-bezier(.2,1.5,.4,1);transition-delay:calc(var(--i,0) * 75ms + 300ms)}
+  html.anim .sec.in .chain li.rv::before{transform:none}
+
+  /* Citas: la barra lateral crece */
+  html.anim .pull.rv{border-left-color:transparent;background:linear-gradient(var(--turq),var(--turq)) left top/3px 0 no-repeat;transition:opacity .75s,transform .9s,background-size 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0) * 75ms + 60ms)}
+  html.anim .sec.in .pull.rv{background-size:3px 100%}
+
+  /* Muro de logos y fotos */
+  html.anim .wall.rv img{transform:scale(1.04);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+  html.anim .sec.in .wall.rv img{transform:none}
+
+  /* Checklist */
+  .ck input:checked{animation:wtTick .35s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes wtTick{0%{transform:scale(.6)}100%{transform:scale(1)}}
+
+  /* Botones y tarjetas al pasar el cursor */
+  .leaks li,.plat li,.ck,.press li a,.feature{transition:border-color .25s,transform .25s,background .25s}
+  .leaks li:hover,.plat li:hover{border-color:rgba(233,122,67,.45);transform:translateY(-3px)}
+  .feature:hover{transform:translateY(-3px)}
+}
+#inicio h1{font-size:clamp(34px,4.3vw,78px);line-height:1;max-width:23ch}

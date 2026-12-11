@@ -1,6 +1,6 @@
 /* Whale Tank 2026 · idioma, navegación, sonar, preparación, tabla, fichas, curva y calculadora */
 (function(){
-  var W=window.WT||[], H=document.documentElement;
+  var W=window.WT||[], H=document.documentElement, HASH0=location.hash;
   var $=function(s,r){return (r||document).querySelector(s);}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
   var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
   var slug=function(d){return d.replace(/\W+/g,'-');};
@@ -145,7 +145,7 @@
     o+='<text x="'+(X(2016)+16)+'" y="'+(Tp+28)+'" font-size="14" fill="#E97A43" font-family="Sora,sans-serif" font-weight="600">'+T('Con Minimalist en el equipo','With Minimalist on the team')+'</text>';
     o+='<line x1="'+Lx+'" x2="'+Rr+'" y1="'+B+'" y2="'+B+'" stroke="rgba(242,241,234,.2)"/>';
     [2014,2016,2018,2019,2020,2021].forEach(function(y){o+='<text x="'+X(y)+'" y="'+(B+26)+'" text-anchor="middle" font-size="14" fill="#A7B1AA" font-family="Sora,sans-serif">'+y+'</text>';});
-    o+='<path d="'+d+' L'+X(2021.35)+' '+B+' L'+X(2014)+' '+B+' Z" fill="url(#cg)"/><path d="'+d+'" fill="none" stroke="#E97A43" stroke-width="4" stroke-linecap="round"/>';
+    o+='<path class="ar" d="'+d+' L'+X(2021.35)+' '+B+' L'+X(2014)+' '+B+' Z" fill="url(#cg)"/><path class="ln" pathLength="1" d="'+d+'" fill="none" stroke="#E97A43" stroke-width="4" stroke-linecap="round"/>';
     o+='<circle cx="'+X(2020.55)+'" cy="'+Y(1)+'" r="7" fill="#F2F1EA"/><text x="'+(X(2020.55)-16)+'" y="'+(Y(1)+5)+'" text-anchor="end" font-size="15" fill="#F2F1EA" font-family="Sora,sans-serif" font-weight="600">'+T('1 millón de clientes, a los 6 años','1 million customers, after 6 years')+'</text>';
     o+='<circle cx="'+X(2021.35)+'" cy="'+Y(2)+'" r="9" fill="#E97A43"/><text x="'+(X(2021.35)-18)+'" y="'+(Y(2)+5)+'" text-anchor="end" font-size="15" fill="#E97A43" font-family="Sora,sans-serif" font-weight="600">'+T('2 millones, menos de 10 meses después','2 million, less than 10 months later')+'</text>';
     cv.innerHTML='<svg viewBox="0 0 1000 320" role="img" aria-label="'+T('Clientes de Bitso: seis años al primer millón y menos de diez meses al segundo','Bitso customers: six years to the first million and less than ten months to the second')+'">'+o+'</svg><p class="small" style="margin-top:10px">'+T('Hitos públicos de Bitso, mayo de 2021. La forma de la curva entre hitos es ilustrativa.','Public Bitso milestones, May 2021. The shape of the curve between milestones is illustrative.')+'</p>';}
@@ -170,7 +170,7 @@
   /* arranque */
   if(L()==='en')swapStatic();
   renderAll();paint();
-  var h=location.hash.match(/^#s-(.+)$/);
+  var h=HASH0.match(/^#s-(.+)$/);
   if(h){var m=W.filter(function(x){return slug(x.d)===h[1];})[0];if(m)setTimeout(function(){pick(m.d,true);},60);}
 })();
 
@@ -185,4 +185,53 @@
   ins.forEach(function(i){i.checked=!!saved[i.value];i.addEventListener('change',function(){saved[i.value]=i.checked;
     try{localStorage.setItem(K,JSON.stringify(saved));}catch(e){}upd();});});
   upd();
+})();
+
+
+/* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
+(function(){
+  var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.plat > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li';
+  var SKIP={'hero-media':1,'hero-shade':1,'note':1};
+  var secs=[].slice.call(document.querySelectorAll('.sec'));
+  secs.forEach(function(s){
+    if(s.id==='inicio')return;
+    var items=[].slice.call(s.querySelectorAll(GRID)),parents=[];
+    items.forEach(function(x){if(parents.indexOf(x.parentNode)<0)parents.push(x.parentNode);});
+    var list=[];
+    [].slice.call(s.children).forEach(function(c){
+      if(SKIP[c.className]||c.classList.contains('note'))return;
+      if(parents.indexOf(c)>=0){[].slice.call(c.children).forEach(function(k){if(items.indexOf(k)>=0)list.push(k);});return;}
+      var inner=[].slice.call(c.querySelectorAll(GRID));
+      if(inner.length&&c.classList.contains('hero')){[].slice.call(c.children).forEach(function(k){list.push(k);});return;}
+      list.push(c);
+    });
+    list.forEach(function(el,i){el.classList.add('rv');el.style.setProperty('--i',Math.min(i,12));});
+  });
+  function fmt(v,dec,sep){var s=v.toFixed(dec);if(sep){var p=s.split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',');s=p.join('.');}return s;}
+  function count(el,dur){
+    if(el.querySelector('[data-n]'))return;
+    var t=el.firstChild&&el.firstChild.nodeType===3?el.firstChild:null;if(!t)return;
+    var m=t.nodeValue.match(/^(\D*?)([\d][\d,]*(?:\.\d+)?)(.*)$/);if(!m)return;
+    var raw=m[2],sep=raw.indexOf(',')>=0,num=parseFloat(raw.replace(/,/g,'')),dec=(raw.split('.')[1]||'').length,orig=t.nodeValue,t0=null;
+    function step(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/dur),e=1-Math.pow(1-k,3);
+      t.nodeValue=m[1]+fmt(num*e,dec,sep)+m[3];if(k<1)requestAnimationFrame(step);else t.nodeValue=orig;}
+    requestAnimationFrame(step);
+  }
+  function money(v){return v>=1e6?(Math.round(v/1e5)/10).toString().replace(/\.0$/,'')+'M':Math.round(v/1e3)+'K';}
+  function jump(s){var to=s.querySelector('.jump .to strong');if(!to)return;var orig=to.textContent,t0=null,a=6000,b=3000000;
+    to.textContent='USD 6K';
+    setTimeout(function(){requestAnimationFrame(function st(ts){if(!t0)t0=ts;var k=Math.min(1,(ts-t0)/1700),e=k*k*k;
+      var v=a*Math.pow(b/a,e);to.textContent='USD '+money(v);if(k<1)requestAnimationFrame(st);else{to.textContent=orig;to.classList.add('land');}});},650);}
+  var CNT='.big4 strong,.big4 [data-n],.case-n strong,.fnums strong,.rd strong,.res div > strong';
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var s=e.target;
+      if(s.classList.contains('in'))return;s.classList.add('in');io.unobserve(s);
+      [].slice.call(s.querySelectorAll(CNT)).forEach(function(el,i){setTimeout(function(){count(el,1300);},250+i*90);});
+      if(s.id==='bitso')jump(s);
+      if(s.id==='tabla')[].slice.call(s.querySelectorAll('.mx tbody tr')).forEach(function(r,i){r.style.setProperty('--r',i);});
+    });},{threshold:.18});
+  secs.forEach(function(s){io.observe(s);});
+  // Al reordenar la tabla, las barras vuelven a crecer en cascada
+  var mt=document.getElementById('matrix');
+  if(mt&&window.MutationObserver)new MutationObserver(function(){[].slice.call(mt.querySelectorAll('tbody tr')).forEach(function(r,i){r.style.setProperty('--r',i);});}).observe(mt,{childList:true,subtree:true});
 })();
