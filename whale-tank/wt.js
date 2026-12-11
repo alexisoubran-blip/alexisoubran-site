@@ -191,7 +191,7 @@
 /* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
 (function(){
   var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
-  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.plat > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li';
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.plat > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow';
   var SKIP={'hero-media':1,'hero-shade':1,'note':1};
   var secs=[].slice.call(document.querySelectorAll('.sec'));
   secs.forEach(function(s){

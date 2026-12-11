@@ -277,9 +277,70 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <li><h3>Tag Manager</h3><p data-en="One place for every tag. It reports what happens; it doesn't store it.">Un solo lugar para todas las etiquetas. Avisa lo que pasa, no lo guarda.</p></li>
     <li><h3 data-en="GA4 or PostHog">GA4 o PostHog</h3><p data-en="The events that matter: sign-up, qualified lead, purchase.">Los eventos que valen: registro, lead calificado, compra.</p></li>
     <li><h3 data-en="Pixels with API">Pixeles con API</h3><p data-en="Meta, TikTok or LinkedIn, plus their server-side conversion API.">Meta, TikTok o LinkedIn, más su API de conversiones desde el servidor.</p></li>
+    <li><h3 data-en="App: SDK, MMP and SKAN">App: SDK, MMP y SKAN</h3><p data-en="If you have an app: each platform's SDK or an MMP, and an iOS plan for SKAN.">Si tienen app: el SDK de cada plataforma o un MMP, y un plan para SKAN en iOS.</p></li>
     <li><h3>CRM</h3><p data-en="From lead to customer to revenue. That's how real CAC is calculated.">De lead a cliente y a ingreso. Así se calcula el CAC real.</p></li>
   </ol>
   <div class="who"><p data-en="No conversion analytics today">Sin analítica de conversiones hoy</p><div data-who="an:n"></div></div>
+</section>
+
+<section class="sec" id="flujo" data-ch="medicion">
+  <p class="lbl" data-en="Measurement · how it connects">Medición · cómo se conecta</p>
+  <h2 data-en="How a conversion travels to the algorithm">Cómo viaja una conversión hasta el algoritmo</h2>
+  <ol class="flow">
+    <li class="node"><span class="tool" data-en="Site or app">Sitio o app</span><h3 data-en="The action">La acción</h3><p data-en="Someone signs up, leaves their details or pays.">Alguien se registra, deja sus datos o paga.</p></li>
+    <li class="node"><span class="tool">Tag Manager · SDK</span><h3 data-en="The event">El evento</h3><p data-en="Detects it and classifies it: qualified lead or not.">Lo detecta y lo clasifica: lead calificado o no.</p></li>
+    <li class="node"><span class="tool">GA4 · MMP</span><h3 data-en="The record">El registro</h3><p data-en="Stores it and attributes it to a channel.">Lo guarda y lo atribuye a un canal.</p></li>
+    <li class="node"><span class="tool">Google · Meta · TikTok</span><h3 data-en="The conversion">La conversión</h3><p data-en="Counts it as the primary goal, with value and window.">La cuenta como objetivo principal, con valor y ventana.</p></li>
+    <li class="node hot"><span class="tool" data-en="Bidding AI">IA de puja</span><h3 data-en="It learns">Aprende</h3><p data-en="Looks for more people like the ones who were worth it.">Busca más personas como las que sí valieron.</p></li>
+  </ol>
+  <div class="loop"><span class="tool">CRM</span><p data-en="<b>The return trip.</b> Qualified leads, closed sales and real value go back to the platforms as offline conversions or through the API, ideally every day."><b>El viaje de regreso.</b> Leads calificados, ventas cerradas y valor real regresan a las plataformas como conversiones offline o por API, idealmente cada día.</p></div>
+  <div class="dedupe">
+    <span class="pillx" data-en="Pixel · browser">Pixel · navegador</span><span class="plus">+</span><span class="pillx" data-en="API · server">API · servidor</span><span class="eq" aria-hidden="true"></span><span class="pillx one" data-en="Same event_id = counted once">Mismo event_id = se cuenta una vez</span>
+  </div>
+  <p class="pull" data-en="If the algorithm only sees forms, it brings you forms. If it sees sales, it brings you sales.">Si el algoritmo solo ve formularios, les va a traer formularios. Si ve ventas, les trae ventas.</p>
+</section>
+
+<section class="sec" id="eventos" data-ch="medicion">
+  <p class="lbl" data-en="Measurement · the event map">Medición · el mapa de eventos</p>
+  <h2 data-en="One real event at every stage of the journey">Un evento real en cada etapa del recorrido</h2>
+  <div class="evmap">
+    <div><p class="when" data-en="Interest">Interés</p><h3>view_content</h3><p data-en="Someone views the product, plan or pricing page.">Alguien ve la página del producto, plan o precios.</p></div>
+    <div><p class="when" data-en="Consideration">Consideración</p><h3>sign_up · contact</h3><p data-en="Completed sign-up, a WhatsApp message, a demo request.">Registro completado, un mensaje de WhatsApp, una demo pedida.</p></div>
+    <div class="hot"><p class="when" data-en="Conversion">Conversión</p><h3>lead_calificado · purchase</h3><p data-en="The lead that fits, the approval, the first deposit or payment, with value and currency.">El lead que sí encaja, la aprobación, el primer depósito o pago, con valor y moneda.</p></div>
+  </div>
+  <ul class="rules">
+    <li data-en="<b>Fire on the confirmation,</b> not on the button click."><b>Se dispara con la confirmación,</b> no con el clic en el botón.</li>
+    <li data-en="<b>Two events, not one:</b> lead_calificado and lead_no_calificado. The platform must learn the difference."><b>Dos eventos, no uno:</b> lead_calificado y lead_no_calificado. La plataforma tiene que aprender la diferencia.</li>
+    <li data-en="<b>More than 90%</b> of conversions should carry email or phone so the platform can match them."><b>Más del 90%</b> de las conversiones deben llevar email o teléfono para que la plataforma las reconozca.</li>
+    <li data-en="<b>Nothing sensitive:</b> no balances, account numbers, IDs or credit scores in an event."><b>Nada sensible:</b> ni saldos, ni números de cuenta, documentos o score en un evento.</li>
+  </ul>
+  <p class="small mt" data-en="Real case: a B2B financial services client added their tax ID to the form. Volume dropped, quality rose, and sales received leads already profiled.">Caso real: un cliente B2B de servicios financieros agregó el RFC a su formulario. Bajó el volumen, subió la calidad y ventas empezó a recibir leads ya perfilados.</p>
+</section>
+
+<section class="sec" id="app" data-ch="medicion">
+  <p class="lbl" data-en="Measurement · if you have an app">Medición · si tienen app</p>
+  <h2 data-en="SDK, MMP and SKAN: measuring an app without seeing the person">SDK, MMP y SKAN: medir una app sin ver a la persona</h2>
+  <div class="lanes">
+    <div class="lane">
+      <p class="os">Android</p>
+      <div class="lsteps"><span data-en="Install">Instalación</span><span data-en="Play referrer + SDK">Referrer de Play + SDK</span><span data-en="Events inside the app">Eventos dentro de la app</span><span class="hot" data-en="Attribution in near real time">Atribución casi en tiempo real</span></div>
+    </div>
+    <div class="lane">
+      <p class="os">iOS</p>
+      <p class="osnote" data-en="Without tracking permission (ATT), Apple doesn't let anyone link the install to the person. It reports through SKAN, now AdAttributionKit: anonymous, delayed postbacks.">Sin permiso de rastreo (ATT), Apple no deja ligar la instalación con la persona. Reporta con SKAN, hoy AdAttributionKit: avisos anónimos y con retraso.</p>
+      <div class="wins">
+        <div style="flex:1.1"><b data-en="Days 0 to 2">Días 0 a 2</b><span data-en="Fine value: 64 possible values">Valor fino: 64 valores posibles</span></div>
+        <div style="flex:1.4"><b data-en="Days 3 to 7">Días 3 a 7</b><span data-en="Coarse value: low, medium or high">Valor grueso: bajo, medio o alto</span></div>
+        <div style="flex:3"><b data-en="Days 8 to 35">Días 8 a 35</b><span data-en="Coarse value: low, medium or high">Valor grueso: bajo, medio o alto</span></div>
+      </div>
+      <p class="osnote small" data-en="Each window sends at most one postback, later and without personal data. If the campaign has little volume, the value can arrive empty.">Cada ventana manda como máximo un aviso, tarde y sin datos de la persona. Si la campaña tiene poco volumen, el valor puede llegar vacío.</p>
+    </div>
+  </div>
+  <div class="cols">
+    <div><p class="when" data-en="Design">Diseñar</p><h3 data-en="A value schema">Un esquema de valores</h3><p data-en="Decide what each number means: sign-up, verified identity, first deposit, amount range. In the first 48 hours you only have 64 slots.">Decidan qué significa cada número: registro, identidad verificada, primer depósito, rango de monto. En las primeras 48 horas solo hay 64 lugares.</p></div>
+    <div><p class="when" data-en="Assign">Asignar</p><h3 data-en="Only one owner">Un solo responsable</h3><p data-en="The MMP or the platform's SDK updates the value, never both. Two SDKs writing at once corrupt the signal.">El MMP o el SDK de la plataforma actualiza el valor, nunca los dos. Dos SDK escribiendo a la vez ensucian la señal.</p></div>
+    <div><p class="when" data-en="Test">Probar</p><h3 data-en="Before publishing">Antes de publicar</h3><p data-en="Use test events on Android and iOS. What happens on your server, like an approval, the SDK won't see on its own: send it separately.">Usen eventos de prueba en Android e iOS. Lo que pasa en su servidor, como una aprobación, el SDK no lo ve solo: mándenlo aparte.</p></div>
+  </div>
 </section>
 
 <section class="sec" id="atribucion" data-ch="medicion">
@@ -291,6 +352,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div><p class="when" data-en="When you scale">Cuando escalen</p><h3 data-en="Incrementality">Incrementalidad</h3><p data-en="Turn off a channel in one city and compare it with another. What survives that test is real growth.">Apagar un canal en una ciudad y compararla con otra. Lo que sobrevive a esa prueba es crecimiento real.</p></div>
   </div>
   <p class="pull" data-en="Every platform claims the sale. One source of truth, GA4 plus your CRM, keeps you from counting the same customer twice.">Cada plataforma se atribuye la venta. Una sola fuente de verdad, GA4 más su CRM, evita contar dos veces al mismo cliente.</p>
+</section>
+
+<section class="sec" id="fuente" data-ch="medicion">
+  <p class="lbl" data-en="Attribution · one source of truth">Atribución · una sola fuente de verdad</p>
+  <h2 data-en="Why Google Ads and GA4 don't show the same number">Por qué Google Ads y GA4 no dan el mismo número</h2>
+  <div class="cmp">
+    <div class="h"></div><div class="h">Google Ads</div><div class="h">GA4</div>
+    <div class="k" data-en="Conversion date">Fecha de la conversión</div><div data-en="Assigned to the day of the click">Se asigna al día del clic</div><div data-en="Assigned to the day it happened">Se asigna al día en que ocurrió</div>
+    <div class="k" data-en="Credit">Crédito</div><div data-en="Only among Google Ads interactions">Solo entre interacciones de Google Ads</div><div data-en="Across every channel">Entre todos los canales</div>
+    <div class="k" data-en="Source">Fuente</div><div data-en="Its own tag or imported key events">Su etiqueta o eventos clave importados</div><div data-en="Site or app events">Eventos del sitio o la app</div>
+    <div class="k" data-en="Consent and blockers">Consentimiento y bloqueos</div><div data-en="Can model missing conversions">Puede modelar conversiones faltantes</div><div data-en="Can model or leave data out, depending on setup">Puede modelar o dejar datos fuera, según la configuración</div>
+  </div>
+  <p class="pull" data-en="They're not chasing the same number. Pick one source of truth per decision: Google Ads to bid, GA4 to understand the full journey, the CRM to count revenue.">No buscan el mismo número. Elijan una fuente de verdad por decisión: Google Ads para pujar, GA4 para entender el recorrido completo y el CRM para contar el ingreso.</p>
 </section>
 
 <section class="sec" id="adquisicion" data-ch="medicion">
@@ -310,9 +384,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
+<section class="sec" id="geo" data-ch="medicion">
+  <p class="lbl" data-en="Topic 4 of 4: GEO, visibility in AI">Tema 4 de 4: GEO, visibilidad en IA</p>
+  <h2 style="max-width:24ch" data-en="AI doesn't recommend your site. It recommends what others say about you.">La IA no recomienda su sitio. Recomienda lo que otros dicen de ustedes.</h2>
+  <div class="geoflow">
+    <div class="g-ask"><span class="tool" data-en="Your customer asks">Su cliente pregunta</span><p data-en="&quot;What's the best app to invest in Mexico?&quot;">"¿Cuál es la mejor app para invertir en México?"</p></div>
+    <div class="g-src"><span class="tool" data-en="The AI searches and reads">La IA busca y lee</span>
+      <ul class="srcs">
+        <li class="top"><b data-en="Rankings and listicles">Rankings y listicles</b><span data-en="the most cited">lo que más cita</span></li>
+        <li class="top"><b data-en="Directories and partner lists">Directorios y listas de partners</b><span data-en="the most cited">lo que más cita</span></li>
+        <li><b data-en="Media and press">Medios y prensa</b></li>
+        <li><b data-en="Reviews">Reseñas</b></li>
+        <li><b data-en="Your own site">Su propio sitio</b><span data-en="confirms, doesn't convince">confirma, no convence</span></li>
+      </ul>
+    </div>
+    <div class="g-ans"><span class="tool" data-en="It answers with 3 or 4 names">Responde con 3 o 4 nombres</span>
+      <ol><li data-en="Brand A">Marca A</li><li class="you" data-en="You, if the sources mention you">Ustedes, si las fuentes los mencionan</li><li data-en="Brand C">Marca C</li></ol>
+    </div>
+  </div>
+  <div class="cols">
+    <div><p class="when" data-en="What GEO is">Qué es GEO</p><h3 data-en="Brand reputation">Reputación de marca</h3><p data-en="If a ranking, a directory and a media outlet repeat the same message, AI takes it as true. The best blog post alone has nothing to confirm it.">Si un ranking, un directorio y un medio repiten el mismo mensaje, la IA lo toma como real. El mejor artículo de blog, solo, no tiene quién lo confirme.</p></div>
+    <div><p class="when" data-en="What it isn't">Qué no es</p><h3 data-en="Not the end of SEO">No es el fin del SEO</h3><p data-en="GEO complements SEO. An indexable, clear site is still the base AI uses to confirm who you are.">GEO complementa al SEO. Un sitio indexable y claro sigue siendo la base con la que la IA confirma quiénes son.</p></div>
+    <div><p class="when" data-en="Why now">Por qué ahora</p><h3 data-en="The lost lead is invisible">El lead perdido no se ve</h3><p data-en="If AI builds the shortlist and you're not on it, that customer never shows up in your CRM as a lost opportunity. It simply never arrives.">Si la IA arma la lista corta y no están, ese cliente nunca aparece en su CRM como oportunidad perdida. Simplemente no llega.</p></div>
+  </div>
+</section>
+
 <section class="sec" id="ia" data-ch="medicion">
-  <p class="lbl" data-en="Topic 4 of 4: AI visibility">Tema 4 de 4: visibilidad en IA</p>
-  <h2 data-en="Get ChatGPT and Google to find and recommend you">Que ChatGPT y Google los encuentren y los recomienden</h2>
+  <p class="lbl" data-en="GEO · the technical side">GEO · lo técnico</p>
+  <h2 data-en="A site AI can understand">Un sitio que la IA entiende</h2>
   <ol class="chain" style="grid-template-columns:repeat(4,minmax(0,1fr))">
     <li><h3 data-en="Remove blocks">Quitar bloqueos</h3><p data-en="Check meta robots, robots.txt and AI bot access.">Revisar meta robots, robots.txt y el acceso de los bots de IA.</p></li>
     <li><h3 data-en="Structured data">Datos estructurados</h3><p data-en="JSON-LD for Organization, Product or Service, FAQ and Person for the founders.">JSON-LD de Organization, Product o Service, FAQ y Person para los fundadores.</p></li>
@@ -321,6 +420,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </ol>
   <div class="who"><p data-en="Currently asking search engines not to show them">Hoy les piden a los buscadores que no los muestren</p><div data-who="idx:n"></div></div>
   <div class="who ok"><p data-en="Already publishing llms.txt">Ya publican llms.txt</p><div data-who="llm:y"></div></div>
+</section>
+
+<section class="sec" id="geo-medir" data-ch="medicion">
+  <p class="lbl" data-en="GEO · how it's measured">GEO · cómo se mide</p>
+  <h2 data-en="Four steps you can start by hand this week">Cuatro pasos que pueden empezar a mano esta semana</h2>
+  <ol class="cycle">
+    <li><h3 data-en="Write the prompts">Escribir los prompts</h3><p data-en="20 to 30 questions your customers would ask AI, by customer type, service and city.">De 20 a 30 preguntas que su cliente le haría a la IA, por tipo de cliente, servicio y ciudad.</p></li>
+    <li><h3 data-en="Audit the answers">Auditar las respuestas</h3><p data-en="In incognito: your position, your share of voice and which sources get cited.">En incógnito: su posición, su share of voice y qué fuentes cita.</p></li>
+    <li><h3 data-en="Be where AI reads">Estar donde la IA consulta</h3><p data-en="Several rankings rather than one, directories, press and a monthly review routine.">Varios rankings mejor que uno, directorios, prensa y una rutina mensual de reseñas.</p></li>
+    <li><h3 data-en="Measure every week">Medir cada semana</h3><p data-en="Same prompts, same models. Search Console and GA4 for the traffic that does arrive.">Mismos prompts, mismos modelos. Search Console y GA4 para el tráfico que sí llega.</p></li>
+  </ol>
+  <div class="case2">
+    <p class="when" data-en="Our own case · Minimalist Agency · 30 prompts measured daily">Nuestro propio caso · Minimalist Agency · 30 prompts medidos a diario</p>
+    <div class="bars">
+      <div class="brow"><span data-en="Share of voice in AI answers">Share of voice en respuestas de IA</span><div class="bt"><i style="--a:16%;--b:23%"></i></div><b>16% → 23%</b></div>
+      <div class="brow"><span data-en="Visibility in Microsoft Copilot">Visibilidad en Microsoft Copilot</span><div class="bt"><i style="--a:16%;--b:35%"></i></div><b>16% → 35%</b></div>
+      <div class="brow"><span data-en="Visibility in ChatGPT">Visibilidad en ChatGPT</span><div class="bt"><i style="--a:55%;--b:62%"></i></div><b>55% → 62%</b></div>
+    </div>
+    <p class="small" data-en="From #2 to #1 against agencies in our range, with about MXN 60K in rankings plus a few directories. Data: Temso, July to September 2026 versus the previous 90 days.">De #2 a #1 frente a las agencias de nuestro rango, con alrededor de 60 mil pesos en rankings y algunos directorios. Datos: Temso, julio a septiembre de 2026 contra los 90 días anteriores.</p>
+  </div>
 </section>
 
 <section class="sec" id="ficha" data-ch="ficha">
