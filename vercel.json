@@ -1,6 +1,27 @@
 {
   "routes": [
     {
+      "src": "/whale-tank",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+      },
+      "continue": true
+    },
+    {
+      "src": "/whale-tank/",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+      },
+      "continue": true
+    },
+    {
+      "src": "/whale-tank/(.*)",
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+      },
+      "continue": true
+    },
+    {
       "src": "/amd-performance",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex",
