@@ -1,6 +1,7 @@
 /* Whale Tank 2026 · idioma, navegación, sonar, preparación, tabla, fichas, curva y calculadora */
 (function(){
   var W=window.WT||[], H=document.documentElement, HASH0=location.hash;
+  var NOSITE=[{n:'Infinity Food Systems',tif:'infinity-food-systems'},{n:'HTP · Human Trust Protocol',tif:'htp-human-trust-protocol'}];
   var $=function(s,r){return (r||document).querySelector(s);}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s));};
   var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
   var slug=function(d){return d.replace(/\W+/g,'-');};
@@ -73,8 +74,8 @@
 
   /* ===== Resumen de preparación ===== */
   function ready(){var el=$('#ready');if(!el)return;
-    el.innerHTML=[2,1,0].map(function(n){var l=W.filter(function(x){return level(x)===n;});
-      return '<div class="rd rd'+n+'"><strong>'+l.length+'</strong><span>'+lvName(n)+'</span><p>'+l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+lg(x)+esc(x.n)+'</a>';}).join('')+'</p></div>';}).join('');
+    el.innerHTML=[2,1,0].map(function(n){var l=W.filter(function(x){return level(x)===n;}),ns=n===0?NOSITE:[];
+      return '<div class="rd rd'+n+'"><strong>'+(l.length+ns.length)+'</strong><span>'+lvName(n)+'</span><p>'+l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+lg(x)+esc(x.n)+'</a>';}).join('')+ns.map(function(x){return '<span class="ns">'+lg(x)+esc(x.n)+'<em>'+T('sin sitio','no site')+'</em></span>';}).join('')+'</p></div>';}).join('');
     $$('a',el).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();pick(a.getAttribute('data-d'),true);});});}
 
   /* ===== Tabla ===== */
@@ -88,7 +89,7 @@
     var h='<thead><tr><th>Startup</th><th>'+T('Para escalar','To scale')+'</th><th>'+T('Visibilidad','Visibility')+'</th>'+COLS.map(function(c){return '<th>'+T(c[1],c[2])+'</th>';}).join('')+'</tr></thead><tbody>';
     rows.forEach(function(x){var lv=level(x);h+='<tr tabindex="0" data-d="'+esc(x.d)+'"><td><div class="nm">'+lg(x,'tlg')+'<span><b>'+esc(x.n)+'</b><small>'+esc(x.d)+'</small></span></div></td><td><span class="chip c'+lv+'">'+lvName(lv)+'</span></td><td class="aeo"><span class="bar2"><b>'+x.aeo+'%</b><i><em style="width:'+x.aeo+'%;--c:'+col(x.aeo)+'"></em></i></span></td>'+
       COLS.map(function(c){var v=x.f[c[0]];return '<td><span class="s '+v+'" role="img" aria-label="'+T(c[1],c[2])+': '+word(v)+'"></span></td>';}).join('')+'</tr>';});
-    h+='<tr class="nosite"><td><b>Infinity Food Systems</b><small>'+T('todavía sin sitio','no website yet')+'</small></td><td><span class="chip c0">'+lvName(0)+'</span></td><td class="aeo">—</td>'+COLS.map(function(){return '<td><span class="s n"></span></td>';}).join('')+'</tr>';
+    NOSITE.forEach(function(x){h+='<tr class="nosite"><td><div class="nm">'+lg(x,'tlg')+'<span><b>'+esc(x.n)+'</b><small>'+T('todavía sin sitio','no website yet')+'</small></span></div></td><td><span class="chip c0">'+lvName(0)+'</span></td><td class="aeo">—</td>'+COLS.map(function(){return '<td><span class="s n"></span></td>';}).join('')+'</tr>';});
     mt.innerHTML=h+'</tbody>';
     $$('tr[data-d]',mt).forEach(function(tr){var f=function(){pick(tr.getAttribute('data-d'),true);};tr.addEventListener('click',f);tr.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();f();}});});}
   $$('[data-sort]').forEach(function(bt){bt.addEventListener('click',function(){order=bt.getAttribute('data-sort');$$('[data-sort]').forEach(function(o){o.setAttribute('aria-pressed',o===bt);});table();});});

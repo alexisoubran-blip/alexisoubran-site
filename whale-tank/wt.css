@@ -1011,3 +1011,5 @@ html[data-lang="en"] .cycle li:last-child::after{content:"↺ repeat"}
 .scr{gap:24px;padding-left:40px}
 .scr .hs > b{left:-32px}
 .pg .h2,.pg .h3{min-height:28px}
+.rd .ns{display:inline-flex;align-items:center;font-size:13px;padding:4px 10px;border-radius:999px;border:1px dashed var(--line-2);color:var(--kelp)}
+.rd .ns em{font-style:normal;margin-left:6px;font-size:11px;color:var(--coral)}
