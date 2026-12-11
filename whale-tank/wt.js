@@ -173,3 +173,16 @@
   var h=location.hash.match(/^#s-(.+)$/);
   if(h){var m=W.filter(function(x){return slug(x.d)===h[1];})[0];if(m)setTimeout(function(){pick(m.d,true);},60);}
 })();
+
+/* Checklist: se guarda en este navegador */
+(function(){
+  var box=document.getElementById('checklist');if(!box)return;
+  var ins=[].slice.call(box.querySelectorAll('input[type=checkbox]')),K='wt-check',saved={};
+  try{saved=JSON.parse(localStorage.getItem(K)||'{}')||{};}catch(e){saved={};}
+  function upd(){var n=ins.filter(function(i){return i.checked;}).length;
+    document.getElementById('ckn').textContent=n;document.getElementById('ckt').textContent=ins.length;
+    document.getElementById('ckfill').style.width=(n/ins.length*100)+'%';}
+  ins.forEach(function(i){i.checked=!!saved[i.value];i.addEventListener('change',function(){saved[i.value]=i.checked;
+    try{localStorage.setItem(K,JSON.stringify(saved));}catch(e){}upd();});});
+  upd();
+})();
