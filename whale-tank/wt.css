@@ -452,3 +452,45 @@ h3{font-family:var(--text);font-weight:500;letter-spacing:-.01em;font-variation-
 html[data-lang="es"] .tbtn.lang [data-l="es"],html[data-lang="en"] .tbtn.lang [data-l="en"]{opacity:1;color:var(--lime)}
 .mbar .tbtn{padding:8px 11px}
 .mx td.aeo .bar2{min-width:140px}
+
+/* ===== Sin Bodoni: todos los números en Sora ===== */
+.big4 strong,.case-n strong,.res div > strong,.tl time,.sl output,.bar2 b,.rd strong{font-family:var(--text);font-weight:600;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.big4 strong{font-size:clamp(48px,5vw,84px);line-height:.95}
+.case-n strong{font-size:clamp(44px,4.4vw,72px)}
+.tl time{font-size:22px;letter-spacing:-.02em}
+.rd strong{font-size:44px}
+.quote p,.stage blockquote,.pull{font-family:var(--text);font-style:normal;font-weight:300;letter-spacing:-.015em}
+.quote p{font-size:clamp(28px,3vw,48px);line-height:1.15;max-width:26ch}
+.stage blockquote{font-size:19px;font-weight:400;line-height:1.35}
+.pull{font-size:clamp(19px,1.6vw,24px)}
+.steps3 li::before{font-family:var(--text);font-style:normal;font-weight:600}
+
+/* ===== Apertura: la pregunta ===== */
+#inicio .open{position:relative;z-index:1;max-width:1100px}
+#inicio h1{font-size:clamp(38px,5.2vw,92px);line-height:.95;max-width:18ch}
+#inicio .lead{font-size:clamp(20px,1.7vw,28px);max-width:40ch;color:var(--lime);margin-top:30px}
+
+/* ===== Salto de escala: 6K pequeño, 3M enorme ===== */
+.jump{display:grid;grid-template-columns:auto minmax(80px,1fr) auto;align-items:end;gap:clamp(18px,3vw,48px);margin-top:44px;max-width:1180px!important;width:100%}
+.jump strong{display:block;font-family:var(--text);font-weight:600;letter-spacing:-.05em;line-height:.85;color:var(--kelp);text-shadow:none}
+.jump .from strong{font-size:clamp(34px,3.4vw,56px);font-weight:500}
+.jump .to strong{font-size:clamp(84px,11vw,196px);color:#E97A43;text-shadow:0 0 80px rgba(209,68,20,.35)}
+.jump span{display:block;margin-top:12px;font-size:14px;color:var(--kelp)}
+.jump > i{align-self:end;margin-bottom:46px;height:2px}
+@media (max-width:700px){.jump{grid-template-columns:1fr;align-items:start}.jump > i{margin:0 0 0 10px}}
+
+/* ===== Prensa ===== */
+.press{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;max-width:1180px!important;width:100%;border-top:1px solid var(--line-2)}
+.press li{border-bottom:1px solid var(--line)}
+.press li:not(:nth-child(3n+1)){border-left:1px solid var(--line)}
+.press a{display:grid;gap:10px;padding:22px 22px 24px;text-decoration:none;height:100%;transition:background .2s}
+.press a:hover{background:rgba(209,68,20,.08)}
+.press .out{font:600 10.5px/1.3 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--coral)}
+.press b{font-weight:500;font-size:17px;line-height:1.35;color:var(--lime)}
+@media (max-width:900px){.press{grid-template-columns:1fr}.press li:not(:nth-child(3n+1)){border-left:0}}
+.strip5{grid-template-columns:repeat(5,minmax(0,1fr));margin-top:24px}
+@media (max-width:900px){.strip5{grid-template-columns:1fr 1fr}}
+#inicio h1{font-size:clamp(34px,4.5vw,80px);max-width:22ch}
+#inicio .where{margin-bottom:26px}
+.jump strong{white-space:nowrap}
+.jump .to strong{font-size:clamp(64px,8.6vw,164px)}
