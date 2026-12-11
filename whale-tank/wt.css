@@ -904,3 +904,110 @@ html[data-lang="en"] .cycle li:last-child::after{content:"↺ repeat"}
 .tool img,.chips img,.cmp img{display:inline-block}
 .chips span{display:inline-flex;align-items:center}
 .tool{display:inline-flex;align-items:center}
+
+/* ===================== Agenda de 45 minutos ===================== */
+.agenda{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.15fr;gap:0;max-width:1180px!important;width:100%;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.agenda li{position:relative;padding:24px 22px 26px;display:grid;gap:10px;align-content:start;background:rgba(3,28,32,.5)}
+.agenda li + li{border-left:1px solid var(--line)}
+.agenda .n{font:400 13px/1 var(--disp);color:var(--kelp);letter-spacing:.06em}
+.agenda .ic{width:32px;height:32px}
+.agenda h3{font-size:clamp(17px,1.35vw,21px)}
+.agenda p{font-size:15px;color:var(--kelp)}
+.agenda li.out{background:linear-gradient(160deg,rgba(209,68,20,.55),rgba(150,31,7,.35));align-content:center}
+.agenda li.out .ic{stroke:#fff}
+.agenda li.out p{color:rgba(242,241,234,.85)}
+.agenda li:not(.out)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#E97A43;transform-origin:left;transform:scaleX(var(--p,1))}
+@media (max-width:1000px){.agenda{grid-template-columns:1fr 1fr}.agenda li + li{border-left:0}.agenda li{border-top:1px solid var(--line)}.agenda li.out{grid-column:1/-1}}
+
+/* ===================== Funnel ===================== */
+.fhead{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:40px;max-width:1180px!important;width:100%;font:600 11px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--kelp)}
+.fnl{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;max-width:1180px!important;width:100%}
+.fnl li{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center}
+.fbar{display:flex;justify-content:center}
+.fbar span{display:flex;align-items:center;justify-content:center;width:var(--w);min-width:180px;height:54px;padding:0 16px;border-radius:12px;background:linear-gradient(90deg,#D14414,#E97A43);color:#fff;font-weight:500;font-size:15.5px;text-align:center;white-space:nowrap;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+.fnl li:nth-child(2) .fbar span{background:linear-gradient(90deg,#b93a12,#d9693a)}
+.fnl li:nth-child(3) .fbar span{background:linear-gradient(90deg,#9c3210,#c45a30)}
+.fnl li:nth-child(4) .fbar span{background:linear-gradient(90deg,#7e2a0f,#a84c2a)}
+.fnl li:nth-child(5) .fbar span{background:linear-gradient(90deg,#3f6f5a,#8FC9A8);color:#00080B}
+.leak{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:15px}
+.leak .lk{color:var(--kelp);text-decoration:line-through;text-decoration-color:rgba(233,122,67,.6)}
+.leak .fx{padding:6px 12px;border-radius:999px;border:1px solid rgba(143,201,168,.5);color:#cfe9da}
+.leak .lk::after{content:"→";margin-left:10px;color:#E97A43;display:inline-block;text-decoration:none}
+@media (max-width:800px){.fhead{display:none}.fnl li{grid-template-columns:1fr;gap:8px}.fbar{justify-content:flex-start}.fbar span{min-width:0;max-width:100%;white-space:normal}}
+@media (prefers-reduced-motion:no-preference){html.anim #funnel .fbar span{width:0;min-width:0;overflow:hidden}html.anim #funnel.in .fbar span{width:var(--w);min-width:180px}}
+@media (prefers-reduced-motion:no-preference) and (max-width:800px){html.anim #funnel.in .fbar span{min-width:0}}
+
+/* ===================== Mockups con puntos (landing y tienda) ===================== */
+.lp{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,4vw,64px);margin-top:44px;max-width:1180px!important;width:100%;align-items:center}
+.browser{border:1px solid var(--line-2);border-radius:16px;overflow:hidden;background:#F2F1EA;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.browser .bar{display:flex;align-items:center;gap:6px;padding:10px 14px;background:#d9d7cd}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#bdbab0}
+.browser .bar span{margin-left:12px;font-size:12px;color:#54605c;background:#ecebe4;border-radius:8px;padding:3px 12px}
+.pg{position:relative;padding:28px 30px 34px;display:grid;gap:16px}
+.hs{position:relative;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hs > b{position:absolute;left:-22px;top:-8px;width:26px;height:26px;border-radius:50%;background:#D14414;color:#fff;font:600 13px/26px var(--text);text-align:center;box-shadow:0 0 0 4px rgba(209,68,20,.25);z-index:1}
+.ln{display:block;height:16px;border-radius:6px;background:#00080B}
+.ln.thin{height:10px;background:#9aa39f}
+.w80{width:80%}.w60{width:60%}
+.pg .h1{flex-direction:column;align-items:flex-start;gap:8px}
+.pg .h1 .ln:first-of-type{height:22px}
+.logos{display:flex;gap:12px}.logos i{width:54px;height:14px;border-radius:4px;background:#c9c6bb}
+.btn{display:block;width:150px;height:38px;border-radius:999px;background:#D14414}
+.form{display:flex;gap:8px;width:100%}.form i{flex:1;height:34px;border-radius:8px;border:1.5px solid #c9c6bb;background:#fff}.form i.on{border-color:#D14414}
+.wa{display:block;width:44px;height:44px;border-radius:50%;background:#25D366;margin-left:auto}
+.hslist{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.hslist li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:rgba(3,28,32,.45)}
+.hslist li > b{flex:none;width:28px;height:28px;border-radius:50%;background:#D14414;color:#fff;font:600 13px/28px var(--text);text-align:center}
+.hslist h3{font-size:17px}
+.hslist p{font-size:15px;color:var(--kelp);margin-top:2px}
+.phone{justify-self:center;width:min(300px,80%);aspect-ratio:9/18.5;border-radius:42px;border:10px solid #10181c;background:#F2F1EA;box-shadow:0 40px 80px -40px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.08);overflow:hidden}
+.scr{height:100%;padding:44px 22px 20px 34px;display:grid;gap:16px;align-content:start}
+.appic{width:58px;height:58px;border-radius:14px;background:linear-gradient(135deg,#E97A43,#D14414)}
+.stars{color:#E0A458;font-size:15px;letter-spacing:2px}
+.get{display:block;width:70px;height:28px;border-radius:999px;background:#0a84ff;margin-left:auto}
+.shots{display:flex;gap:8px;width:100%}.shots i{flex:1;aspect-ratio:9/16;border-radius:10px;background:linear-gradient(180deg,#00080B,#042A26)}
+.shots i:nth-child(2){background:linear-gradient(180deg,#D14414,#7e2a0f)}
+.tabs{display:flex;gap:6px}.tabs i{width:56px;height:20px;border-radius:999px;background:#c9c6bb}.tabs i.on{background:#00080B}
+@media (max-width:900px){.lp{grid-template-columns:1fr}.browser{margin-left:16px}}
+@media (prefers-reduced-motion:no-preference){
+  html.anim .hs > b{transform:scale(0);transition:transform .45s cubic-bezier(.2,1.6,.4,1)}
+  html.anim .sec.in .hs > b{transform:none}
+  html.anim .sec.in .hs:nth-child(1) > b{transition-delay:.5s}html.anim .sec.in .hs:nth-child(2) > b{transition-delay:.7s}html.anim .sec.in .hs:nth-child(3) > b{transition-delay:.9s}html.anim .sec.in .hs:nth-child(4) > b{transition-delay:1.1s}html.anim .sec.in .hs:nth-child(5) > b{transition-delay:1.3s}
+}
+
+/* ===================== Gantt de pruebas ===================== */
+.gantt{margin-top:44px;max-width:1180px!important;width:100%;--lab:minmax(260px,34%)}
+.gw{display:grid;grid-template-columns:var(--lab) repeat(12,1fr);font-size:12px;color:var(--kelp);margin-bottom:8px}
+.gw::before{content:"";}
+.gw span{text-align:center;border-left:1px dashed var(--line)}
+.gantt ol{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.gantt li{display:grid;grid-template-columns:var(--lab) repeat(12,1fr);align-items:center;min-height:74px;padding:6px 0;border-top:1px solid var(--line)}
+.gl{display:flex;gap:12px;align-items:center;padding-right:18px}
+.gl .ic{width:28px;height:28px}
+.gl h3{font-size:16.5px}
+.gl p{font-size:13.5px;color:var(--kelp);margin-top:3px}
+.gb{grid-column:calc(var(--s) + 1) / calc(var(--e) + 2);height:40px;border-radius:12px;background:linear-gradient(90deg,#D14414,#E97A43);display:flex;align-items:center;padding:0 14px;font-size:13px;font-weight:600;color:#fff;transform-origin:left}
+.gantt li:nth-child(2) .gb{background:linear-gradient(90deg,#9c3210,#E97A43)}
+.gantt li:nth-child(3) .gb{background:linear-gradient(90deg,#3f6f5a,#8FC9A8);color:#00080B}
+#pruebas .rules{margin-top:26px}
+@media (max-width:800px){.gw{display:none}.gantt li{grid-template-columns:1fr;gap:8px}.gb{grid-column:auto;width:calc((var(--e) - var(--s) + 1) / 12 * 100%);margin-left:calc((var(--s) - 1) / 12 * 100%)}}
+@media (prefers-reduced-motion:no-preference){html.anim #pruebas .gb{transform:scaleX(0);transition:transform .9s cubic-bezier(.2,.7,.2,1)}html.anim #pruebas.in .gb{transform:none}html.anim #pruebas.in li:nth-child(2) .gb{transition-delay:.35s}html.anim #pruebas.in li:nth-child(3) .gb{transition-delay:.7s}}
+
+/* ===================== Historia de tracción y pregúntale a la IA ===================== */
+.story{margin-top:22px;max-width:1180px!important;width:100%;padding:22px 26px;border-radius:20px;border:1px solid rgba(233,122,67,.45);background:linear-gradient(135deg,rgba(150,31,7,.28),rgba(3,28,32,.6));display:grid;grid-template-columns:1fr auto;gap:10px 24px;align-items:center}
+.story .kick{grid-column:1/-1}
+.story p{font-size:clamp(17px,1.4vw,22px);line-height:1.5}
+.copy{appearance:none;border:1px solid var(--line-2);background:transparent;color:var(--lime);border-radius:999px;padding:10px 18px;font:600 11px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.copy:hover{border-color:#E97A43}
+@media (max-width:700px){.story{grid-template-columns:1fr}}
+.askai{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.askai p{font-size:14px;color:var(--kelp);margin-bottom:10px}
+.askai div{display:flex;flex-wrap:wrap;gap:8px}
+.askai a{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line-2);color:var(--lime);text-decoration:none}
+.askai a:hover{border-color:#E97A43;background:rgba(209,68,20,.12)}
+.askai a::after{content:" ↗";color:#E97A43}
+.pg{gap:26px;padding:34px 34px 40px 46px}
+.hs > b{left:-34px}
+.scr{gap:24px;padding-left:40px}
+.scr .hs > b{left:-32px}
+.pg .h2,.pg .h3{min-height:28px}

@@ -126,7 +126,12 @@
     dt.innerHTML='<div class="top"><div>'+(x.tif?'<img class="slogo" src="/whale-tank/tif/logos/'+x.tif+'-blanco.webp" alt="">':'')+'<h3'+(x.tif?' class="sr"':'')+'>'+esc(x.n)+'</h3><a class="url" href="https://'+esc(x.d)+'" target="_blank" rel="noopener">'+esc(x.d)+'</a>'+(x.tif?'<a class="tiflink" href="https://tuluminnovationfest.com/whale-tank/'+x.tif+'/" target="_blank" rel="noopener">'+T('Su página en Whale Tank','Their Whale Tank page')+'</a>':'')+
       '<p class="what">'+esc(what)+'</p><div class="meta">'+(rz&&rz!=='—'?'<span class="raise">'+esc(rz)+'</span>':'')+'<span class="chip c'+lv+'">'+T('Para escalar: ','To scale: ')+lvName(lv)+'</span></div></div>'+gauge(x.aeo)+'</div>'+
       '<div class="checks">'+LBL.map(function(l){var v=x.f[l[0]];return '<span class="'+v+'"><i class="s '+v+'" aria-hidden="true"></i>'+T(l[1],l[2])+'<span class="sr">: '+word(v)+'</span></span>';}).join('')+'</div>'+
-      '<div class="todo"><p>'+T('Por activar, en este orden','To activate, in this order')+'</p><ol>'+actions(x).map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ol></div>';
+      '<div class="todo"><p>'+T('Sus quick wins, en este orden','Your quick wins, in this order')+'</p><ol>'+actions(x).map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ol></div>'+
+      (function(){var q=encodeURIComponent(T('¿Qué es '+x.n+' ('+x.d+') y qué opinan de ellos?','What is '+x.n+' ('+x.d+') and what do people say about it?'));
+        return '<div class="askai"><p>'+T('¿Cómo los describe la IA hoy? Pregúntenle en vivo:','How does AI describe you today? Ask it live:')+'</p><div>'+
+        '<a href="https://chatgpt.com/?q='+q+'" target="_blank" rel="noopener">ChatGPT</a>'+
+        '<a href="https://www.google.com/search?udm=50&q='+q+'" target="_blank" rel="noopener">Google AI Mode</a>'+
+        '<a href="https://www.perplexity.ai/search?q='+q+'" target="_blank" rel="noopener">Perplexity</a></div></div>';})();
     try{history.replaceState(null,'','#s-'+slug(d));}catch(e){}}
   function pick(d,scroll){show(d);if(scroll){var f=$('#ficha');if(f)f.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}}
   function picker(){if(!pl)return;
@@ -159,12 +164,17 @@
     var inv=g('inv'),cli=g('cli'),arpu=g('arpu'),mg=g('mg')/100,churn=g('churn')/100;
     sv('inv','$'+nf.format(inv));sv('cli',nf.format(cli));sv('arpu','$'+nf.format(arpu));sv('mg',g('mg')+'%');sv('churn',g('churn')+'%');
     var cac=cli>0?inv/cli:0,gm=arpu*mg,life=churn>0?1/churn:0,ltv=gm*life,ratio=cac>0?ltv/cac:0,pb=gm>0?cac/gm:0;
+    var st=document.querySelector('[data-o2=story]');
+    if(st)st.textContent=cli>0&&gm>0?T('Invertimos $'+nf.format(inv)+' al mes y sumamos '+nf.format(cli)+' clientes nuevos, con un costo de $'+nf.format(cac)+' por cliente. Cada uno deja $'+nf.format(gm)+' de margen al mes: recuperamos lo invertido en '+n1.format(pb)+' meses y cada peso regresa '+n1.format(ratio)+' veces.','We invest $'+nf.format(inv)+' a month and add '+nf.format(cli)+' new customers at $'+nf.format(cac)+' each. Each one leaves $'+nf.format(gm)+' of margin a month: we earn it back in '+n1.format(pb)+' months and every dollar returns '+n1.format(ratio)+' times.'):'—';
     s('cac','$'+nf.format(cac));s('ltv','$'+nf.format(ltv));
     s('life',churn>0?T('vida promedio de ','average life of ')+n1.format(life)+(life===1?T(' mes',' month'):T(' meses',' months')):'—');
     s('ratio','<span class="'+(ratio>=3?'good':(ratio>=1?'meh':'bad'))+'">'+n1.format(ratio)+T(' a 1',' to 1')+'</span>');
     s('pb','<span class="'+(pb<=12?'good':(pb<=24?'meh':'bad'))+'">'+n1.format(pb)+T(' meses',' months')+'</span>');
     s('v',ratio>=3&&pb<=12?T('Cada peso en adquisición regresa en menos de un año y deja margen para escalar.','Every dollar in acquisition comes back in under a year and leaves room to scale.'):(ratio>=1?T('Recuperan lo invertido, pero el margen es corto. Antes de escalar la pauta, suban retención o margen, o bajen el CAC.','You recover the spend, but the margin is thin. Before scaling ads, raise retention or margin, or lower CAC.'):T('Hoy cada cliente cuesta más de lo que deja. Escalar la pauta así acelera la quema de caja.','Today each customer costs more than it brings in. Scaling ads like this speeds up cash burn.')));}
   if(cl)$$('input',cl).forEach(function(i){i.addEventListener('input',calc);});
+  $$('[data-copy]').forEach(function(b){b.addEventListener('click',function(){var p=document.querySelector('[data-o2=story]');if(!p)return;
+    var done=function(){var o=b.textContent;b.textContent=T('Copiada','Copied');setTimeout(function(){b.textContent=o;},1600);};
+    try{navigator.clipboard.writeText(p.textContent).then(done,function(){});}catch(e){}});});
 
   function renderAll(){nums();sonar();ready();table();who();picker();curve();calc();}
 
@@ -192,7 +202,7 @@
 /* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
 (function(){
   var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
-  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq';
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq,.agenda > li,.fnl > li,.hslist > li,.gantt li';
   var SKIP={'hero-media':1,'hero-shade':1,'note':1};
   var secs=[].slice.call(document.querySelectorAll('.sec'));
   secs.forEach(function(s){
