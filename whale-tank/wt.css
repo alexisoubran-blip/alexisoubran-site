@@ -1013,3 +1013,14 @@ html[data-lang="en"] .cycle li:last-child::after{content:"↺ repeat"}
 .pg .h2,.pg .h3{min-height:28px}
 .rd .ns{display:inline-flex;align-items:center;font-size:13px;padding:4px 10px;border-radius:999px;border:1px dashed var(--line-2);color:var(--kelp)}
 .rd .ns em{font-style:normal;margin-left:6px;font-size:11px;color:var(--coral)}
+.trio3.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.trio3.two{grid-template-columns:1fr 1fr;margin-top:28px}
+#listening .flow .node .ic{width:30px;height:30px}
+.route{list-style:none;padding:0;margin:52px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px;max-width:1180px!important;width:100%;position:relative}
+.route::before{content:"";position:absolute;left:30px;right:30px;top:30px;height:2px;background:linear-gradient(90deg,var(--turq),#E97A43)}
+.route li{position:relative;display:grid;gap:8px}
+.route .cc{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#031C20;border:2px solid #E97A43;font:400 18px/1 var(--disp);color:var(--lime);position:relative;z-index:1}
+.route li:first-child .cc{background:#D14414;border-color:#D14414}
+.route p{color:var(--kelp);font-size:15.5px}
+@media (max-width:1000px){.trio3.five{grid-template-columns:1fr 1fr}.route{grid-template-columns:1fr 1fr}.route::before{display:none}}
+@media (max-width:700px){.trio3.five,.trio3.two{grid-template-columns:1fr}}
