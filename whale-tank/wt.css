@@ -867,3 +867,40 @@ html[data-lang="en"] .cycle li:last-child::after{content:"↺ repeat"}
 @media (max-width:800px){.acq2{grid-template-columns:1fr}}
 .lane{grid-template-columns:118px 1fr}
 .os{font-size:18px}
+
+/* ===================== Logos ===================== */
+.mqs{display:grid;gap:clamp(18px,2.6vh,30px);margin-top:44px;max-width:none!important;width:calc(100% + var(--pad));margin-right:calc(var(--pad) * -1);-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.mq{overflow:hidden}
+.mq-t{display:flex;width:max-content;animation:wtMq var(--dur,60s) linear infinite}
+.mq.rev .mq-t{animation-direction:reverse}
+.mq-g{display:flex;align-items:center;gap:clamp(40px,4.4vw,72px);padding-right:clamp(40px,4.4vw,72px)}
+.mq-g img{display:block;height:auto;max-height:56px;width:auto;opacity:.86;transition:opacity .25s}
+.mq-g img:hover{opacity:1}
+.mqs:hover .mq-t{animation-play-state:paused}
+@keyframes wtMq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq-t{animation:none}.mq{overflow-x:auto}}
+#marcas .mqs{gap:clamp(26px,4vh,44px);margin-top:56px}
+.com{margin-top:52px;max-width:none!important;width:100%}
+.com .kick{display:block;margin-bottom:6px}
+.com .mqs{margin-top:22px}
+.com .mq-g img{opacity:.7}
+
+/* Logos de startups */
+.nm{display:flex;align-items:center;gap:12px}
+.tlg{width:44px;height:28px;object-fit:contain;flex:none;opacity:.92}
+.slg{width:auto;height:16px;max-width:34px;object-fit:contain;vertical-align:-3px;margin-right:8px;opacity:.9}
+.rd a,.who a{display:inline-flex;align-items:center}
+
+/* Logos de plataformas */
+.tool .pf,.tool .pfc{width:14px;height:14px;vertical-align:-2px;margin-right:6px;object-fit:contain}
+.tool .pf{filter:invert(1)}
+.tool.logos{display:flex;gap:10px}
+.tool.logos .pf{width:18px;height:18px;margin:0}
+.chain.ics li > .lic{width:30px;height:30px;object-fit:contain;display:block;margin-bottom:12px}
+.cmp > .h .pfc{width:14px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:8px}
+.chips .pf,.chips .pfc{width:15px;height:15px;object-fit:contain;vertical-align:-3px;margin-right:7px}
+.chips .pf{filter:invert(1)}
+.chips .pf + .pf{margin-left:-2px}
+.tool img,.chips img,.cmp img{display:inline-block}
+.chips span{display:inline-flex;align-items:center}
+.tool{display:inline-flex;align-items:center}

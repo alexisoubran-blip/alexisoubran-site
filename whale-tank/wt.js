@@ -74,7 +74,7 @@
   /* ===== Resumen de preparación ===== */
   function ready(){var el=$('#ready');if(!el)return;
     el.innerHTML=[2,1,0].map(function(n){var l=W.filter(function(x){return level(x)===n;});
-      return '<div class="rd rd'+n+'"><strong>'+l.length+'</strong><span>'+lvName(n)+'</span><p>'+l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+esc(x.n)+'</a>';}).join('')+'</p></div>';}).join('');
+      return '<div class="rd rd'+n+'"><strong>'+l.length+'</strong><span>'+lvName(n)+'</span><p>'+l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+lg(x)+esc(x.n)+'</a>';}).join('')+'</p></div>';}).join('');
     $$('a',el).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();pick(a.getAttribute('data-d'),true);});});}
 
   /* ===== Tabla ===== */
@@ -86,7 +86,7 @@
     var sorters={ready:function(a,b){return level(b)-level(a)||b.aeo-a.aeo;},aeo:function(a,b){return b.aeo-a.aeo;},name:function(a,b){return a.n.localeCompare(b.n,'es');}};
     var rows=W.slice().sort(sorters[order]);
     var h='<thead><tr><th>Startup</th><th>'+T('Para escalar','To scale')+'</th><th>'+T('Visibilidad','Visibility')+'</th>'+COLS.map(function(c){return '<th>'+T(c[1],c[2])+'</th>';}).join('')+'</tr></thead><tbody>';
-    rows.forEach(function(x){var lv=level(x);h+='<tr tabindex="0" data-d="'+esc(x.d)+'"><td><b>'+esc(x.n)+'</b><small>'+esc(x.d)+'</small></td><td><span class="chip c'+lv+'">'+lvName(lv)+'</span></td><td class="aeo"><span class="bar2"><b>'+x.aeo+'%</b><i><em style="width:'+x.aeo+'%;--c:'+col(x.aeo)+'"></em></i></span></td>'+
+    rows.forEach(function(x){var lv=level(x);h+='<tr tabindex="0" data-d="'+esc(x.d)+'"><td><div class="nm">'+lg(x,'tlg')+'<span><b>'+esc(x.n)+'</b><small>'+esc(x.d)+'</small></span></div></td><td><span class="chip c'+lv+'">'+lvName(lv)+'</span></td><td class="aeo"><span class="bar2"><b>'+x.aeo+'%</b><i><em style="width:'+x.aeo+'%;--c:'+col(x.aeo)+'"></em></i></span></td>'+
       COLS.map(function(c){var v=x.f[c[0]];return '<td><span class="s '+v+'" role="img" aria-label="'+T(c[1],c[2])+': '+word(v)+'"></span></td>';}).join('')+'</tr>';});
     h+='<tr class="nosite"><td><b>Infinity Food Systems</b><small>'+T('todavía sin sitio','no website yet')+'</small></td><td><span class="chip c0">'+lvName(0)+'</span></td><td class="aeo">—</td>'+COLS.map(function(){return '<td><span class="s n"></span></td>';}).join('')+'</tr>';
     mt.innerHTML=h+'</tbody>';
@@ -94,9 +94,10 @@
   $$('[data-sort]').forEach(function(bt){bt.addEventListener('click',function(){order=bt.getAttribute('data-sort');$$('[data-sort]').forEach(function(o){o.setAttribute('aria-pressed',o===bt);});table();});});
 
   /* ===== Listas por condición ===== */
+  function lg(x,c){return x.tif?'<img class="'+(c||'slg')+'" src="/whale-tank/tif/logos/'+x.tif+'-blanco.webp" alt="" loading="lazy" onerror="this.remove()">':'';}
   function who(){$$('[data-who]').forEach(function(el){var p=el.getAttribute('data-who').split(':');
     var l=W.filter(function(x){return x.f[p[0]]===p[1];});
-    el.innerHTML=l.length?l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+esc(x.n)+'</a>';}).join(''):'<span class="small">'+T('Ninguna todavía.','None yet.')+'</span>';
+    el.innerHTML=l.length?l.map(function(x){return '<a href="#ficha" data-d="'+esc(x.d)+'">'+lg(x)+esc(x.n)+'</a>';}).join(''):'<span class="small">'+T('Ninguna todavía.','None yet.')+'</span>';
     $$('a',el).forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();pick(a.getAttribute('data-d'),true);});});});}
 
   /* ===== Fichas ===== */
