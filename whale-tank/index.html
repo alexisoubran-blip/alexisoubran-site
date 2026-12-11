@@ -440,6 +440,104 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <p class="pull" data-en="They're not chasing the same number. Pick one source of truth per decision: Google Ads to bid, GA4 to understand the full journey, the CRM to count revenue.">No buscan el mismo número. Elijan una fuente de verdad por decisión: Google Ads para pujar, GA4 para entender el recorrido completo y el CRM para contar el ingreso.</p>
 </section>
 
+<section class="sec" id="offline" data-ch="medicion">
+  <p class="lbl" data-en="Tracking · offline and referrals">Tracking · offline y referidos</p>
+  <h2 data-en="If it has no source in the CRM, it doesn't exist">Si no tiene fuente en el CRM, no existe</h2>
+  <div class="ofl">
+    <div class="col doors"><span class="tool" data-en="1 · Doors">1 · Puertas</span>
+      <div class="door"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg><div><b data-en="QR per piece">QR por pieza</b><code data-en="utm_source=event&amp;utm_content=booth-b12">utm_source=evento&amp;utm_content=stand-b12</code></div></div>
+      <div class="door"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><b data-en="Code per channel">Código por canal</b><code data-en="EXPO25, DIST-NORTE, REF-8F3K">EXPO25, DIST-NORTE, REF-8F3K</code></div></div>
+      <div class="door"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.2 1.8.8"/></svg><div><b data-en="WhatsApp with ref">WhatsApp con ref</b><code data-en="wa.me/52…?text=Hi%20[EXPO-B12]">wa.me/52…?text=Hola%20[EXPO-B12]</code></div></div>
+      <div class="door"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 3v3h6V3M9 15h6M10 11.5a2 2 0 1 0 4 0 2 2 0 0 0-4 0"/></svg><div><b data-en="Badge scan">Escaneo de gafete</b><code data-en="Lead capture app → CRM webhook">App de captura → webhook al CRM</code></div></div>
+    </div>
+    <div class="col cap"><span class="tool" data-en="2 · Capture (server)">2 · Captura (servidor)</span>
+      <div class="box"><b data-en="First-party cookie + hidden fields">Cookie propia + campos ocultos</b>
+        <ul class="ids"><li>gclid · gbraid · wbraid</li><li>fbclid → _fbc · _fbp</li><li>ttclid</li><li>utm_* · ref</li></ul>
+        <small data-en="Read once on landing, stored in the CRM with the lead.">Se leen al aterrizar y viajan con el lead al CRM.</small></div>
+    </div>
+    <div class="col crm"><span class="tool" data-en="3 · CRM: one ID, every stage">3 · CRM: un ID, todas las etapas</span>
+      <ol class="stages2"><li>lead</li><li>MQL</li><li>SQL</li><li data-en="opportunity">oportunidad</li><li class="hot" data-en="won · value">venta · valor</li></ol>
+      <small data-en="Email SHA-256 (lowercase, trimmed) · phone E.164 SHA-256">Email SHA-256 (minúsculas, sin espacios) · teléfono E.164 SHA-256</small></div>
+    <div class="col back"><span class="tool" data-en="4 · Back to the algorithm">4 · De regreso al algoritmo</span>
+      <div class="ret"><b>Google</b><span data-en="Offline conversion import (gclid) + Enhanced Conversions for Leads">Importación offline (gclid) + Enhanced Conversions for Leads</span></div>
+      <div class="ret"><b>Meta</b><span data-en="Conversions API with CRM stages (Conversion Leads)">Conversions API con etapas del CRM (Conversion Leads)</span></div>
+      <div class="ret"><b>TikTok</b><span data-en="Events API with CRM events">Events API con eventos del CRM</span></div>
+    </div>
+  </div>
+  <p class="note" data-en="Upload daily. Use the same event_id across browser, server and CRM so nothing is double counted. Google only accepts imports inside the conversion window of the original click.">Suban todos los días. Usen el mismo event_id entre navegador, servidor y CRM para no duplicar. Google solo acepta importaciones dentro de la ventana de conversión del clic original.</p>
+</section>
+
+<section class="sec" id="offline-tec" data-ch="medicion">
+  <p class="lbl" data-en="Offline · what a closed sale looks like on its way back">Offline · cómo regresa una venta cerrada</p>
+  <h2 data-en="One sale, one event, one ID">Una venta, un evento, un ID</h2>
+  <div class="tec">
+    <pre class="code" aria-label="Ejemplo de evento de Conversions API"><span class="cm">// CRM → Conversions API, cuando la oportunidad se gana</span>
+{
+  &quot;event_name&quot;: &quot;Purchase&quot;,
+  &quot;event_time&quot;: 1765497600,
+  &quot;event_id&quot;: &quot;crm-opp-48213&quot;,
+  &quot;action_source&quot;: &quot;system_generated&quot;,
+  &quot;user_data&quot;: {
+    &quot;em&quot;: [&quot;7b17fb0bd173f625b58636fb796407c2...&quot;],
+    &quot;ph&quot;: [&quot;a8f5f167f44f4964e6c998dee827110c...&quot;],
+    &quot;fbc&quot;: &quot;fb.1.1765410000.IwAR2xYz...&quot;
+  },
+  &quot;custom_data&quot;: {
+    &quot;value&quot;: 185000,
+    &quot;currency&quot;: &quot;MXN&quot;,
+    &quot;lead_source&quot;: &quot;expo-b12&quot;,
+    &quot;crm_stage&quot;: &quot;closed_won&quot;
+  }
+}</pre>
+    <ul class="tecl">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><span data-en="<b>event_id = opportunity ID.</b> Same in browser, server and CRM."><b>event_id = ID de la oportunidad.</b> El mismo en el navegador, el servidor y el CRM.</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span data-en="<b>Hashed data</b> before it leaves your server. Never plain text."><b>Datos con hash</b> antes de salir de su servidor. Nunca en texto plano.</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg><span data-en="<b>Every stage is an event:</b> MQL, SQL, opportunity and sale. The platform learns to find sales, not forms."><b>Cada etapa es un evento:</b> MQL, SQL, oportunidad y venta. La plataforma aprende a buscar ventas, no formularios.</span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-en="<b>Match quality:</b> watch the match rate. Under 60%, email or phone is missing."><b>Calidad de coincidencia:</b> revisen el match rate. Bajo 60%, falta email o teléfono.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="referidos" data-ch="medicion">
+  <p class="lbl" data-en="Referrals · measure the loop">Referidos · medir el ciclo</p>
+  <h2 data-en="Referrals are a channel: they get a CAC">Los referidos son un canal: tienen CAC</h2>
+  <div class="loopd">
+    <ol class="rl">
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg><b data-en="Happy customer">Cliente feliz</b><small data-en="After the first result">Después del primer resultado</small></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.2 10.8l7.6-3.6M8.2 13.2l7.6 3.6"/></svg><b data-en="Unique link">Link único</b><code>?ref=8F3K</code></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.2 1.8.8"/></svg><b data-en="Shares">Comparte</b><small data-en="WhatsApp with ready text">WhatsApp con texto listo</small></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg><b data-en="Lands and signs up">Llega y se registra</b><code>referred_by=8F3K</code></li>
+      <li class="hot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.5 9.2c-.6-.8-1.5-1.2-2.5-1.2-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2c-1.1 0-2-.4-2.6-1.2M12 6.5V8M12 16v1.5"/></svg><b data-en="Buys → both get rewarded">Compra → premio a los dos</b><small data-en="And it starts again">Y vuelve a empezar</small></li>
+    </ol>
+  </div>
+  <div class="fx3">
+    <div><span class="kick" data-en="Viral coefficient">Coeficiente viral</span><p class="eq">K = i × c</p><small data-en="Invites per customer × conversion of those invites. Above 1, the channel grows on its own.">Invitaciones por cliente × conversión de esas invitaciones. Arriba de 1, el canal crece solo.</small></div>
+    <div><span class="kick" data-en="Cost per referred customer">Costo por cliente referido</span><p class="eq">CAC<sub>ref</sub> = <span data-en="rewards">premios</span> ÷ <span data-en="customers">clientes</span></p><small data-en="Compare it with paid CAC, channel against channel.">Compárenlo contra el CAC de pauta, canal contra canal.</small></div>
+    <div><span class="kick" data-en="Customer quality">Calidad del cliente</span><p class="eq">LTV<sub>ref</sub> vs LTV<sub>pauta</sub></p><small data-en="By cohort. Referred customers often stay longer; measure it, don’t assume it.">Por cohorte. El referido suele quedarse más; mídanlo, no lo supongan.</small></div>
+  </div>
+  <ul class="rules ics">
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span data-en="<b>Ask at the happy moment,</b> not at signing."><b>Pedirlo en el momento feliz,</b> no al firmar.</span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M4 17h10"/><path d="M17 4l3 3-3 3M17 14l3 3-3 3"/></svg><span data-en="<b>A/B test the reward:</b> discount vs credit vs cash."><b>Prueba A/B del premio:</b> descuento contra crédito contra efectivo.</span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span data-en="<b>Anti-fraud:</b> same device, card or domain doesn’t count."><b>Antifraude:</b> mismo dispositivo, misma tarjeta o mismo dominio no cuentan.</span></li>
+    <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M8 13h3M8 16h6"/></svg><span data-en="<b>B2B:</b> tiered partners. More closes, more commission."><b>B2B:</b> socios con niveles. Más cierres, más comisión.</span></li>
+  </ul>
+</section>
+
+<section class="sec" id="incremental" data-ch="medicion">
+  <p class="lbl" data-en="What actually works · triangulate">Lo que sí sirve · triangular</p>
+  <h2 data-en="No single model tells the truth. Three together get close.">Ningún modelo dice la verdad solo. Tres juntos se acercan.</h2>
+  <div class="tri">
+    <div class="tv t1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b data-en="Attribution">Atribución</b><small data-en="Platforms + GA4 + CRM. Fast, but everyone gives themselves credit.">Plataformas + GA4 + CRM. Rápida, pero cada quien se da crédito.</small></div>
+    <div class="tv t2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5.5 9.5A1.6 1.6 0 0 0 5.9 21h12.2a1.6 1.6 0 0 0 1.4-2.5L14 9V3"/><path d="M7.2 15h9.6"/></svg><b data-en="Experiments">Experimentos</b><small data-en="Geo-holdout: one city with the event, one without. Conversion Lift on Meta and Google.">Geo-holdout: una ciudad con evento, otra sin. Conversion Lift en Meta y Google.</small></div>
+    <div class="tv t3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M5 16l4-5 4 3 6-8"/><path d="M15 6h4v4"/></svg><b data-en="MMM">MMM</b><small data-en="Open-source models: Meridian (Google) and Robyn (Meta). Offline and online in the same model.">Modelos open source: Meridian (Google) y Robyn (Meta). Miden offline y online en el mismo modelo.</small></div>
+    <div class="tc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/></svg><b data-en="Budget decision">Decisión de presupuesto</b></div>
+  </div>
+  <div class="trio3 two">
+    <div class="sr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><h3 data-en="“How did you hear about us?”">“¿Cómo nos conociste?”</h3><p data-en="Self-reported attribution: an open field at sign-up or on the first call. It catches what no pixel sees: the podcast, the talk, the friend.">Atribución autodeclarada: un campo abierto en el registro o en la primera llamada. Captura lo que ningún pixel ve: el podcast, la plática, el amigo.</p></div>
+    <div class="sr"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3 data-en="Events with a control group">Eventos con grupo de control</h3><p data-en="Before the event, pick a similar city with no event. Four weeks later compare brand searches, direct traffic and sales.">Antes del evento, eligen una ciudad parecida sin evento. Cuatro semanas después comparan búsquedas de marca, tráfico directo y ventas.</p></div>
+  </div>
+</section>
+
 <section class="sec" id="funnel" data-ch="medicion">
   <p class="lbl" data-en="Topic 2 of 4: funnel and landing">Tema 2 de 4: funnel y landing</p>
   <h2 data-en="Where your users slip away">Dónde se les van los usuarios</h2>
@@ -704,6 +802,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <li><h3 data-en="Before the round">Antes de la ronda</h3><p data-en="A dashboard with CAC by channel, LTV by cohort and payback. It's the curve they'll ask you for.">Un tablero con CAC por canal, LTV por cohorte y payback. Es la curva que les van a pedir.</p></li>
   </ol>
   <p class="lead" style="margin-top:44px" data-en="If you want to review your measurement or your acquisition plan, find me here at the fest or write to me.">Si quieren revisar su medición o su plan de adquisición, búsquenme aquí en el fest o escríbanme.</p>
+    <div class="qrbox"><div id="qr" aria-label="QR a esta página"></div><div><b data-en="Your scorecard and checklist, on your phone">Su ficha y su checklist, en su celular</b><small data-en="Scan, find your startup and tick what you already have.">Escaneen, busquen su startup y marquen lo que ya tienen.</small><a href="https://alexisoubran.com/whale-tank/">alexisoubran.com/whale-tank</a></div></div>
   <div class="cta"><a class="p" href="mailto:alexis@minimalist.mx?subject=Whale%20Tank%202026" data-en="Write to alexis@minimalist.mx">Escribir a alexis@minimalist.mx</a><a href="https://alexisoubran.com">alexisoubran.com</a><a href="https://minimalist.mx">minimalist.mx</a></div>
   <p class="src" data-en="Bitso: public milestones of its Series C (TechCrunch and Business Wire, May 5, 2021) and the Google case for UAC, January to June 2019. Evaluation: AEO Visibility Checker and Wappalyzer reports from December 11, 2026, and the Whale Tank 2026 one-pagers.">Bitso: hitos públicos de su Serie C (TechCrunch y Business Wire, 5 de mayo de 2021) y caso de Google de UAC, enero a junio de 2019. Evaluación: reportes AEO Visibility Checker y Wappalyzer del 11 de diciembre de 2026 y one-pagers de Whale Tank 2026.</p>
 </section>

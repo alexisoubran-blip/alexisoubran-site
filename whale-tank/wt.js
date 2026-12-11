@@ -203,7 +203,7 @@
 /* ===== Animaciones: entrada por sección, conteos y dibujos ===== */
 (function(){
   var H=document.documentElement;if(!H.classList.contains('anim'))return;window.__wtAnim=1;
-  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq,.agenda > li,.fnl > li,.hslist > li,.gantt li,.route > li';
+  var GRID='.cols > div,.chain > li,.tl > li,.leaks > li,.big4 > div,.ckgrid > .ck,.press > li,.strip > figure,.trio > div,.stages > *,.case-n > li,.fnums > span,.who,.ready > .rd,.cta > a,.jump > *,.facts > li,.qs > li,.steps3 > li,.flow > li,.evmap > div,.rules > li,.lanes > .lane,.geoflow > div,.cycle > li,.brow,.trio3 > li,.acq2 > .acq,.agenda > li,.fnl > li,.hslist > li,.gantt li,.route > li,.ofl > .col,.tecl > li,.rl > li,.fx3 > div,.tri > div,.sr';
   var SKIP={'hero-media':1,'hero-shade':1,'note':1};
   var secs=[].slice.call(document.querySelectorAll('.sec'));
   secs.forEach(function(s){
@@ -270,4 +270,13 @@
     sec.__step=function(d){var r=sec.getBoundingClientRect();if(r.top>innerHeight*.4)return false;var i=idx()+d;if(i<0||i>n-1)return false;goTo(i);return true;};
     addEventListener('scroll',paint,{passive:true});addEventListener('resize',function(){last=-1;paint();});paint();
   });
+})();
+
+/* QR del cierre: se dibuja con qrcodejs desde cdnjs; si no carga, queda el link */
+(function(){
+  var box=document.getElementById('qr');if(!box)return;
+  var sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';sc.async=true;
+  sc.onload=function(){try{new QRCode(box,{text:'https://alexisoubran.com/whale-tank/#ficha',width:260,height:260,colorDark:'#00080B',colorLight:'#F2F1EA',correctLevel:QRCode.CorrectLevel.M});}catch(e){}};
+  sc.onerror=function(){box.style.display='none';};
+  document.body.appendChild(sc);
 })();
