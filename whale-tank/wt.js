@@ -21,7 +21,7 @@
     $$('[data-en]').forEach(function(el){if(el.dataset.es==null)el.dataset.es=el.innerHTML;el.innerHTML=en?el.dataset.en:el.dataset.es;});
     H.lang=en?'en':'es-MX';
     document.title=en?"What you don't measure, you can't raise | Whale Tank 2026 with Alexis Soubran":'Lo que no se mide no se levanta | Whale Tank 2026 con Alexis Soubran';}
-  function setLang(l){H.dataset.lang=l;try{localStorage.setItem('wt-lang',l);}catch(e){}swapStatic();renderAll();paint();}
+  function setLang(l){H.dataset.lang=l;try{localStorage.setItem('wt-lang',l);}catch(e){}swapStatic();renderAll();paint();try{document.dispatchEvent(new Event('wt:lang'));}catch(e){}}
   $$('[data-lang-toggle]').forEach(function(b){b.addEventListener('click',function(){setLang(L()==='en'?'es':'en');});});
 
   /* ===== Navegación ===== */
@@ -129,7 +129,7 @@
       '<div class="checks">'+LBL.map(function(l){var v=x.f[l[0]];return '<span class="'+v+'"><i class="s '+v+'" aria-hidden="true"></i>'+T(l[1],l[2])+'<span class="sr">: '+word(v)+'</span></span>';}).join('')+'</div>'+
       '<div class="todo"><p>'+T('Sus quick wins, en este orden','Your quick wins, in this order')+'</p><ol>'+actions(x).map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ol></div>'+
       (function(){var q=encodeURIComponent(T('¿Qué es '+x.n+' ('+x.d+') y qué opinan de ellos?','What is '+x.n+' ('+x.d+') and what do people say about it?'));
-        return '<div class="askai"><p>'+T('¿Cómo los describe la IA hoy? Pregúntenle en vivo:','How does AI describe you today? Ask it live:')+'</p><div>'+
+        return '<a class="fcta-in" href="#trabajemos" data-d="'+esc(x.d)+'">'+T('Quiero ayuda con esto','I want help with this')+'</a><div class="askai"><p>'+T('¿Cómo los describe la IA hoy? Pregúntenle en vivo:','How does AI describe you today? Ask it live:')+'</p><div>'+
         '<a href="https://chatgpt.com/?q='+q+'" target="_blank" rel="noopener">ChatGPT</a>'+
         '<a href="https://www.google.com/search?udm=50&q='+q+'" target="_blank" rel="noopener">Google AI Mode</a>'+
         '<a href="https://www.perplexity.ai/search?q='+q+'" target="_blank" rel="noopener">Perplexity</a></div></div>';})();
@@ -183,7 +183,7 @@
   if(L()==='en')swapStatic();
   renderAll();paint();
   var h=HASH0.match(/^#s-(.+)$/);
-  if(h){var m=W.filter(function(x){return slug(x.d)===h[1];})[0];if(m)setTimeout(function(){pick(m.d,true);},60);}
+  if(h){var m=W.filter(function(x){return slug(x.d)===h[1];})[0];if(m)setTimeout(function(){pick(m.d,true);},60);}  window.__wt={W:W,NOSITE:NOSITE,actions:actions,T:T};
 })();
 
 /* Checklist: se guarda en este navegador */
@@ -279,4 +279,35 @@
   sc.onload=function(){try{new QRCode(box,{text:'https://alexisoubran.com/whale-tank/#ficha',width:260,height:260,colorDark:'#00080B',colorLight:'#F2F1EA',correctLevel:QRCode.CorrectLevel.M});}catch(e){}};
   sc.onerror=function(){box.style.display='none';};
   document.body.appendChild(sc);
+})();
+
+
+/* Trabajemos juntos: mensaje listo por WhatsApp o email, y eventos para medir los clics */
+(function(){
+  var api=window.__wt;if(!api)return;var T=api.T;
+  var sel=document.getElementById('of-s'),plan=document.getElementById('of-p'),wa=document.getElementById('of-wa'),ml=document.getElementById('of-mail');
+  if(!sel)return;
+  function dl(o){try{(window.dataLayer=window.dataLayer||[]).push(o);}catch(e){}}
+  function fill(){var v=sel.value;sel.innerHTML='';
+    api.W.concat(api.NOSITE).forEach(function(x){var o=document.createElement('option');o.value=x.d||x.n;o.textContent=x.n;sel.appendChild(o);});
+    var o=document.createElement('option');o.value='otra';o.textContent=T('Otra startup','Another startup');sel.appendChild(o);if(v)sel.value=v;}
+  var PL={fee:['por fee','on a fee'],equity:['por equity','for equity'],mixto:['con un esquema mixto','on a hybrid deal'],nose:['y todavía no sé el esquema','and not sure about the deal yet']};
+  function msg(){var x=api.W.filter(function(y){return y.d===sel.value;})[0]||api.NOSITE.filter(function(y){return y.n===sel.value;})[0];
+    var n=x?x.n:T('nuestra startup','our startup'),p=PL[plan.value]||PL.nose;
+    var m=T('Hola Alexis, soy de '+n+' (Whale Tank 2026). Nos interesa trabajar contigo '+p[0]+'.','Hi Alexis, I’m from '+n+' (Whale Tank 2026). We’d like to work with you '+p[1]+'.');
+    var q=x&&x.d?api.actions(x):[];if(q.length)m+='\n\n'+T('Nuestros quick wins:','Our quick wins:')+'\n'+q.map(function(s,i){return (i+1)+'. '+s;}).join('\n');
+    return m;}
+  function upd(){var m=msg();wa.href='https://wa.me/525539013827?text='+encodeURIComponent(m);
+    ml.href='mailto:alexis@minimalist.mx?subject='+encodeURIComponent('Whale Tank 2026 · '+sel.options[sel.selectedIndex].text)+'&body='+encodeURIComponent(m);}
+  fill();upd();sel.addEventListener('change',upd);plan.addEventListener('change',upd);
+  document.addEventListener('wt:lang',function(){fill();upd();});
+  [wa,ml].forEach(function(a){a.addEventListener('click',function(){dl({event:'wt_lead',channel:a===wa?'whatsapp':'email',plan:plan.value,startup:sel.value});});});
+  document.querySelectorAll('.octa').forEach(function(b){b.addEventListener('click',function(){var p=b.getAttribute('data-plan').split(' ')[0];plan.value=p;upd();
+    dl({event:'wt_plan_click',plan:p});document.getElementById('oform').scrollIntoView({behavior:'smooth',block:'center'});});});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.fcta-in');if(!a)return;sel.value=a.getAttribute('data-d');upd();dl({event:'wt_cta',where:'ficha',startup:sel.value});});
+  var f=document.querySelector('.fcta');
+  if(f){f.addEventListener('click',function(){dl({event:'wt_cta',where:'flotante'});});
+    var hide=['inicio','trabajemos','cierre'].map(function(id){return document.getElementById(id);}).filter(Boolean);
+    function vis(){var on=hide.some(function(s){var r=s.getBoundingClientRect();return r.top<innerHeight*.8&&r.bottom>innerHeight*.2;});f.classList.toggle('on',!on);}
+    addEventListener('scroll',vis,{passive:true});vis();}
 })();

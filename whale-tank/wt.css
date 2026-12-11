@@ -1105,3 +1105,30 @@ code,.ids li,.stages2 li{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,
 .t2::after{right:-34px}.t3::after{left:-34px}
 .t1::after{content:"";position:absolute;left:50%;bottom:-26px;width:2px;height:26px;background:var(--turq)}
 @media (max-width:900px){.tri{grid-template-columns:1fr;grid-template-areas:"a" "b" "d" "c"}.t1{width:auto}.t1::after,.t2::after,.t3::after{display:none}}
+
+/* ===================== Trabajemos juntos ===================== */
+.offs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:44px;max-width:1180px!important;width:100%}
+.off{display:flex;flex-direction:column;gap:12px;padding:26px 26px 24px;border:1px solid var(--line);border-radius:24px;background:rgba(3,28,32,.5)}
+.off > .ic{width:34px;height:34px}
+.off h3{font-size:clamp(21px,1.7vw,26px)}
+.off > p{color:var(--kelp);font-size:15.5px}
+.off ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:9px;flex:1}
+.off li{display:flex;gap:10px;font-size:15px;line-height:1.45}
+.off li .ic{width:18px;height:18px;stroke:#8FC9A8;margin-top:2px}
+.off.hot{border-color:rgba(233,122,67,.6);background:linear-gradient(160deg,rgba(150,31,7,.4),rgba(3,28,32,.65));box-shadow:0 30px 80px -40px rgba(209,68,20,.6)}
+.octa{margin-top:10px;appearance:none;border:1px solid var(--line-2);background:transparent;color:var(--lime);border-radius:999px;padding:13px 18px;font:600 12px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .2s,border-color .2s}
+.octa:hover{border-color:#E97A43}
+.off.hot .octa{background:#D14414;border-color:#D14414;color:#fff}
+.oform{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:end;margin-top:22px;padding:20px 22px;border-radius:20px;border:1px solid var(--line-2);background:rgba(0,8,11,.5);max-width:1180px!important;width:100%}
+.oform label{display:grid;gap:8px;font-size:13px;color:var(--kelp)}
+.oform select{appearance:none;width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line-2);background:#031C20;color:var(--lime);font:400 15px var(--text)}
+.obtns{display:flex;gap:10px}
+.obtns a{padding:14px 18px;border-radius:999px;border:1px solid var(--line-2);color:var(--lime);text-decoration:none;font:600 12px/1 var(--text);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.obtns a.p{background:#25D366;border-color:#25D366;color:#00080B}
+@media (max-width:900px){.offs{grid-template-columns:1fr}.oform{grid-template-columns:1fr}.obtns{flex-wrap:wrap}}
+.fcta{position:fixed;right:24px;bottom:24px;z-index:60;padding:14px 22px;border-radius:999px;background:#D14414;color:#fff;text-decoration:none;font:600 12px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;box-shadow:0 14px 40px -10px rgba(209,68,20,.7);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s}
+.fcta.on{opacity:1;transform:none;pointer-events:auto}
+@media (max-width:900px){.fcta{bottom:84px;right:16px}}
+.fcta-in{display:inline-block;margin-top:16px;padding:12px 18px;border-radius:999px;background:#D14414;color:#fff;text-decoration:none;font:600 12px/1 var(--text);letter-spacing:.1em;text-transform:uppercase}
+html.presenting .fcta{display:none}
+.off ul{align-content:start}
