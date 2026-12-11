@@ -117,8 +117,8 @@
     var pts=[[2014,0],[2016,.08],[2018,.3],[2019,.55],[2020,.8],[2020.55,1],[2020.9,1.25],[2021.15,1.6],[2021.35,2]];
     var d='M'+X(pts[0][0])+' '+Y(pts[0][1]);for(var i=1;i<pts.length;i++){var a=pts[i-1],q=pts[i],mx=(X(a[0])+X(q[0]))/2;d+=' C'+mx+' '+Y(a[1])+' '+mx+' '+Y(q[1])+' '+X(q[0])+' '+Y(q[1]);}
     var o='<defs><linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#48d6c8" stop-opacity=".3"/><stop offset="1" stop-color="#48d6c8" stop-opacity="0"/></linearGradient></defs>';
-    o+='<rect x="'+X(2018.92)+'" y="'+T+'" width="'+(Rr-X(2018.92))+'" height="'+(B-T)+'" fill="rgba(72,214,200,.07)" rx="12"/>';
-    o+='<text x="'+(X(2018.92)+14)+'" y="'+(B-14)+'" font-size="14" fill="#48d6c8" font-family="Instrument Sans,sans-serif" font-weight="600">Con Minimalist en el equipo</text>';
+    o+='<rect x="'+X(2016)+'" y="'+T+'" width="'+(Rr-X(2016))+'" height="'+(B-T)+'" fill="rgba(72,214,200,.07)" rx="12"/>';
+    o+='<text x="'+(X(2016)+16)+'" y="'+(T+28)+'" font-size="14" fill="#48d6c8" font-family="Instrument Sans,sans-serif" font-weight="600">Con Minimalist en el equipo</text>';
     o+='<line x1="'+L+'" x2="'+Rr+'" y1="'+B+'" y2="'+B+'" stroke="rgba(234,228,214,.2)"/>';
     [2014,2016,2018,2019,2020,2021].forEach(function(y){o+='<text x="'+X(y)+'" y="'+(B+26)+'" text-anchor="middle" font-size="14" fill="#9dbdb9" font-family="Instrument Sans,sans-serif">'+y+'</text>';});
     o+='<path d="'+d+' L'+X(2021.35)+' '+B+' L'+X(2014)+' '+B+' Z" fill="url(#cg)"/><path d="'+d+'" fill="none" stroke="#48d6c8" stroke-width="4" stroke-linecap="round"/>';
