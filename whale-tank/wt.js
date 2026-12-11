@@ -58,7 +58,7 @@
       svg+='<line x1="-50" x2="50" y1="0" y2="0" stroke="rgba(242,241,234,.08)" stroke-width=".25"/><line y1="-50" y2="50" x1="0" x2="0" stroke="rgba(242,241,234,.08)" stroke-width=".25"/><circle r="2.2" fill="#D14414"/>';
       [['40%',100],['55%',75],['70%',50],['85%',25]].forEach(function(l){svg+='<text x="1.4" y="'+(-(R*l[1]/100)-1.2)+'" font-size="2.6" fill="rgba(242,241,234,.5)" font-family="Sora,sans-serif">'+l[0]+'</text>';});
       so.insertAdjacentHTML('beforeend',svg+'</svg>');
-      W.forEach(function(x,i){var ang=(i/W.length)*Math.PI*2+0.35+(i%2?0.12:0),r=Math.min(R*.97,Math.max(R*.12,R*(100-x.aeo)/60));
+      W.forEach(function(x,i){var ang=(i/W.length)*Math.PI*2+0.2+(i%2?0.12:0),r=Math.min(R*.97,Math.max(R*.12,R*(100-x.aeo)/60));
         var bt=document.createElement('button');bt.type='button';bt.className='blip'+(x.f.an==='y'?'':' hollow');bt.dataset.d=x.d;
         bt.style.left=(50+Math.sin(ang)*r)+'%';bt.style.top=(50-Math.cos(ang)*r)+'%';bt.style.setProperty('--c',x.f.an==='y'?'var(--ok)':'var(--coral)');
         bt.dataset.delay=((ang%(Math.PI*2))/(Math.PI*2));bt.addEventListener('click',function(){pick(x.d,true);});so.appendChild(bt);});
@@ -66,7 +66,7 @@
         so.classList.add('run');$$('.blip',so).forEach(function(e){setTimeout(function(){e.classList.add('on');},300+parseFloat(e.dataset.delay)*2700);});};
       if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){start();io.disconnect();}},{threshold:.3});io.observe(so);}else start();
       sonarBuilt=true;}
-    so.setAttribute('aria-label',T('Sonar con las 20 startups de Whale Tank ubicadas según su visibilidad','Sonar with the 20 Whale Tank startups placed by visibility'));
+    so.setAttribute('aria-label',T('Sonar con las '+WT.length+' startups de Whale Tank ubicadas según su visibilidad','Sonar with the '+WT.length+' Whale Tank startups placed by visibility'));
     $$('.blip',so).forEach(function(bt){var x=W.filter(function(z){return z.d===bt.dataset.d;})[0];
       bt.setAttribute('aria-label',x.n+': '+x.aeo+'%'+(x.f.an==='y'?'':T(', sin analítica',', no analytics')));
       bt.innerHTML='<span class="tip">'+esc(x.n)+' · '+x.aeo+'%</span>';});}
