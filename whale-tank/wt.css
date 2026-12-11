@@ -1,20 +1,25 @@
 /* Whale Tank 2026 · Tulum Innovation Fest · sesión de Alexis Soubran
    Dirección: cenote. Medir es ver bajo el agua. Un solo momento memorable: el sonar de la portada. */
 :root{
-  --deep:#0b3640;      /* agua de cenote, fondo */
-  --current:#10505a;   /* superficies */
-  --turq:#48d6c8;      /* señal: medido, activo */
-  --lime:#eae4d6;      /* piedra caliza: texto */
-  --kelp:#9dbdb9;      /* texto secundario */
-  --amber:#f0b44c;     /* por activar */
-  --coral:#f2735b;     /* crítico */
-  --line:rgba(234,228,214,.14);
-  --line-2:rgba(234,228,214,.26);
-  --disp:"Bricolage Grotesque",system-ui,sans-serif;
-  --text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --rail:248px;
+  /* Sistema visual de Tulum Innovation Fest (tuluminnovationfest.com) */
+  --deep:#00080B;      /* negro TIF */
+  --current:#031C20;   /* teal TIF, superficies */
+  --turq:#D14414;      /* ember TIF: acento y acción */
+  --lime:#F2F1EA;      /* blanco TIF */
+  --kelp:#A7B1AA;      /* muted TIF */
+  --amber:#E0A458;     /* parcial */
+  --coral:#E97A43;     /* por activar */
+  --ok:#8FC9A8;        /* activo */
+  --line:rgba(242,241,234,.14);
+  --line-2:rgba(242,241,234,.26);
+  --disp:"Bruno Ace","Sora",system-ui,sans-serif;
+  --text:"Sora",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Bodoni Moda",Georgia,serif;
+  --rail:252px;
   --pad:clamp(20px,5vw,80px);
 }
+@font-face{font-family:"Bruno Ace";src:url(/whale-tank/tif/bruno-ace.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Sora";src:url(/whale-tank/tif/sora-var.woff2) format("woff2");font-weight:100 800;font-display:swap}
 *{box-sizing:border-box}
 html{scroll-snap-type:y proximity;scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--deep)}
 body{margin:0;background:var(--deep);color:var(--lime);font:400 clamp(16px,1.08vw,18px)/1.6 var(--text);-webkit-font-smoothing:antialiased}
@@ -312,3 +317,99 @@ body.notes .note{display:block}
 .strip img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px}
 .strip figcaption{font-size:13px;color:var(--kelp);margin-top:8px}
 @media (max-width:800px){.strip{grid-template-columns:1fr 1fr}}
+
+
+/* ===================== Capa TIF ===================== */
+body{font-size:clamp(15px,1.02vw,17px);line-height:1.6;font-weight:300}
+body::before{background:radial-gradient(1000px 700px at 80% -10%,rgba(150,31,7,.22),transparent 60%),radial-gradient(900px 700px at 0% 110%,rgba(4,42,38,.55),transparent 60%)}
+::selection{background:#AB330B;color:#F2F1EA}
+:focus-visible{outline-color:var(--turq)}
+h1,h2,.say{font-family:var(--disp);font-weight:400;text-transform:uppercase;letter-spacing:-.025em;font-variation-settings:normal;text-wrap:balance}
+h1{font-size:clamp(46px,6.2vw,108px);line-height:.9}
+h2{font-size:clamp(30px,3.9vw,64px);line-height:.95;max-width:20ch}
+.say{font-size:clamp(36px,5.4vw,90px);line-height:.92;max-width:16ch}
+h3{font-family:var(--text);font-weight:500;letter-spacing:-.01em;font-variation-settings:normal}
+.lead{font-weight:300}
+.lead b,.facts b,.stage li b,.cols li b{font-weight:600}
+
+/* eyebrow TIF: mayúsculas espaciadas con línea ember */
+.lbl,.where{display:flex;align-items:center;gap:.75rem;font:500 11px/1.3 var(--text);text-transform:uppercase;letter-spacing:.22em;color:rgba(242,241,234,.72)}
+.lbl::before,.where::before{content:"";width:34px;height:1px;background:var(--turq);box-shadow:0 0 10px rgba(209,68,20,.7);flex:none}
+.stone .lbl{color:rgba(242,241,234,.72)}
+
+/* secciones "stone" pasan al teal TIF */
+.sec.stone{background:linear-gradient(180deg,#031C20,#042A26);color:var(--lime);--kelp:#A7B1AA;--line:rgba(242,241,234,.14);--line-2:rgba(242,241,234,.26)}
+.qs li,.steps3 li{border-top-color:var(--line-2)}
+.qs .term{font:600 11px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--coral)}
+.steps3 li::before{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--coral)}
+
+/* números editoriales en Bodoni, como en TIF */
+.big4 strong,.case-n strong,.res div > strong,.tl time,.sl output,.bar2 b{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;font-variation-settings:normal}
+.big4 strong{font-size:clamp(52px,5.4vw,92px)}
+.case-n strong{color:var(--coral)}
+.tl time{font-size:26px}
+.quote p{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em;font-size:clamp(30px,3.4vw,54px)}
+
+/* índice lateral */
+.rail{background:rgba(0,8,11,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.rail .brand{gap:14px}
+.rail .brand img{height:auto}
+.rail .brand .wtlogo{width:170px}
+.rail .brand .tiflogo{width:118px;opacity:.85}
+.rail li a{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,241,234,.66)}
+.rail li a.now{color:var(--lime);font-weight:600}
+.tbtn{text-transform:uppercase;letter-spacing:.1em;font-size:11px;font-weight:600;padding:10px 15px;border-color:var(--line-2)}
+.tbtn:hover,.tbtn[aria-pressed=true]{background:var(--turq);border-color:var(--turq);color:var(--lime)}
+.mbar{background:rgba(0,8,11,.9)}
+
+/* portada con la imagen de Whale Tank */
+#inicio{overflow:hidden}
+.hero-media,.hero-shade{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:65% 50%;opacity:.9}
+.hero-shade{background:linear-gradient(90deg,rgba(0,8,11,.97) 0%,rgba(0,8,11,.86) 42%,rgba(0,8,11,.45) 70%,rgba(0,8,11,.7) 100%),linear-gradient(0deg,rgba(0,8,11,.96),transparent 40%)}
+#inicio > .hero,#inicio > .note{position:relative;z-index:1}
+.sonar .sweep{background:conic-gradient(from 0deg,rgba(209,68,20,0) 0deg,rgba(209,68,20,0) 290deg,rgba(209,68,20,.42) 360deg)}
+.blip{box-shadow:0 0 0 4px rgba(0,8,11,.5)}
+.sonar-key i{background:var(--ok)!important}
+.sonar-key i.h{background:transparent!important;border-color:var(--coral)}
+
+/* estados */
+.s.y{background:var(--ok)}
+.s.m{border-color:var(--amber)}
+.s.n{border-color:var(--coral)}
+.s.n::after{background:var(--coral)}
+.good{color:var(--ok)}.meh{color:var(--amber)}.bad{color:var(--coral)}
+.big4 .bad strong{color:var(--coral)}.big4 .warn strong{color:var(--amber)}
+.todo li::before{background:var(--turq);color:var(--lime);font-family:var(--text);font-weight:600}
+.chain li{border-top-color:var(--turq)}
+.chain li::before{background:var(--turq);color:var(--lime);font-family:var(--text);font-weight:600}
+.who a{border-color:rgba(233,122,67,.5);color:#f3c2a8}
+.who.ok a{border-color:rgba(143,201,168,.5);color:#cfe9da}
+.tl li.us::before{border-color:var(--turq);background:var(--turq)}
+.tl li.peak::before{border-color:#E97A43;background:#E97A43;box-shadow:0 0 0 8px rgba(209,68,20,.2),0 0 42px rgba(209,68,20,.28)}
+.tl li.peak time{color:#E97A43}
+.tl::before{background:linear-gradient(90deg,var(--line-2) 0 17%,var(--turq) 17%)}
+
+/* superficies y controles */
+.mx th{background:#031C20;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.mxw{background:rgba(3,28,32,.45)}
+.seg button{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--turq);color:var(--lime)}
+.res,.detail{background:linear-gradient(160deg,#031C20,#042A26);border:1px solid var(--line)}
+.stages{border-color:var(--line)}
+.stage:nth-child(1){background:rgba(3,28,32,.5)}.stage:nth-child(2){background:rgba(4,42,38,.6)}.stage:nth-child(3){background:rgba(150,31,7,.14)}
+.stage .when,.cols .when{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--coral)}
+.stage blockquote{font-family:var(--serif);font-style:italic;font-weight:400;font-size:22px}
+.sl input[type=range]{accent-color:var(--turq)}
+.plist button[aria-selected=true]{background:var(--turq);color:var(--lime)}
+.plist button[aria-selected=true] b{color:var(--lime)}
+.cta a{text-transform:uppercase;letter-spacing:.105em;font-size:12px;min-height:54px}
+.cta a.p{background:var(--turq);border-color:var(--turq);color:var(--lime);box-shadow:0 14px 45px rgba(150,31,7,.25)}
+.pull{font-family:var(--serif);font-style:italic;font-weight:400;border-left-color:var(--turq)}
+.detail .url{color:#E97A43}
+.detail .slogo{height:44px;width:auto;max-width:240px;object-fit:contain;object-position:left center;margin-bottom:14px}
+.detail .tiflink{display:inline-flex;margin-top:14px;margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);text-decoration:none;border-bottom:1px solid var(--turq);padding-bottom:2px}
+#inicio > .hero-media,#inicio > .hero-shade{max-width:none}
+.hero h1{font-size:clamp(40px,4.9vw,84px);max-width:13ch}
+.hero .where{max-width:none}
+.detail .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
