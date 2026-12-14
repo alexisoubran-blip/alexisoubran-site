@@ -1148,3 +1148,19 @@ html.presenting .fcta{display:none}
 @media (max-width:1000px){.recs{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.recs{grid-template-columns:1fr}}
 .recs p.rnum{font:600 clamp(40px,3.8vw,60px)/1 var(--text);letter-spacing:-.04em;color:#E97A43;flex:none}
+
+/* Análisis por startup */
+.ana{margin-top:30px;padding-top:26px;border-top:1px solid var(--line);display:grid;gap:22px}
+.ana-k{font-size:13px;color:var(--kelp);margin-bottom:8px}
+.ana-k2{margin-top:18px}
+.ana-q{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.2vw,32px);line-height:1.15;letter-spacing:-.015em;max-width:30ch;text-wrap:balance}
+.ana-g{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.ana-b{padding:18px 20px;border-radius:16px;background:rgba(0,8,11,.32)}
+.ana-b ul{margin:0;padding:0 0 0 18px;display:grid;gap:10px;font-size:15.5px;line-height:1.5}
+.ana-b ul li::marker{color:var(--turq)}
+.ana-b > p{font-size:15.5px;line-height:1.5}
+.ana-kpi{font-weight:600;color:var(--lime)}
+.ana-p ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ana-p li{padding:16px 18px;border-radius:14px;border:1px solid var(--line);font-size:15px;line-height:1.45}
+.ana-p time{display:block;font-family:var(--serif);font-style:italic;font-size:19px;color:var(--coral);margin-bottom:6px}
+@media (max-width:800px){.ana-g,.ana-p ol{grid-template-columns:1fr}}

@@ -117,6 +117,12 @@
     if(f.og==='n')a.push(T('Completar Open Graph para que el link se vea bien al compartirlo.','Complete Open Graph so the link looks right when shared.'));
     if(a.length<3)a.push(T('Agregar fechas de publicación y autoría al contenido para ganar citas en IA.','Add publish dates and authorship to content to earn AI citations.'));
     return a.slice(0,3);}
+  function plan(x){var P=(window.WTP||{})[x.d];if(!P)return '';var i=L()==='en'?1:0,g=function(a){return esc(a[i]);};
+    var D=[T('Día 1–30','Days 1–30'),T('Día 31–60','Days 31–60'),T('Día 61–90','Days 61–90')];
+    return '<div class="ana"><div class="ana-h"><p class="ana-k">'+T('Titular que proponemos','Headline we suggest')+'</p><p class="ana-q">'+g(P.h)+'</p></div>'+
+      '<div class="ana-g"><div class="ana-b"><p class="ana-k">'+T('Lo que vemos en el sitio','What we see on the site')+'</p><ul>'+P.dx.map(function(a){return '<li>'+g(a)+'</li>';}).join('')+'</ul></div>'+
+      '<div class="ana-b"><p class="ana-k">'+T('Canal para crecer','Channel to grow')+'</p><p>'+g(P.ch)+'</p><p class="ana-k ana-k2">'+T('Métrica que manda','North-star metric')+'</p><p class="ana-kpi">'+g(P.k)+'</p></div></div>'+
+      '<div class="ana-p"><p class="ana-k">'+T('Plan de 90 días','90-day plan')+'</p><ol>'+P.p.map(function(a,n){return '<li><time>'+D[n]+'</time><span>'+g(a)+'</span></li>';}).join('')+'</ol></div></div>';}
   var LBL=[['idx','Indexable','Indexable'],['an','Analítica','Analytics'],['gtm','Tag Manager','Tag Manager'],['px','Pixel','Pixel'],['crm','CRM o email','CRM or email'],['sch','Datos estructurados','Structured data'],['llm','llms.txt','llms.txt'],['smp','Sitemap','Sitemap']];
   var pl=$('#plist'),dt=$('#detail'),sel=W[0]&&W[0].d;
   function gauge(a){var r=42,c=2*Math.PI*r,o=c*(1-a/100);
@@ -128,6 +134,7 @@
       '<p class="what">'+esc(what)+'</p><div class="meta">'+(rz&&rz!=='—'?'<span class="raise">'+esc(rz)+'</span>':'')+'<span class="chip c'+lv+'">'+T('Para escalar: ','To scale: ')+lvName(lv)+'</span></div></div>'+gauge(x.aeo)+'</div>'+
       '<div class="checks">'+LBL.map(function(l){var v=x.f[l[0]];return '<span class="'+v+'"><i class="s '+v+'" aria-hidden="true"></i>'+T(l[1],l[2])+'<span class="sr">: '+word(v)+'</span></span>';}).join('')+'</div>'+
       '<div class="todo"><p>'+T('Sus quick wins, en este orden','Your quick wins, in this order')+'</p><ol>'+actions(x).map(function(s){return '<li>'+esc(s)+'</li>';}).join('')+'</ol></div>'+
+      plan(x)+
       (function(){var q=encodeURIComponent(T('¿Qué es '+x.n+' ('+x.d+') y qué opinan de ellos?','What is '+x.n+' ('+x.d+') and what do people say about it?'));
         return '<a class="fcta-in" href="#trabajemos" data-d="'+esc(x.d)+'">'+T('Quiero ayuda con esto','I want help with this')+'</a><div class="askai"><p>'+T('¿Cómo los describe la IA hoy? Pregúntenle en vivo:','How does AI describe you today? Ask it live:')+'</p><div>'+
         '<a href="https://chatgpt.com/?q='+q+'" target="_blank" rel="noopener">ChatGPT</a>'+
