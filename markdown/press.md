@@ -68,6 +68,28 @@ Entrepreneur profile describing his role at Minimalist Agency.
 
 Professional record: Documents his agency leadership and entrepreneurship.
 
+## Awards and industry listings
+
+Asociación de Emprendedores de México (ASEM)
+
+### Premio Impulso Emprendedor, Gratitude category
+
+Award screen reading Premio Impulso Emprendedor, Categoría Gratitud, Minimalist, received by Alexis Soubran
+
+Award presented to Minimalist Agency and received by Alexis Soubran.
+
+Professional record: Identifies him as CEO of Minimalist.
+
+Merca2.0 · Print edition
+
+### Leading Agencies of LATAM
+
+Printed Merca2.0 Leading Agencies of LATAM listing: Minimalist Agency, Alexis Soubran, CEO and Partner
+
+Directory of agency leaders in Latin America.
+
+Professional record: Lists him as CEO & Partner of Minimalist Agency.
+
 ## Media appearances
 
 Alexis Soubran at the MVS Noticias interview table MVS Noticias · studio conversation

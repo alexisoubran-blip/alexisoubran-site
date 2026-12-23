@@ -32,6 +32,48 @@ He teaches at Escuela de Mercadotecnia (EDEM) and has participated in the Merca2
 
 Black and white portrait of Alexis Soubran Alexis Soubran Alexis Soubran seated in a black shirt and glasses Alexis Soubran Alexis Soubran at an event with purple lighting At an industry event
 
+Recent moments
+
+## Workshops, partners and recognition.
+
+Time with startups, platforms and clients, and recognition for the work at Minimalist Agency.
+
+Alexis Soubran giving a workshop on tracking and go-to-market to Whale Tank startups at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Whale Tank workshopTracking and go-to-market for the Whale Tank startups.
+
+Alexis Soubran shaking hands on stage during the Whale Tank workshop in Tulum
+
+Tulum Innovation Fest · 2026Guests at the workshopWith Pablo González of Bitso and Ron Oliver as invited guests.
+
+Award screen reading Premio Impulso Emprendedor, Categoría Gratitud, Minimalist, received by Alexis Soubran
+
+ASEMPremio Impulso EmprendedorGratitude category, received for Minimalist Agency.
+
+Printed Merca2.0 Leading Agencies of LATAM listing: Minimalist Agency, Alexis Soubran, CEO and Partner
+
+Merca2.0Leading Agencies of LATAMListed as CEO & Partner of Minimalist Agency.
+
+Long dinner table and TikTok neon sign at TikTok Top Table 2025
+
+TikTok · 2025TikTok Top TableAt the table for the 2025 edition.
+
+Alexis Soubran with a group beside a large TikTok logo during a visit with AMD
+
+TikTokAt TikTok with AMDClient and platform in the same room.
+
+Alexis Soubran speaking on a Merca2.0 panel beside Laiza Martínez of SharkNinja
+
+Digital Marketing Congress · 2024On stage with SharkNinjaMerca2.0 panel with Laiza Martínez, SharkNinja.
+
+Alexis Soubran and four colleagues in front of an illuminated Instagram logo
+
+InstagramInstagram turns 15Celebrating the platform’s 15th birthday.
+
+Instagram event badge handwritten with the name Alexis Soubran
+
+InstagramXV years, one badgeFrom the same anniversary celebration.
+
 Short version
 
 ## Marketing activity is cheap. Governed demand is not.
@@ -364,7 +406,33 @@ I am also the vocalist, composer, and co-founder of [Cavane](https://cavane.mx),
 
 Cavane was formed in 2012 with Irving Soubran and Alejandro Escárcega, blending modern indie rock with influences from Zoé, Porcupine Tree, Pink Floyd, and Soda Stereo. The creative muscle is not separate from the agency work. It is the same system: attention, emotion, rhythm, signal, and repetition.
 
+I also play live with Varsovia, my covers band. At Tulum Innovation Fest 2026 I shared the stage with saxophonist Scott Page and with Yaku Means Water.
+
 Alexis Soubran singing and playing guitar with Cavane Cavane · live performance
+
+Alexis Soubran playing electric guitar under a spotlight at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Live in TulumOn guitar with Scott Page and Yaku Means Water.
+
+Saxophonist performing on stage at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Sharing the stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
+
+Alexis Soubran with fellow musicians at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Scott Page and Yaku Means WaterAfter playing together in Tulum.
+
+Black and white photo of Alexis Soubran singing live with Varsovia  Black and white photo of Alexis Soubran playing guitar live with Varsovia
+
+VarsoviaLive with VarsoviaVocals and guitar in my covers band.
+
+Alexis Soubran in a group photo with Charly Alberti at Soda Stereo Mexico 2026
+
+Soda Stereo México · 2026With Charly AlbertiDrummer of Soda Stereo.
+
+Alexis Soubran in a selfie with a Mexican voice actor  Alexis Soubran in a selfie with a Mexican voice actor
+
+Voice actingErick Selim and Carlos SegundoWith two voices of Mexican dubbing.
 
 Timeline
 
@@ -411,6 +479,12 @@ Published the book and codified the Perfluencer Marketing framework.
 ### Revenue Systems practice
 
 Formalized revenue systems work for global brands entering and scaling in Mexico and LATAM.
+
+2026
+
+### Whale Tank workshop, Tulum Innovation Fest
+
+Led a tracking and go-to-market workshop for the Whale Tank startups.
 
 ## Need a cleaner revenue system?
 

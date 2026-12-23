@@ -298,6 +298,36 @@ For brands that need embedded senior leadership across strategy, execution and c
 
 [Discuss your priorities ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
 
+Recent moments
+
+## Workshops, stages and recognition.
+
+[See all moments ↗](https://alexisoubran.com/about/#moments)
+
+Alexis Soubran giving a workshop on tracking and go-to-market to Whale Tank startups at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Whale Tank workshopTracking and go-to-market for the Whale Tank startups.
+
+Saxophonist performing on stage at Tulum Innovation Fest
+
+Tulum Innovation Fest · 2026Sharing the stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
+
+Award screen reading Premio Impulso Emprendedor, Categoría Gratitud, Minimalist, received by Alexis Soubran
+
+ASEMPremio Impulso EmprendedorGratitude category, received for Minimalist Agency.
+
+Long dinner table and TikTok neon sign at TikTok Top Table 2025
+
+TikTok · 2025TikTok Top TableAt the table for the 2025 edition.
+
+Printed Merca2.0 Leading Agencies of LATAM listing: Minimalist Agency, Alexis Soubran, CEO and Partner
+
+Merca2.0Leading Agencies of LATAMListed as CEO & Partner of Minimalist Agency.
+
+Alexis Soubran in a group photo with Charly Alberti at Soda Stereo Mexico 2026
+
+Soda Stereo México · 2026With Charly AlbertiDrummer of Soda Stereo.
+
 Speaking & media
 
 ## Sharing the work beyond the agency.

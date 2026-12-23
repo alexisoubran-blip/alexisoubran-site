@@ -12,13 +12,23 @@ Alexis Soubran seated in front of the Merca2.0 congress backdrop Merca2.0
 
 ## Selected record
 
-Alexis Soubran on a Merca2.0 congress panel
+Alexis Soubran giving a workshop to Whale Tank startups at Tulum Innovation Fest
+
+December 2026
+
+### Whale Tank · Tulum Innovation Fest
+
+Workshop on tracking and go-to-market for the Whale Tank startups, with Pablo González of Bitso and Ron Oliver as invited guests.
+
+Workshop lead
+
+Alexis Soubran speaking on a Merca2.0 panel beside Laiza Martínez of SharkNinja
 
 November 21, 2024
 
 ### Merca2.0 National Digital Marketing Congress
 
-Panel speaker in Mexico City on evaluating digital advertising performance, alongside leaders from Minimalist and SharkNinja. Merca2.0 later covered the integrated performance, production and creators discussion.
+Panel speaker in Mexico City on evaluating digital advertising performance, alongside leaders from Minimalist and Laiza Martínez of SharkNinja. Merca2.0 later covered the integrated performance, production and creators discussion.
 
 [Public event coverage →](https://www.merca20.com/optimiza-tus-campanas-en-el-cnmd-2024-expertos-revelaran-como-medir-el-rendimiento-publicitario/)
 
@@ -31,6 +41,8 @@ Kätedra Summit eCommerce and Marketing Digital speaker artwork naming Alexis So
 Teaching across Digital Analytics, CMO, SEO & SEM, ecommerce, short-form video and generative-AI programs. Topics include GA4, LinkedIn and YouTube analytics, ROI, predictive analysis, AI-enabled content and executive AI adoption.
 
 [Digital Analytics faculty reference →](https://www.merca20.com/los-mejores-profesionales-te-capacitaran-en-el-diplomado-digital-analytics-online-de-edem/)
+
+Colectivo23 welcome artwork naming Alexis Soubran, CEO at Minimalist, as new Practitioner of the Growth Intelligence program
 
 June–July 2026
 
