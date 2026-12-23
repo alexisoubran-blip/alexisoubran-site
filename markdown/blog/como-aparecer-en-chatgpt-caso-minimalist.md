@@ -108,7 +108,7 @@ No. Lo que sí se puede es mejorar, de forma medible, la información y la reput
 
 ## ¿Quieres implementarlo en tu empresa?
 
-Convertí este método en un curso en vivo de 4 semanas para empresas de servicios B2B en México y LATAM: [Que la IA te recomiende](https://alexisoubran.com/curso-geo/). Incluye el caso completo, los costos reales y un plan de reputación aplicado a tu marca.
+Convertí este método en un curso en vivo de 3 clases para negocios de servicios en México y LATAM (19, 21 y 26 de enero de 2027): [Que la IA te recomiende](https://alexisoubran.com/curso-geo/). Incluye el caso completo, los costos reales y un plan de reputación aplicado a tu marca.
 
 Alexis Soubran
 
@@ -118,7 +118,7 @@ Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Me
 
 ## Curso de GEO: que la IA te recomiende
 
-Cohorte fundadores de 10 lugares. 4 semanas en vivo, con el caso completo y costos reales.
+3 clases en vivo: 19, 21 y 26 de enero de 2027. 10 lugares, $3,000 MXN, con el caso completo y costos reales.
 
 [Ver el curso](https://alexisoubran.com/curso-geo/)
 

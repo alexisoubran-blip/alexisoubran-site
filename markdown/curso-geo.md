@@ -2,284 +2,155 @@ Source: https://alexisoubran.com/curso-geo/
 
 [Skip to content](https://alexisoubran.com/curso-geo/#main)
 
-[Inicio](https://alexisoubran.com/) / Curso de GEO
+Curso en vivo: 19, 21 y 26 de enero de 2027
 
-Curso en vivo · Cohorte fundadores · Solo 10 lugares
+# Que ChatGPT te recomiende a ti, no a tu competencia.
 
-# Que ChatGPT te recomiende cuando tus clientes preguntan por tu categoría.
+Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases trabajamos con tu negocio y sales con tu plan hecho para empezar a aparecer.
 
-Curso de GEO para empresas de servicios B2B en México y LATAM. 4 semanas en vivo para implementar el método con el que Minimalist Agency pasó a ser la marca #1 en respuestas de IA frente a su competencia.
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20la%20cohorte%20fundadores%20del%20curso%20de%20GEO.) [Ver la sesión gratis primero](https://alexisoubran.com/curso-geo/#sesion-gratis)
+$3,000 MXN. Son 10 lugares, porque reviso el negocio de cada persona.
 
-7,500 MXN precio fundadores (regular 9,900) · Apartar no tiene costo: pagas hasta que confirmamos fechas.
+¿Qué despacho contable me recomiendas en Guadalajara para una pyme?
 
-Alexis Soubran Imparte Alexis Soubran · CEO de Minimalist Agency
+Te sugiero estos tres:
 
-#2 → #1marca en respuestas de IA vs. competencia
+- Tu competencia
 
-2.2×visibilidad en Microsoft Copilot
+- El que cobra más caro que tú
 
-+7 ptsshare of voice en IA
+- Uno que abrió el año pasado
 
-30 promptsmedidos a diario
+Tú tienes 15 años en esto y no saliste.
 
-Alexis Soubran, instructor del curso de GEO  Alexis SoubranCEO de Minimalist Agency · Profesor en EDEM y Colectivo 23
+Ejemplo ilustrativo
 
-Google Premier Partner Meta Business Partner TikTok Marketing Partner  EDEM Escuela de Mercadotecnia  Profesor Profesor en Colectivo 23  Minimalist Agency  CEO
+## Haz la prueba. Te toma un minuto.
 
-Marcas con las que ha trabajado Alexis Soubran
+Escribe a qué te dedicas y pregúntale a ChatGPT lo mismo que le preguntaría tu cliente. Luego busca tu nombre en la respuesta.
 
-[+70 marcas más](https://alexisoubran.com/about/#agency)
+¿Qué eres o qué vendes?¿En qué ciudad?
 
-El problema
+[Preguntarle a ChatGPT](https://chatgpt.com/)Copiar la pregunta
 
-## Tus clientes ya no buscan en Google. Le preguntan a la IA quién es el mejor.
+## Lo hice primero con mi agencia.
 
-Un director de compras o un CMO ya no revisa diez blogs. Le pregunta a ChatGPT, Gemini o Copilot "¿cuál es la mejor agencia, despacho o consultora de X en México?" y la IA le da tres o cuatro nombres.
+Minimalist pasó del lugar #2 al #1 en respuestas de IA frente a agencias de nuestro rango. En Copilot, nuestra visibilidad subió de 16% a 35%. Te enseño qué movimos, cuánto costó y qué haría distinto.
 
-Si tu empresa no está en esa respuesta, no existe para ese cliente. Y la IA no te recomienda por lo que dice tu sitio: te recomienda por lo que dicen de ti los rankings, directorios, medios y reseñas que consulta. GEO no es escribir el mejor blog. Es reputación de marca.
+Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of voice y 38% de visibilidad Ranking en respuestas de IA. Los nombres de la competencia van difuminados.  Visibilidad por modelo: ChatGPT 62%, Microsoft Copilot 35%, Google AI Overview 16% Visibilidad por modelo. Capturas de Temso con 30 preguntas medidas a diario; comparativo de julio a septiembre de 2026 contra los últimos 90 días. [Lee el caso completo](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
 
-Lo que cuesta no hacer nada
+## Tres clases. De cada una sales con algo hecho.
 
-## El cliente que la IA no te manda nunca aparece como venta perdida.
+De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-En ventasSi la IA arma la lista corta con tres o cuatro nombres y el tuyo no está, ese cliente no te pide propuesta ni te cotiza. No se registra en tu CRM como oportunidad perdida: simplemente nunca llega. Y para compensarlo, terminas pagando más pauta por los mismos prospectos.
+Martes 19
+de enero
 
-En tu mercadoTu competencia se vuelve la referencia. Cada mes que otra marca suma menciones, reseñas y rankings, la IA la recomienda con más seguridad y más cuesta moverla de ese lugar. Mover una percepción cuesta más que construirla.
+### Qué le preguntan a la IA tus clientes
 
-En tu operaciónSigues produciendo blog, SEO y contenido sin saber por qué los prospectos llegan diciendo el nombre de alguien más. Y cuando bajen los leads orgánicos, vas a tener que explicar por qué sin datos para saber qué pasó.
+Sacamos las preguntas reales de tu categoría y vemos a quién recomienda hoy cada IA, y de dónde lo sacó.
 
-Hoy la mayoría de las empresas de servicios en México todavía no hace esto. Las fuentes que cita la IA en tu categoría todavía tienen espacio, y quien entra primero se vuelve la referencia. Esa ventana no dura.
+Te llevas20 preguntas priorizadas y el mapa de quién sale en tu lugar.
 
-La solución
+Jueves 21
+de enero
 
-## Un método de 4 semanas para que la IA te encuentre, te entienda y te recomiende.
+### Cómo estar donde la IA busca
 
-Es el mismo proceso que aplicamos en Minimalist: identificar qué le preguntan a la IA tus clientes, estar en las fuentes que consulta, tener un sitio que entiende y medir el avance frente a tu competencia. Lo implementas sobre tu propia empresa, en vivo y con tareas revisadas.
+Rankings, directorios, medios y reseñas: cuáles pesan, cuánto cuestan y cuáles puedes conseguir gratis.
 
-### Lo que vas a encontrar en otros cursos, y lo que haces aquí.
+Te llevasTu lista de lugares para aparecer, con costo y orden.
 
-En otros cursosAquí
+Martes 26
+de enero
 
-Te explican qué es GEO, con glosario y teoría.Lo implementas sobre tu empresa y sales con 6 entregables listos para operar.
+### Que tu sitio se entienda, y saber si funciona
 
-Te prometen aparecer en ChatGPT en 30 días.Nadie puede garantizar que la IA te recomiende. Aprendes lo que sí se puede mover y medir.
+Revisamos lo que tu página le dice a la IA, qué corregir y cómo medir tu avance frente a tu competencia.
 
-GEO es optimizar tu sitio y escribir más blog.GEO es reputación fuera de tu sitio: rankings, directorios, medios y reseñas.
+Te llevasTu checklist del sitio y un plan de 90 días.
 
-Casos ajenos y capturas genéricas.Mi propia agencia como caso, medida frente a su competencia: de #2 a #1.
+## Todo lo que incluye
 
-“Depende”, cuando preguntas cuánto cuesta.Costos reales de cada ranking, directorio y guest post.
+- 6 horas en vivo conmigo, en grupo de máximo 10
 
-Contenido pensado para Estados Unidos.Hecho para empresas de servicios B2B en México y LATAM.
+- Revisión de tu caso durante las clases
 
-Grabado para verlo solo, o programas académicos de varios meses.En vivo, 4 semanas, con tareas revisadas en cada sesión.
+- Plantillas de preguntas, fuentes y plan de 90 días
 
-“El SEO murió.”GEO complementa al SEO; no lo reemplaza.
+- Lista de rankings, directorios y medios con costos
 
-Temario · 6 módulos · 4 semanas
+- Las grabaciones de las 3 clases
 
-## Cada módulo termina con un entregable aplicado a tu empresa.
+- Constancia con folio al entregar tu plan
 
-1
+$3,000 MXN
 
-### Qué le preguntan a la IA tus clientesEntregable: 20–30 prompts priorizados.
+Sale en $1,000 por clase. Es un solo pago por transferencia, y con eso queda tu lugar.
 
-Cómo cambió la búsqueda y de dónde se alimenta cada modelo. Tus 3 ICPs, entrevistas a clientes y la sesión de "peloteo" grabada que se convierte en prompts por persona, servicio y ciudad.
+[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
-2
+Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
-### Quién está respondiendo y por quéEntregable: mapa de fuentes y brechas frente a tu competencia.
+Alexis Soubran dando un workshop a startups en Tulum Innovation Fest
 
-Auditoría manual en incógnito por mercado y luego con herramientas de visibilidad en IA: share of voice, posición, competidores y fuentes. Qué dice la IA de tu marca hoy.
+## Hola, soy Alexis Soubran.
 
-3
+Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
-### Estar donde la IA consulta · el corazón del cursoEntregable: plan de reputación con lista, presupuesto y calendario.
+Doy clases en la Escuela de Mercadotecnia y en Colectivo 23, y escribí [Oops, I Bought It](https://alexisoubran.com/book/). En la foto estoy con las startups de Whale Tank, en Tulum Innovation Fest.
 
-Rankings y listicles: cómo entrar, cuánto cuesta y cómo diversificar. Directorios (Sortlist, Clutch, partners de plataforma, directorios de industria), guest posts, prensa e intercambios, y una rutina mensual de Google Reviews. Con costos reales y transparencia sobre qué funciona y qué es riesgo.
+Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
 
-4
+### Te sirve si vendes un servicio
 
-### Un sitio que la IA entiendeEntregable: checklist técnico aplicado y template de artículo.
+Despachos, agencias, consultoras, clínicas, inmobiliarias, software. También si llevas el marketing o el SEO de una empresa así. No necesitas saber programar.
 
-Meta title y description, URLs, schema, autores reales con perfil y LinkedIn, página de equipo, landings por ciudad y servicio, idiomas base contra espejo, y Bing como puerta a Copilot.
+### No te sirve si buscas un truco
 
-5
+Nadie puede garantizarte que una IA te recomiende, y desconfía de quien lo prometa. Lo que sí puedes hacer es mejorar lo que encuentra de ti y medirlo. A eso venimos.
 
-### Motor de contenido sin escribirEntregable: prompt maestro y calendario del primer mes.
+## Preguntas que me hacen
 
-Del evento al contenido: un audio y unas fotos se vuelven blog, post de Instagram y post de LinkedIn. Frecuencia mínima, frescura y la edición humana que hace que suene a tu empresa.
+¿A qué hora son las clases?
 
-6
+De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 2027. Son en línea y en vivo.
 
-### Medir, leer y mantenerEntregable: dashboard y roadmap de 90 días.
+¿Y si falto a una?
 
-Search Console, GA4 con eventos bien configurados, Clarity y tu herramienta de visibilidad en IA. Percepción de marca frente a la competencia y un reporte semanal conectado al chat.
+Quedan grabadas. Puedes verla después y mandarme tu avance para que lo revise.
 
-[Quiero mi lugar · 7,500 MXN](https://alexisoubran.com/curso-geo/#precio)
+¿Necesito saber de tecnología?
 
-Terminas con 6 entregables listos para operar, no con apuntes.
+No. Lo técnico lo vemos como una lista de pendientes que puedes hacer tú o pasarle a quien lleva tu página.
 
-La prueba · caso Minimalist Agency
+¿Tengo que pagar herramientas?
 
-## De #2 a #1 en respuestas de IA frente a nuestra competencia.
+No. Primero te enseño a hacerlo a mano y gratis. También vemos cuánto cuestan las opciones de paga, para que decidas con números.
 
-Datos de Temso: 30 prompts monitoreados a diario en ChatGPT, Microsoft Copilot y Google AI Overviews. Comparativo jul–sep 2026 vs. los últimos 90 días.
+¿Sirve si vendo productos?
 
-#2 → #1Ranking de marca frente a agencias de nuestro rango
+El curso está pensado para servicios. Si vendes productos, escríbeme antes de pagar y te digo si te conviene.
 
-16% → 23%Share of voice en respuestas de IA
+¿Dan constancia?
 
-16% → 35%Visibilidad en Microsoft Copilot
+Sí, con folio, al entregar tu plan de 90 días. La emito yo; no es un título oficial.
 
-55% → 62%Visibilidad en ChatGPT
+¿Cómo pago? ¿Dan factura?
 
-Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of voice y 38% de visibilidad
+Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. Si necesitas factura, dímelo antes de pagar y te doy el total con IVA.
 
-Ranking de marca en respuestas de IA, últimos 90 días. Nombres de la competencia difuminados.
+¿Qué es GEO o AEO?
 
-Visibilidad por modelo: ChatGPT 62%, Microsoft Copilot 35%, Google AI Overview 16%
+Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
-Visibilidad por modelo de IA. Capturas reales de Temso.
+## La próxima vez que pregunten, que salga tu nombre.
 
-Pruébalo tú. Cuando alguien pregunta: ¿Qué agencias son TikTok Marketing Partners en México? Minimalist aparece en 93% de las respuestas. En el curso ves exactamente qué hicimos para lograrlo, cuánto costó y qué haría distinto. [Lee el caso completo](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
+Empezamos el martes 19 de enero. Son 10 lugares.
 
-La prueba · quién lo imparte
+[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
-## Alexis Soubran
-
-CEO y Partner de [Minimalist Agency](https://minimalist.mx/) (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner). Profesor en Escuela de Mercadotecnia (EDEM) y Colectivo 23, autor de [Oops, I Bought It](https://alexisoubran.com/book/) y creador del framework [Perfluencer Marketing](https://alexisoubran.com/perfluencer-marketing/).
-
-No enseña teoría de GEO: lo opera para su propia agencia y para marcas en México y LATAM. Más sobre su enfoque en [GEO / AEO para México + LATAM](https://alexisoubran.com/geo-aeo-consultant-mexico-latam/).
-
-Alexis Soubran en un panel de Merca2.0 Panel en Merca2.0  Alexis Soubran en entrevista en MVS Noticias Entrevista en MVS Noticias  Alexis Soubran en evento en Google Evento en Google  Portada de Oops, I Bought It Su libro, Oops, I Bought It
-
-Para quién es
-
-## Hecho para empresas que venden servicios.
-
-Sí es para ti
-
-### Dueños y líderes de marketing
-
-Agencias, despachos, consultoras, firmas de reclutamiento y software B2B en México y LATAM que quieren aparecer cuando un cliente le pregunta a la IA por su categoría.
-
-Formato
-
-### En vivo, aplicado, grabado
-
-4 semanas, 2 sesiones de 90 minutos por semana. Cada sesión deja una tarea que se revisa en la siguiente. Si no puedes asistir a alguna, queda grabada.
-
-No es para ti
-
-### Si buscas un truco rápido
-
-Nadie puede garantizar que una IA te recomiende. Lo que sí se puede es mejorar, de forma medible, la información y la reputación que la IA encuentra de ti.
-
-Inversión
-
-## Cohorte fundadores: 10 lugares a 7,500 MXN.
-
-Precio fundadores
-
-7,500 MXN 9,900
-
-Ahorras 2,400 MXN · solo primera cohorte
-
-- 8 sesiones en vivo de 90 min (4 semanas)
-
-- Grabaciones y todos los templates
-
-- Lista curada de rankings, directorios y medios con costos
-
-- El caso Minimalist completo con datos reales
-
-- Revisión de tareas en cada sesión
-
-- Constancia de participación al completar los entregables
-
-- Posibilidad de revisión de tu sitio en vivo (2–3 por cohorte)
-
-[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20la%20cohorte%20fundadores%20del%20curso%20de%20GEO.)
-
-Apartar no tiene costo. Pagas hasta que confirmamos fechas con el grupo.
-
-Para equipos
-
-### Curso + workshop de implementación
-
-Para empresas que quieren llevar a su equipo de marketing y aplicar el método directamente en su sitio, sus fuentes y sus prompts.
-
-- Lugares para tu equipo en la cohorte
-
-- Workshop privado sobre tu marca
-
-- Plan de reputación hecho con ustedes
-
-[Cotizar para mi equipo](https://wa.me/525539013827?text=Hola%20Alexis%2C%20me%20interesa%20el%20curso%20de%20GEO%20para%20mi%20equipo.)
-
-### Cómo apartar tu lugar y qué pasa después
-
-PASO 1 · HOYMe escribes por WhatsApp y te aparto uno de los 10 lugares. Te respondo yo directamente. No pagas nada todavía.
-
-PASO 2 · AL LLENARSECuando se completan los 10 lugares, proponemos fechas y horario con el grupo para que todos puedan asistir en vivo.
-
-PASO 3 · CONFIRMASPagas 7,500 MXN para confirmar y recibes el acceso, los templates y el material previo.
-
-PASO 4 · SEMANA 1Primera sesión en vivo. Sales con tus 20–30 prompts priorizados, el primero de los 6 entregables.
-
-¿Todavía no decides? · Sesión gratuita de 45 min
-
-## Cómo pasamos de #2 a #1 en las respuestas de ChatGPT.
-
-Antes de apartar tu lugar, ve el método en acción. Una sesión en vivo con el caso Minimalist: qué fuentes moví, cuánto costó y qué haría distinto. Al final te cuento los detalles de la cohorte fundadores.
-
-[Avísame de la sesión gratis](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20que%20me%20avises%20de%20la%20sesi%C3%B3n%20gratuita%20del%20curso%20de%20GEO.)
-
-Te mando fecha y link por WhatsApp. Sin costo y sin compromiso.
-
-Preguntas frecuentes
-
-## Antes de apartar tu lugar.
-
-¿Qué es GEO?
-
-Generative Engine Optimization: hacer que tu marca sea fácil de entender, verificar y citar para motores de IA como ChatGPT, Gemini, Copilot y Google AI Overviews. No reemplaza al SEO; lo complementa.
-
-¿Cuándo empieza?
-
-En cuanto se llenen los 10 lugares de la cohorte fundadores. Las fechas se confirman con el grupo para que todos puedan asistir en vivo.
-
-¿Y si no puedo asistir a alguna sesión?
-
-Todas las sesiones quedan grabadas y los templates están disponibles desde el inicio. Las tareas se pueden entregar de forma asíncrona.
-
-¿Necesito saber programar?
-
-No. Lo técnico se ve en forma de checklist que puedes aplicar tú o pasarle a quien administra tu sitio.
-
-¿Tengo que pagar herramientas o rankings?
-
-No es obligatorio. Primero se enseña el método manual y gratuito. Las herramientas y los rankings pagados se ven con costos reales para que decidas qué te conviene.
-
-¿Funciona para mi industria?
-
-El método está pensado para empresas de servicios y B2B: agencias, despachos, consultoras, reclutamiento, software y servicios profesionales. Si vendes producto de consumo, escríbeme antes y te digo honestamente si te sirve.
-
-¿Hay constancia o certificado?
-
-Sí. Al completar los entregables recibes una constancia de participación emitida por Alexis Soubran. No es un título oficial; lo que te llevas de valor es la implementación.
-
-¿Cómo pago?
-
-Apartar es gratis. Cuando confirmamos fechas, te comparto los datos de pago por WhatsApp.
-
-## Que la IA te recomiende a ti, no a tu competencia.
-
-10 lugares a precio fundadores (7,500 MXN). Apartar no tiene costo y te responde Alexis directamente.
-
-[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20la%20cohorte%20fundadores%20del%20curso%20de%20GEO.) [Prefiero escribir por correo](mailto:alexis@minimalist.mx?subject=Curso%20de%20GEO%20%C2%B7%20Cohorte%20fundadores)
+¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
 [WhatsApp](https://wa.me/525539013827)
