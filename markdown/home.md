@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/
 
-[Skip to content](https://alexisoubran.com/#main)         Alexis Soubran, marketing executive and CEO of Minimalist Agency
+[Skip to content](https://alexisoubran.com/#main)         Alexis Soubran, CEO of Minimalist Agency, on stage at a Merca2.0 panel
 
 Alexis Soubran · Strategy & growth leadership
 
@@ -334,7 +334,7 @@ Speaking & media
 
 [Press & references ↗](https://alexisoubran.com/press/)
 
-Alexis Soubran holding a microphone on a Merca2.0 panel Merca2.0[Speaking & teaching ↗](https://alexisoubran.com/speaking-teaching/)  Alexis Soubran in conversation at the MVS Noticias studio MVS Noticias[Media appearances ↗](https://alexisoubran.com/press/)
+Alexis Soubran speaking on a Merca2.0 panel beside Laiza Martínez of SharkNinja Merca2.0[Speaking & teaching ↗](https://alexisoubran.com/speaking-teaching/)  Alexis Soubran in conversation at the MVS Noticias studio MVS Noticias[Media appearances ↗](https://alexisoubran.com/press/)
 
 Cover of Oops, I Bought It by Alexis Soubran
 
