@@ -30,9 +30,12 @@
     if (link.href.startsWith('https://wa.me/')) name = 'whatsapp_click';
     else if (link.href.startsWith('mailto:')) name = 'email_click';
     else if (link.href.startsWith('https://calendly.com/')) name = 'calendly_click';
+    else if (/^https:\/\/(www\.)?amazon\./.test(link.href)) name = 'book_amazon_click';
+    else if (/^https:\/\/(www\.|[a-z]{2}\.)?(linkedin|instagram|medium|youtube|tiktok|x)\.com\//.test(link.href)) name = 'social_click';
+    else if (link.dataset.clickLocation || link.matches('.btn,.button,.cx-by,.cx-other')) name = 'cta_click';
     if (name) {
       window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event:name,click_location:link.dataset.clickLocation || location.pathname});
+      window.dataLayer.push({event:name,click_location:link.dataset.clickLocation || location.pathname,link_text:link.textContent.replace(/\s+/g, ' ').trim().slice(0, 80)});
     }
   });
   const ticker = document.querySelector('.brand-ticker');
