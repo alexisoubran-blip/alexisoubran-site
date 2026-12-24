@@ -14,4 +14,4 @@ La página contiene los datos como JSON embebido y una tabla HTML para lectura s
 
 ## Interacción
 
-Mapa por indicador; fichas de 18 campos; acceso por teclado; selectores nativos para móvil; enlaces consultables con parámetros `estado` e `indicador`; tabla HTML completa. El mapa no depende de servicios de tiles, CDN ni API externos. Se conserva GTM-5752LGG del sitio y se agregan eventos de consulta sin datos personales: `consumer_state_select`, `consumer_metric_select`, `consumer_table_open`, `consumer_source_click`, `consumer_diagnostic_click`.
+Mapa por indicador; fichas de 18 campos; acceso por teclado; selectores nativos para móvil; enlaces consultables con parámetros `estado` e `indicador`; tabla HTML completa. El mapa no depende de servicios de tiles, CDN ni API externos. Se conserva GTM-5CF8K58 del sitio y se agregan eventos de consulta sin datos personales: `consumer_state_select`, `consumer_metric_select`, `consumer_table_open`, `consumer_source_click`, `consumer_diagnostic_click`.
