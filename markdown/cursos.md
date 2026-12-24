@@ -4,7 +4,7 @@ Source: https://alexisoubran.com/cursos/
 
 # Cursos en vivo
 
-Aprende a que la IA recomiende tu negocio y a saber qué te trae clientes. Los doy yo, en español y con tu caso.
+Aprende a que la IA recomiende tu negocio y a saber qué te trae clientes. Los imparto yo, en español y con tu caso.
 
 - [
 

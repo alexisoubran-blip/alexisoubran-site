@@ -160,7 +160,7 @@ Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Part
 
 Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
-Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
+Este curso lo imparto yo, de principio a fin. Si me escribes, también te contesto yo.
 
 Resultados publicados por Minimalist con sus clientes
 
@@ -242,7 +242,7 @@ Despachos, agencias, consultoras, clínicas, inmobiliarias, software. También s
 
 Nadie puede garantizarte que una IA te recomiende, y desconfía de quien lo prometa. Lo que sí puedes hacer es mejorar lo que encuentra de ti y medirlo. A eso venimos.
 
-## Preguntas que me hacen
+## Aquí respondo tus dudas
 
 ¿A qué hora son las clases?
 
@@ -280,7 +280,7 @@ Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para 
 
 ## La próxima vez que pregunten, que salga tu nombre.
 
-Empezamos el martes 19 de enero. Son 20 lugares.
+Empezamos el martes 19 de enero. Cupo limitado a 20 plazas. Aparta tu lugar.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 

@@ -66,9 +66,9 @@ Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Part
 
 Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
-La clase la doy yo, en vivo. Trae tu negocio y tus dudas.
+La clase la imparto yo, en vivo. Trae tu negocio y tus dudas.
 
-## Preguntas que me hacen
+## Aquí respondo tus dudas
 
 ¿Cuánto dura?
 

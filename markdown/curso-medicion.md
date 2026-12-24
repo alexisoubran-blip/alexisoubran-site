@@ -162,7 +162,7 @@ Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Part
 
 Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
-Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
+Este curso lo imparto yo, de principio a fin. Si me escribes, también te contesto yo.
 
 Alexis Soubran con micrófono en un panel de Merca2.0 junto a Laiza Martínez de SharkNinja En panel con SharkNinjaCongreso de Marketing Digital de Merca2.0, 2024 Alexis Soubran dando un workshop a startups en Tulum Innovation Fest Workshop para las startups de Whale TankTulum Innovation Fest, 2026 Alexis Soubran con Pablo González, de Bitso, y Ron Oliver en el workshop de Whale Tank, Tulum Innovation Fest 2026 Con Pablo González, de Bitso, y Ron OliverInvitados en mi workshop de Whale Tank Pantalla del Premio Impulso Emprendedor de ASEM con Alexis Soubran, CEO de Minimalist Premio Impulso EmprendedorASEM, categoría Gratitud, para Minimalist Alexis Soubran con el equipo de AMD y TikTok En TikTok con AMDCliente y plataforma en la misma mesa Alexis Soubran en Google con Gustavo Lara, Jessica Pichardo y el equipo de Zeekr y Lynk & Co En Google con Zeekr y Lynk & CoCon Gustavo Lara y Jessica Pichardo
 
@@ -238,7 +238,7 @@ Vendes por WhatsApp, formulario, llamada o en tu tienda en línea, y quieres sab
 
 Vamos a trabajar sobre tu página, así que necesitas una donde puedas pegar código. Si no sabes si la tuya se puede, mándame la liga antes de pagar y te digo.
 
-## Preguntas que me hacen
+## Aquí respondo tus dudas
 
 ¿A qué hora son las clases?
 
@@ -276,7 +276,7 @@ Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para tra
 
 ## El próximo peso, ponlo donde sí te vende.
 
-Empezamos el martes 9 de febrero. Son 20 lugares.
+Empezamos el martes 9 de febrero. Cupo limitado a 20 plazas. Aparta tu lugar.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
