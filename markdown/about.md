@@ -46,13 +46,21 @@ Alexis Soubran shaking hands on stage during the Whale Tank workshop in Tulum
 
 Tulum Innovation Fest · 2026Guests at the workshopWith Pablo González of Bitso and Ron Oliver as invited guests.
 
+Premio Impulso Emprendedor trophy, a rocket in Wixárika beadwork, awarded to Minimalist in October 2025
+
+ASEM · October 2025Premio Impulso EmprendedorGratitude category, received for Minimalist Agency.
+
 Award screen reading Premio Impulso Emprendedor, Categoría Gratitud, Minimalist, received by Alexis Soubran
 
-ASEMPremio Impulso EmprendedorGratitude category, received for Minimalist Agency.
+ASEMThe award announcementGratitude category, received for Minimalist Agency.
 
 Printed Merca2.0 Leading Agencies of LATAM listing: Minimalist Agency, Alexis Soubran, CEO and Partner
 
 Merca2.0Leading Agencies of LATAMListed as CEO & Partner of Minimalist Agency.
+
+Alexis Soubran at Google with Gustavo Lara, Jessica Pichardo and the Zeekr and Lynk & Co team
+
+GoogleAt Google with Zeekr and Lynk & CoWith Gustavo Lara and Jessica Pichardo.
 
 Long dinner table and TikTok neon sign at TikTok Top Table 2025
 
@@ -410,13 +418,13 @@ I also play live with Varsovia, my covers band. At Tulum Innovation Fest 2026 I 
 
 Alexis Soubran singing and playing guitar with Cavane Cavane · live performance
 
-Alexis Soubran playing electric guitar under a spotlight at Tulum Innovation Fest
+Alexis Soubran playing electric guitar on stage with Scott Page at Tulum Innovation Fest
 
-Tulum Innovation Fest · 2026Live in TulumOn guitar with Scott Page and Yaku Means Water.
+Tulum Innovation Fest · 2026On stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
 
 Saxophonist performing on stage at Tulum Innovation Fest
 
-Tulum Innovation Fest · 2026Sharing the stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
+Tulum Innovation Fest · 2026Scott Page on saxSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
 
 Alexis Soubran with fellow musicians at Tulum Innovation Fest
 

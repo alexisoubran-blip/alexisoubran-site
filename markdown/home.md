@@ -328,17 +328,17 @@ Alexis Soubran giving a workshop on tracking and go-to-market to Whale Tank star
 
 Tulum Innovation Fest · 2026Whale Tank workshopTracking and go-to-market for the Whale Tank startups.
 
-Saxophonist performing on stage at Tulum Innovation Fest
+Alexis Soubran playing electric guitar on stage with Scott Page at Tulum Innovation Fest
 
-Tulum Innovation Fest · 2026Sharing the stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
+Tulum Innovation Fest · 2026On stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
 
-Award screen reading Premio Impulso Emprendedor, Categoría Gratitud, Minimalist, received by Alexis Soubran
+Premio Impulso Emprendedor trophy, a rocket in Wixárika beadwork, awarded to Minimalist in October 2025
 
-ASEMPremio Impulso EmprendedorGratitude category, received for Minimalist Agency.
+ASEM · October 2025Premio Impulso EmprendedorGratitude category, received for Minimalist Agency.
 
-Long dinner table and TikTok neon sign at TikTok Top Table 2025
+Alexis Soubran at Google with Gustavo Lara, Jessica Pichardo and the Zeekr and Lynk & Co team
 
-TikTok · 2025TikTok Top TableAt the table for the 2025 edition.
+GoogleAt Google with Zeekr and Lynk & CoWith Gustavo Lara and Jessica Pichardo.
 
 Printed Merca2.0 Leading Agencies of LATAM listing: Minimalist Agency, Alexis Soubran, CEO and Partner
 
