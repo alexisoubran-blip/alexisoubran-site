@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alexis Soubran//Clase gratis//ES
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:clase-gratis-20270107@alexisoubran.com
+DTSTAMP:20261224T020000Z
+DTSTART:20270108T010000Z
+DTEND:20270108T020000Z
+SUMMARY:Clase gratis: ¿ChatGPT recomienda tu negocio?
+DESCRIPTION:Clase en vivo con Alexis Soubran. Entra aquí: 
+ https://alexisoubran.com/clase-gratis/entrar/
+LOCATION:https://alexisoubran.com/clase-gratis/entrar/
+URL:https://alexisoubran.com/clase-gratis/entrar/
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:La clase empieza en 30 minutos
+END:VALARM
+END:VEVENT
+END:VCALENDAR

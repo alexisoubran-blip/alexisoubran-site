@@ -202,6 +202,18 @@ body main.cx .cx-src{font-size:15px;line-height:1.5;color:#3c5261;margin:24px 0 
 .cx-other b{display:block;font-family:var(--display);font-size:clamp(26px,3.2vw,44px);line-height:1.05;letter-spacing:-.045em;font-weight:650;margin-bottom:10px;text-wrap:balance}
 .cx-other span{font-size:17px;line-height:1.45}.cx-other i{font-style:normal;font-weight:650;font-size:17px;padding:16px 26px;border-radius:99px;background:var(--ink);color:#fff;white-space:nowrap}
 
+/* Clase gratis */
+.cx-reg{display:grid;gap:15px;padding:clamp(20px,2.6vw,34px);border-radius:30px;background:#eef3f6;color:var(--ink);box-shadow:0 60px 120px -40px rgba(8,132,201,.8);scroll-margin-top:100px}
+body.site-page main.cx.cx .cx-reg h2{font-size:clamp(23px,2.3vw,32px);margin:0 0 4px;color:var(--ink)}
+.cx-reg label{display:grid;gap:6px;font-size:15px;font-weight:600}
+.cx-reg input:not([type=hidden]):not(.hp){width:100%;min-height:52px;padding:0 16px;border-radius:14px;border:1.5px solid #8fa3b0;background:#fff;color:var(--ink);font:500 16px/1.2 inherit;font-family:inherit}
+.cx-reg input::placeholder{color:#5d717e}.cx-reg input:focus-visible{outline:3px solid #0a7fb8;outline-offset:1px}
+.cx-reg .hp{position:absolute;left:-9999px;width:1px;height:1px}
+.cx-reg .btn{min-height:56px;width:100%;font-size:16.5px;margin-top:3px;cursor:pointer}.cx-reg .btn:disabled{opacity:.7}
+.cx-reg small{font-size:13.5px;line-height:1.45;color:#3c5261}.cx .cx-reg a:not(.btn){color:#07547f}
+body main.cx .cx-reg .err{margin:0;font-size:15px;line-height:1.45;color:#8c2413;font-weight:600}.cx-reg .err[hidden]{display:none}
+body .cx-simple.cx.cx section{padding:clamp(70px,14vh,150px) 0 110px}.cx-simple h1{max-width:10em}.cx a.cx-other:not(.btn){text-decoration:none}.cx-simple .cx-other{margin-top:64px}
+
 /* Boleto */
 .cx-ticket{--n:22px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);filter:drop-shadow(0 50px 70px rgba(8,132,201,.35));margin-top:56px}
 .cx-ticket>div{padding:clamp(28px,4.2vw,60px);background:#eef3f6;color:var(--ink);border-radius:36px}

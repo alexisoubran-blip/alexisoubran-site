@@ -20,6 +20,10 @@ This website may use Google Tag Manager and related analytics tools to measure t
 
 If you contact Alexis Soubran by email or book a call through Calendly, the information you provide may be used to respond to your inquiry, manage scheduling, and follow up on professional opportunities.
 
+## Class registrations
+
+If you register for a free class, your name, email, business description and the campaign that brought you are sent to Alexis Soubran by email through FormSubmit, a form-processing service. They are used to send you information about the class and his courses. You can ask to be removed at any time by writing to the address below.
+
 ## Third-party services
 
 This website may link to third-party platforms such as LinkedIn, Medium, Instagram, Amazon, Calendly, and Cavane. These platforms have their own privacy policies and data practices.

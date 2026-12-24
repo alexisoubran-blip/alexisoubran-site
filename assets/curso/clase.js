@@ -1,0 +1,23 @@
+/* Clase gratis: registro, origen del anuncio y eventos para Tag Manager. */
+(() => {
+  const dl = o => { (window.dataLayer = window.dataLayer || []).push(o); };
+  const get = k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } };
+  const q = new URLSearchParams(location.search), utm = ['utm_source', 'utm_campaign', 'utm_content'].map(k => q.get(k)).filter(Boolean).join(' / ').slice(0, 200);
+  if (utm) put('origen', utm);
+  const f = document.getElementById('registro');
+  if (f) {
+    f.elements.origen.value = get('origen') || 'directo';
+    let begun = false; f.addEventListener('input', () => { if (!begun) { begun = true; dl({ event: 'clase_gratis_inicio' }); } });
+    f.addEventListener('submit', async e => {
+      e.preventDefault(); const b = f.querySelector('button'), err = f.querySelector('.err'), t = b.textContent; b.disabled = true; b.textContent = 'Guardando tu lugar…'; err.hidden = true;
+      try {
+        const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) }), j = await r.json();
+        if (!r.ok || String(j.success) !== 'true') throw 0;
+        put('registro', '1'); location.href = '/clase-gratis/gracias/';
+      } catch (x) { err.hidden = false; b.disabled = false; b.textContent = t; dl({ event: 'clase_gratis_error' }); }
+    });
+  }
+  /* El registro cuenta una sola vez y solo si de verdad se envió */
+  if (location.pathname.includes('/gracias') && get('registro') === '1') { put('registro', '2'); dl({ event: 'clase_gratis_registro', origen: get('origen') || 'directo' }); }
+  document.querySelectorAll('[data-cal]').forEach(a => a.addEventListener('click', () => dl({ event: 'clase_gratis_calendario', calendario: a.dataset.cal })));
+})();
