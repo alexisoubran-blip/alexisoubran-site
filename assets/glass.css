@@ -396,3 +396,6 @@ body.site-page .hero::after{display:block;content:"";position:absolute;z-index:-
 }
 @media (prefers-reduced-transparency:reduce){body.site-page .hero::before{opacity:.35}}
 .site-page :is(.breadcrumb,.breadcrumbs,.crumbs,nav[aria-label="Breadcrumb"]){position:relative;z-index:2}
+/* Menú con Cursos: que quepa en una línea en pantallas medianas */
+body .site-menu a{white-space:nowrap}
+@media(min-width:901px) and (max-width:1120px){body .site-menu{gap:0}body .site-menu a{padding-inline:9px}body .site-menu li:has(a[href="/cotizador-geo/"]){display:none}} /* navigation_cursos */
