@@ -118,7 +118,7 @@ Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Me
 
 ## Curso de GEO: que la IA te recomiende
 
-3 clases en vivo: 19, 21 y 26 de enero de 2027. 10 lugares, $3,000 MXN, con el caso completo y costos reales.
+3 clases en vivo: 19, 21 y 26 de enero de 2027. 20 lugares, $3,000 MXN hasta el 10 de enero y $4,500 después, con el caso completo y costos reales.
 
 [Ver el curso](https://alexisoubran.com/curso-geo/)
 

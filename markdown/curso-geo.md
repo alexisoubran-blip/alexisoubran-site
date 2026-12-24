@@ -6,11 +6,11 @@ Curso en vivo: 19, 21 y 26 de enero de 2027
 
 # Que ChatGPT te recomiende a ti, no a tu competencia.
 
-Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases trabajamos con tu negocio y sales con tu plan hecho para empezar a aparecer.
+Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases trabajas en tu negocio y sales con tu plan hecho para empezar a aparecer.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-$3,000 MXN. Son 10 lugares, porque reviso el negocio de cada persona.
+$4,500 $3,000 MXN si pagas a más tardar el 10 de enero.$4,500 MXN. Son 20 lugares.
 
 HoyLa meta
 
@@ -130,13 +130,13 @@ Te llevasTu checklist del sitio y un plan de 90 días.
 
 - Tercer mesMedir, comparar y ajustar
 
-Retrato de Alexis Soubran
+Alexis Soubran con micrófono en el escenario de Merca2.0
 
 ## Hola, soy Alexis Soubran.
 
 Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
-Doy clases en la Escuela de Mercadotecnia y en Colectivo 23, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
 Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
 
@@ -152,13 +152,25 @@ Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosi
 
 María Fernanda Vargas Ruiz V.GBM
 
+## También me puedes leer aquí.
+
+- [Marketing4eCommerceEntrevista: por qué muchas empresas hacen marketing sin un sistema de ingresos. Junio de 2026](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [Merca2.0Panel sobre performance, producción e influencers en el CNMD 2024](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [EmprendedorMis consejos para presentar una idea en menos de un minuto. Noviembre de 2025](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ASEMEntrevista sobre cómo nació Minimalist y hacia dónde va](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [Escuela de MercadotecniaMi perfil en el claustro de profesores](https://escuelademercadotecnia.org/profesoresedem/)
+
 ## Tu lugar en el grupo de enero.
 
 ### Todo lo que incluye
 
-- 6 horas en vivo conmigo, en grupo de máximo 10
+- 6 horas en vivo conmigo, en grupo de máximo 20
 
-- Revisión de tu caso durante las clases
+- Revisión de casos del grupo durante las clases
 
 - Plantillas de preguntas, fuentes y plan de 90 días
 
@@ -168,13 +180,15 @@ María Fernanda Vargas Ruiz V.GBM
 
 - Constancia con folio al entregar tu plan
 
-10 lugares en total
+20 lugares en total
 
 Empezamos el martes 19 de enero, 7:00 pm
 
-$3,000MXN
+$4,500 precio regular
 
-Sale en $1,000 por clase. Es un solo pago por transferencia, y con eso queda tu lugar.
+$3,000$4,500MXN
+
+Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Es un solo pago por transferencia, y con eso queda tu lugar.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
@@ -196,7 +210,7 @@ De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 20
 
 ¿Y si falto a una?
 
-Quedan grabadas. Puedes verla después y mandarme tu avance para que lo revise.
+Quedan grabadas. Puedes verla después y traer tus dudas a la siguiente clase.
 
 ¿Necesito saber de tecnología?
 
@@ -222,14 +236,16 @@ Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para tra
 
 Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
+[Deja de adivinar qué te vende.Tag Manager, conversiones y costo por cliente, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+
 ## La próxima vez que pregunten, que salga tu nombre.
 
-Empezamos el martes 19 de enero. Son 10 lugares.
+Empezamos el martes 19 de enero. Son 20 lugares.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 19 de enero. $3,000 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 [WhatsApp](https://wa.me/525539013827)

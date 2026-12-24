@@ -686,6 +686,28 @@
       }
     },
     {
+      "src": "(?:/curso\\-medicion/|/curso\\-medicion|/curso\\-medicion/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/curso\\-medicion/|/curso\\-medicion|/curso\\-medicion/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/curso-medicion.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "(?:/geo\\-aeo\\-consultant\\-mexico\\-latam/|/geo\\-aeo\\-consultant\\-mexico\\-latam|/geo\\-aeo\\-consultant\\-mexico\\-latam/index\\.html)",
       "headers": {
         "Vary": "Accept",

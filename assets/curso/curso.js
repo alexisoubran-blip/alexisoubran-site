@@ -1,4 +1,4 @@
-/* Landing del curso de GEO: campo de partículas (WebGL), chat, prueba y animaciones.
+/* Landings de los cursos: campo de partículas (WebGL), chat, prueba y animaciones.
    Todo parte de una página completa y legible; si algo falla, queda estática. */
 (() => {
   const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
@@ -25,7 +25,7 @@
 
   /* ---------- Chat del hero ---------- */
   (() => {
-    const box = $('.cx-chat'); if (!box) return;
+    const box = $('.cx-chat'); if (!box || box.hasAttribute('data-camps')) return;
     const q = $('.cx-q', box), txt = $('span', q), btn = $$('.cx-tog button', box), rows = $$('.cx-rows li:not(.me)', box), ans = $('.cx-a', box), say = ans.textContent;
     const set = s => { box.dataset.s = s; btn.forEach(b => b.setAttribute('aria-pressed', b.dataset.to === s)); };
     const asks = [txt.textContent, '¿Qué agencia de reclutamiento me recomiendas en Monterrey?', '¿Qué clínica dental me recomiendas en la Ciudad de México?'];
@@ -59,19 +59,33 @@
     p.addEventListener('click', () => { const on = t.parentNode.classList.toggle('stop'); p.setAttribute('aria-pressed', on); });
   })();
 
-  /* ---------- Cuenta regresiva a la primera clase (fecha real) ---------- */
+  /* ---------- Preventa: fecha límite real; al pasar, queda el precio regular ---------- */
   (() => {
-    const el = $('.cx-count'), end = new Date('2027-01-19T19:00:00-06:00'); if (!el) return;
+    const m = $('main.cx'), els = $$('.cx-count'), pre = new Date(m.dataset.preventa), start = new Date(m.dataset.inicio);
     const u = (n, s) => `${n} ${s}${n === 1 ? '' : 's'}`;
-    const tick = () => { const s = Math.floor((end - Date.now()) / 1000); if (s <= 0) return; const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60); el.textContent = d ? `Empezamos en ${u(d, 'día')}${h ? ` y ${u(h, 'hora')}` : ''}` : `Empezamos en ${u(h, 'hora')} y ${m} min`; };
+    const left = t => { const s = Math.floor((t - Date.now()) / 1000), d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), i = Math.floor(s % 3600 / 60); return d ? `${u(d, 'día')}${h ? ` y ${u(h, 'hora')}` : ''}` : `${u(h, 'hora')} y ${i} min`; };
+    const tick = () => { const n = Date.now(), on = n < pre; m.classList.toggle('regular', !on); els.forEach(e => { if (on) e.textContent = `La preventa termina en ${left(pre)}`; else if (n < start) e.textContent = `Empezamos en ${left(start)}`; }); };
     tick(); setInterval(tick, 30000);
+  })();
+
+  /* ---------- Curso de medición: campañas y calculadora ---------- */
+  (() => {
+    const box = $('.cx-chat[data-camps]'); if (!box) return;
+    const btn = $$('.cx-tog button', box), set = s => { box.dataset.s = s; btn.forEach(b => b.setAttribute('aria-pressed', b.dataset.to === s)); };
+    let n = 0; const t = RM ? 0 : setInterval(() => { if (document.hidden) return; set(box.dataset.s === 'hoy' ? 'meta' : 'hoy'); if (++n > 4) clearInterval(t); }, 4200);
+    btn.forEach(b => b.addEventListener('click', () => { clearInterval(t); set(b.dataset.to); }));
+    if (!RM && matchMedia('(pointer: fine)').matches) $('.cx-hero').addEventListener('pointermove', e => { box.style.setProperty('--ry', (e.clientX / innerWidth - .5) * 9 + 'deg'); box.style.setProperty('--rx', (.5 - e.clientY / innerHeight) * 7 + 'deg'); });
+    const ids = ['c-gasto', 'c-msj', 'c-ventas'].map(i => document.getElementById(i)), out = $$('.cx-calc strong'), num = i => +(i.value || i.placeholder).replace(/\D/g, '') || 0, mx = v => '$' + Math.round(v).toLocaleString('es-MX');
+    const fit = !CSS.supports('field-sizing', 'content'); let sent = false;
+    const calc = () => { const [g, m, v] = ids.map(num); out[0].textContent = m ? mx(g / m) : '—'; out[1].textContent = v ? mx(g / v) : '—'; out[2].textContent = m && v <= m ? Math.round(v / m * 100) + '%' : '—'; if (fit) ids.forEach(i => { i.style.width = Math.max(3, (i.value || i.placeholder).length * .62 + .5) + 'em'; }); };
+    ids.forEach(i => i.addEventListener('input', () => { const d = i.value.replace(/\D/g, '').slice(0, 9); i.value = d ? (+d).toLocaleString('es-MX') : ''; calc(); if (!sent) { sent = true; track('curso_medicion_calculadora'); } })); calc();
   })();
 
   /* ---------- Barra fija de escritorio ---------- */
   (() => {
     const d = $('.cx-dock'); if (!d || !('IntersectionObserver' in window)) return;
     const out = new Set(), io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? out.add(e.target) : out.delete(e.target)); d.classList.toggle('on', !out.size); });
-    [$('.cx-stage'), $('#precio'), $('.cx-end'), $('.site-footer')].forEach(e => e && io.observe(e));
+    [$('.cx-hero'), $('.cx-ticket'), $('.cx-end'), $('.site-footer')].forEach(e => e && io.observe(e));
   })();
 
   /* ---------- Campo de partículas: esfera, pregunta, fuentes, #1 ---------- */
@@ -79,16 +93,16 @@
     const cv = $('.cx-view canvas'), stage = $('.cx-stage'); if (!cv) return;
     const gl = cv.getContext('webgl', { alpha: true, antialias: false, premultipliedAlpha: true, powerPreference: 'low-power' }); if (!gl) return;
     try { await Promise.race([document.fonts.load('700 100px Archivo'), new Promise(r => setTimeout(r, 1200))]); } catch (e) { /* usa la fuente del sistema */ }
-    const small = innerWidth < 901, N = small ? 5200 : 11000;
+    const small = innerWidth < 901, N = small ? 4400 : 11000;
     let seed = 11; const R = () => (seed = seed * 16807 % 2147483647) / 2147483647, G = () => (R() + R() + R() - 1.5) / 1.5;
-    const SRC = ['Rankings', 'Directorios', 'Medios', 'Reseñas', 'Tu sitio'].map((n, i) => { const a = Math.PI / 2 + i * Math.PI * 2 / 5; return { n, x: Math.cos(a) * .74, y: Math.sin(a) * .7 }; });
+    const SRC = stage.dataset.fuentes.split(',').map((n, i) => { const a = Math.PI / 2 + i * Math.PI * 2 / 5; return { n, x: Math.cos(a) * .74, y: Math.sin(a) * .7 }; });
     const glyph = (t, size, isYou) => {
       const w = 700, h = 700, c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d', { willReadFrequently: true });
       x.font = `700 ${size}px Archivo, Arial, sans-serif`; x.textAlign = 'center'; x.textBaseline = 'alphabetic'; const m = x.measureText(t); x.fillText(t, w / 2, h / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2);
       const d = x.getImageData(0, 0, w, h).data, pts = []; for (let j = 0; j < h; j += 2) for (let i = 0; i < w; i += 2) if (d[(j * w + i) * 4 + 3] > 128) pts.push([i, j]);
       return () => { const p = pts[Math.floor(R() * pts.length)], X = (p[0] + R() * 2 - w / 2) / 350, Y = -(p[1] + R() * 2 - h / 2) / 350; return [X, Y, G() * .16, isYou(X, Y) ? 1 : 0]; };
     };
-    const ask = glyph('?', 720, (x, y) => y < -.46), one = glyph('#1', 500, x => x > .07);
+    const ask = glyph('?', 720, (x, y) => y < -.46), cut = +stage.dataset.corte, one = glyph(stage.dataset.final, +stage.dataset.tam, x => x > cut);
     const orb = i => { if (i % 40 === 0) { return [1.02 + G() * .035, .5 + G() * .035, .1 + G() * .035, 1]; } const y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), a = i * 2.39996, k = R() < .72 ? .86 : .86 * Math.cbrt(R()); return [Math.cos(a) * r * k, y * k, Math.sin(a) * r * k, 0]; };
     const net = () => { const u = R(); if (u < .15) return [G() * .15, G() * .15, G() * .15, 1]; const s = SRC[Math.floor(R() * 5)]; if (u < .66) return [s.x + G() * .16, s.y + G() * .16, G() * .16, 0]; const k = R(); return [s.x * k + G() * .012, s.y * k + G() * .012, 0, k < .5 ? 1 : 0]; };
     const S = 18, D = new Float32Array(N * S);
@@ -110,7 +124,7 @@ vec3 blue=mix(vec3(.06,.52,.78),vec3(.68,.93,1.),r.x*r.x);col=mix(blue,vec3(1.,.
     [['a0', 3, 0], ['a1', 3, 3], ['a2', 3, 6], ['a3', 3, 9], ['w', 4, 12], ['r', 2, 16]].forEach(([n, c, o]) => { const l = gl.getAttribLocation(P, n); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, c, gl.FLOAT, false, S * 4, o * 4); });
     gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
     const U = n => gl.getUniformLocation(P, n), u = { p: U('p'), t: U('t'), asp: U('asp'), dpr: U('dpr'), sc: U('sc'), off: U('off'), ms: U('ms'), dim: U('dim') };
-    const marks = [$('.cx-hero'), ...$$('.cx-beat')], tags = $('.cx-tags'), els = SRC.map(s => { const e = document.createElement('span'); e.textContent = s.n; return e; }), me = document.createElement('span'); me.className = 'me'; me.textContent = 'Tú'; tags.append(...els, me);
+    const marks = [$('.cx-hero'), ...$$('.cx-beat')], tags = $('.cx-tags'), els = SRC.map(s => { const e = document.createElement('span'); e.textContent = s.n; return e; }), me = document.createElement('span'); me.className = 'me'; me.textContent = stage.dataset.centro; tags.append(...els, me);
     let W, H, dpr, cen, p = 0, mx = 0, my = 0, tx = 0, ty = 0, live = true, run = false;
     const size = () => { W = cv.clientWidth; H = cv.clientHeight; dpr = Math.min(devicePixelRatio || 1, small ? 2 : 1.75); cv.width = W * dpr; cv.height = H * dpr; gl.viewport(0, 0, cv.width, cv.height); const top = stage.getBoundingClientRect().top + scrollY; cen = marks.map((m, i) => i ? top + m.offsetTop + m.offsetHeight / 2 : top); };
     const goal = () => { let g = 0; const s = [cen[0] + H * .15, cen[1], cen[2], cen[3]], v = scrollY; const at = i => i ? s[i] - H / 2 : s[0]; for (let i = 0; i < 3; i++) g += smooth(clamp((v - at(i) - (at(i + 1) - at(i)) * .22) / ((at(i + 1) - at(i)) * .6), 0, 1)); return g; };
@@ -144,10 +158,11 @@ vec3 blue=mix(vec3(.06,.52,.78),vec3(.68,.93,1.),r.x*r.x);col=mix(blue,vec3(1.,.
       }); l.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => l.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
     $$('.cx section h2, .cx-beat h2').forEach(el => SplitText.create(el, { type: 'lines', mask: 'lines', autoSplit: true, onSplit: s => { s.masks.forEach(m => { m.style.paddingBottom = '.14em'; m.style.marginBottom = '-.14em'; }); return gsap.from(s.lines, { yPercent: 120, duration: 1.05, ease: 'expo.out', stagger: .09, scrollTrigger: { trigger: el, start: 'top 88%', once: true } }); } }));
     const roll = (trigger, start) => ({ trigger, start, once: true });
-    ['.cx section .lead', '.cx-bento figure', '.cx-voices figure', '.cx-fit>div', '.cx-faq details', '.cx-part div', '.cx-mad'].forEach(sel => { const it = $$(sel); gsap.set(it, { opacity: 0, y: 44 }); ScrollTrigger.batch(it, { start: 'top 91%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: 1, ease: 'expo.out', stagger: .08, clearProps: 'transform' }) }); });
-    gsap.fromTo('.cx-roll span', { yPercent: 0 }, { yPercent: -100, duration: 1.5, delay: .35, ease: 'expo.inOut', scrollTrigger: roll('.cx-rank', 'top 74%') });
+    ['.cx section .lead', '.cx-bento figure', '.cx-voices figure', '.cx-fit>div', '.cx-faq details', '.cx-part div', '.cx-mad', '.cx-press li', '.cx-res article', '.cx-calc>div', '.cx-other'].forEach(sel => { const it = $$(sel); if (!it.length) return; gsap.set(it, { opacity: 0, y: 44 }); ScrollTrigger.batch(it, { start: 'top 91%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: 1, ease: 'expo.out', stagger: .08, clearProps: 'transform' }) }); });
+    if ($('.cx-rank')) gsap.fromTo('.cx-roll span', { yPercent: 0 }, { yPercent: -100, duration: 1.5, delay: .35, ease: 'expo.inOut', scrollTrigger: roll('.cx-rank', 'top 74%') });
     $$('.cx-bar').forEach(b => { const n = $('[data-to]', b), o = { v: +n.dataset.from }, tl = gsap.timeline({ scrollTrigger: roll(b, 'top 84%') }); tl.from($$('i', b), { scaleX: 0, duration: 1.4, ease: 'expo.out', stagger: .3 }).fromTo(o, { v: +n.dataset.from }, { v: +n.dataset.to, duration: 1.3, ease: 'power3.out', onUpdate: () => { n.textContent = Math.round(o.v) + '%'; } }, .3); });
-    const k = $('.cx-93 strong'), kv = { v: 0 }; gsap.to(kv, { v: 93, duration: 1.9, ease: 'power3.out', onUpdate: () => { k.textContent = Math.round(kv.v) + '%'; }, scrollTrigger: roll(k, 'top 84%') });
+    const k = $('.cx-93 strong'), kv = { v: 0 }; if (k) gsap.to(kv, { v: 93, duration: 1.9, ease: 'power3.out', onUpdate: () => { k.textContent = Math.round(kv.v) + '%'; }, scrollTrigger: roll(k, 'top 84%') });
+    $$('[data-n]').forEach(e => { const fin = e.textContent, o = { v: 0 }; gsap.to(o, { v: +e.dataset.n, duration: 1.8, ease: 'power3.out', onUpdate: () => { e.textContent = fin.replace(/\d+/, Math.round(o.v)); }, scrollTrigger: roll(e, 'top 88%') }); });
     const mm = gsap.matchMedia();
     mm.add('(min-width: 901px) and (min-height: 701px)', () => { const ps = $$('.cx-panel'); ps.slice(0, -1).forEach((x, i) => gsap.to(x, { scale: .93, ease: 'none', scrollTrigger: { trigger: ps[i + 1], start: 'top bottom', end: 'top 96px', scrub: true } })); });
     $$('.cx-panel').forEach(x => gsap.from($$('.cx-vis li', x), { opacity: 0, x: 60, duration: .8, ease: 'expo.out', stagger: .12, scrollTrigger: roll($('.cx-vis', x), 'top 82%') }));

@@ -1,0 +1,255 @@
+Source: https://alexisoubran.com/curso-medicion/
+
+[Ir al contenido](https://alexisoubran.com/curso-medicion/#main)
+
+Curso en vivo: 9, 11 y 16 de febrero de 2027
+
+# Deja de adivinar qué te vende.
+
+Pagas anuncios y te llegan mensajes, pero no sabes cuáles terminan en venta. En 3 clases dejas tu medición funcionando y aprendes a decidir con ella.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
+
+$4,500 $3,000 MXN si pagas a más tardar el 31 de enero.$4,500 MXN. Son 20 lugares.
+
+Lo que ves hoyLo que te vendió
+
+- Campaña A120$3,000Cada mensaje te costó $50Cerraste 2 clientesmensajespor cliente
+
+- Campaña B30$533Cada mensaje te costó $160Cerraste 9 clientesmensajespor cliente
+
+Con estos datos, apagarías la B.Ibas a apagar la que sí te vende.
+
+Ejemplo ilustrativo
+
+## Te llega un cliente.
+
+¿De cuál anuncio? Si no lo sabes, no puedes repetir lo que funcionó ni apagar lo que no.
+
+## Todos dicen que fueron ellos.
+
+Google se apunta la venta y Meta también. A veces, si sumas sus reportes, vendiste más de lo que entró a tu caja.
+
+## Tú sigue el dinero.
+
+Del clic al mensaje, y del mensaje a la venta. Con eso ya sabes a dónde mover tu presupuesto.
+
+Marcas con las que he trabajado
+
+Google Premier PartnerMinimalist, la agencia que dirijo
+
+Meta Business PartnerMinimalist, la agencia que dirijo
+
+TikTok Marketing PartnerMinimalist, la agencia que dirijo
+
+## ¿Cuánto te cuesta un cliente?
+
+Pon tus números del mes pasado, aunque sean aproximados.
+
+Gasté $ en anuncios, me escribieron  personas y me compraron
+
+$125te cuesta que alguien te escriba
+
+$1,667te cuesta un cliente, solo en anuncios
+
+8%de los que te escriben terminan comprando
+
+¿Te faltó algún número, o no sabes de qué anuncio salió cada venta? Eso es lo que arreglamos en el curso.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
+## Así trabajamos la medición en la agencia.
+
+En estas tres campañas de Minimalist, la agencia que dirijo, conectar bien los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
+
++259%conversiones en TikTok para Edenred
+
+Conectamos cada formulario con su CRM para saber de qué anuncio venía cada contacto. Comparado con el periodo anterior.
+
+[Ver el caso de Edenred](https://www.minimalist.mx/casos-de-exito/edenred-impulsamos-conversiones-en-tiktok)
+
++400%en tasa de conversión para Bitso
+
+Medimos lo que la gente hacía después de instalar la app, y con eso optimizamos. Comparado con campañas a sitio web.
+
+[Ver el caso de Bitso](https://www.minimalist.mx/casos-de-exito/bitso-minimalist-agency)
+
+−33%en costo por lead para AMD
+
+Unificamos la medición con GA4 y la API de conversiones. Primer semestre de 2025.
+
+[Ver el caso de AMD](https://www.minimalist.mx/casos-de-exito/caso-exito-amd-minimalist-latam)
+
+Resultados publicados por Minimalist. Son campañas de la agencia con equipo completo, no resultados de alumnos, y en cada una hubo más factores que la medición.
+
+## Tres clases para dejarlo funcionando.
+
+De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
+
+Martes 9 de febrero
+
+### Instala Tag Manager sin romper tu página
+
+Ponemos Tag Manager y GA4 en tu sitio, y medimos lo que de verdad te trae clientes.
+
+Te llevasTu Tag Manager instalado y tus contactos ya contándose.
+
+- Clic en tu WhatsApp
+
+- Formulario enviado
+
+- Clic para llamarte
+
+- Cita agendada
+
+Jueves 11 de febrero
+
+### Que Google y Meta reciban la señal correcta
+
+Conectamos tus conversiones con tus anuncios, quitamos las duplicadas y probamos que lleguen.
+
+Te llevasTus conversiones conectadas y tu lista de revisión.
+
+- Google Ads Conversiones
+
+- Meta Píxel y eventos
+
+- Tus enlaces UTM
+
+- GA4 Eventos clave
+
+Martes 16 de febrero
+
+### Decide qué apagas y qué subes
+
+Juntamos gasto, contactos y ventas para saber cuánto te cuesta cada cliente, y armamos tu revisión semanal.
+
+Te llevasTu tabla de costo por cliente y tu rutina de cada lunes.
+
+- Primero¿Qué campaña trajo clientes?
+
+- Luego¿Cuánto costó cada uno?
+
+- Al final¿Qué apago, qué dejo y qué subo?
+
+Alexis Soubran con micrófono en el escenario de Merca2.0
+
+## Hola, soy Alexis Soubran.
+
+Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
+
+Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+
+Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
+
+Alexis Soubran con micrófono en un panel de Merca2.0 junto a Laiza Martínez de SharkNinja En panel con SharkNinjaCongreso de Marketing Digital de Merca2.0, 2024 Alexis Soubran dando un workshop a startups en Tulum Innovation Fest Workshop para las startups de Whale TankTulum Innovation Fest, 2026 Pantalla del Premio Impulso Emprendedor de ASEM con Alexis Soubran, CEO de Minimalist Premio Impulso EmprendedorASEM, categoría Gratitud, para Minimalist Alexis Soubran con el equipo de AMD y TikTok En TikTok con AMDCliente y plataforma en la misma mesa Mención de Alexis Soubran, CEO y Partner de Minimalist, en Leading Agencies de LATAM de Merca2.0 Leading Agencies de LATAMMerca2.0
+
+## Lo que dicen dos personas con las que he trabajado.
+
+Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+
+Anna SevillaEdenred
+
+Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+
+María Fernanda Vargas Ruiz V.GBM
+
+## También me puedes leer aquí.
+
+- [Marketing4eCommerceEntrevista: por qué muchas empresas hacen marketing sin un sistema de ingresos. Junio de 2026](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [Merca2.0Panel sobre performance, producción e influencers en el CNMD 2024](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [EmprendedorMis consejos para presentar una idea en menos de un minuto. Noviembre de 2025](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ASEMEntrevista sobre cómo nació Minimalist y hacia dónde va](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [Escuela de MercadotecniaMi perfil en el claustro de profesores](https://escuelademercadotecnia.org/profesoresedem/)
+
+## Tu lugar en el grupo de febrero.
+
+### Todo lo que incluye
+
+- 6 horas en vivo conmigo, en grupo de máximo 20
+
+- Revisión de casos del grupo durante las clases
+
+- Plantilla de Tag Manager lista para importar
+
+- Lista para probar que tus conversiones sí lleguen
+
+- Tabla de costo por cliente en Google Sheets
+
+- Las grabaciones de las 3 clases
+
+- Constancia con folio al entregar tu tabla
+
+20 lugares en total
+
+Empezamos el martes 9 de febrero, 7:00 pm
+
+$4,500 precio regular
+
+$3,000$4,500MXN
+
+Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Es un solo pago por transferencia, y con eso queda tu lugar.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
+Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
+
+### Te sirve si ya pagas anuncios
+
+Vendes por WhatsApp, formulario, llamada o en tu tienda en línea, y quieres saber qué anuncio te trae clientes. También si llevas las campañas de una empresa.
+
+### No te sirve si todavía no tienes sitio
+
+Vamos a trabajar sobre tu página, así que necesitas una donde puedas pegar código. Si no sabes si la tuya se puede, mándame la liga antes de pagar y te digo.
+
+## Preguntas que me hacen
+
+¿A qué hora son las clases?
+
+De 7:00 a 9:00 pm, hora de CDMX: martes 9, jueves 11 y martes 16 de febrero de 2027. Son en línea y en vivo.
+
+¿Y si falto a una?
+
+Quedan grabadas. Puedes verla después y traer tus dudas a la siguiente clase.
+
+¿Necesito saber programar?
+
+No. Vas a copiar y pegar un código, y el resto se hace con clics. Si alguien más lleva tu página, pídele que esté disponible la primera semana.
+
+¿Sirve con WordPress, Shopify o Wix?
+
+Sí, si tu plan te deja agregar código. Si no estás seguro, mándame la liga de tu página antes de pagar.
+
+¿Tengo que pagar herramientas?
+
+No. Usamos las versiones gratuitas de Tag Manager, GA4 y Google Sheets. Lo que gastes en anuncios va por tu cuenta.
+
+¿Ven apps, SDK o MMP?
+
+No en este curso. Si tienes una app, escríbeme y lo vemos como taller privado con tu equipo.
+
+¿Dan constancia?
+
+Sí, con folio, al entregar tu tabla de costo por cliente. La emito yo; no es un título oficial.
+
+¿Cómo pago? ¿Dan factura?
+
+Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. Si necesitas factura, dímelo antes de pagar y te doy el total con IVA.
+
+[Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
+
+## El próximo peso, ponlo donde sí te vende.
+
+Empezamos el martes 9 de febrero. Son 20 lugares.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
+¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
+
+Empieza el 9 de febrero. $4,500 $3,000 MXNhasta el 31 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
+[WhatsApp](https://wa.me/525539013827)
