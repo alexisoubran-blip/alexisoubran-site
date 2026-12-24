@@ -8,7 +8,15 @@ Blog
 
 Practical guides for leadership teams entering or scaling in Mexico and Latin America: commercial validation, customer acquisition, measurement and growth leadership.
 
-[Medición · Startups
+[Meta Ads · Medición
+
+## Estructuras de Meta Ads: cuál usar según tu presupuesto
+
+ABO, CBO, prueba y escala o Advantage+: qué hace cada estructura de Meta Ads y cuántos conjuntos aguanta tu presupuesto. Con calculadora.
+
+23 de diciembre de 20266 minEn español
+
+](https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/) [Medición · Startups
 
 ## Revisé 21 startups de Whale Tank: solo una tenía pixel de anuncios
 
