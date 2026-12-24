@@ -117,7 +117,7 @@ void main(){float k1=k(p),k2=k(p-1.),k3=k(p-2.);vec3 q=mix(mix(mix(a0,a1,k1),a2,
 float b=k1*(1.-k1)+k2*(1.-k2)+k3*(1.-k3);float n=r.x*6.283*7.;q+=b*vec3(sin(n+t*.6),cos(n*1.7+t*.5),sin(n*2.3))*.85*(.4+r.x);
 q+=vec3(sin(t*.7+n),cos(t*.6+n*1.3),0.)*.007;float s=t*.16*(1.-k1)*(1.-r.y)+ms.x*.34;float cs=cos(s),sn=sin(s);q=vec3(q.x*cs+q.z*sn,q.y,q.z*cs-q.x*sn);float u=ms.y*.24;q=vec3(q.x,q.y*cos(u)-q.z*sin(u),q.z*cos(u)+q.y*sin(u));
 float z=1./(1.-q.z*.26);vec2 o=mix(off,vec2(0.),r.y);gl_Position=vec4(q.x*sc*z/asp+o.x,q.y*sc*z+o.y,0.,1.);gl_PointSize=dpr*(1.25+r.x*1.9+y*.9)*z;
-vec3 blue=mix(vec3(.06,.52,.78),vec3(.68,.93,1.),r.x*r.x);col=mix(blue,vec3(1.,.72,.47),y);al=mix((.34+.6*r.x)*clamp(.45+q.z*.6+.4,.25,1.),.32,r.y)+y*.25;}`));
+vec3 blue=mix(vec3(.02,.62,.62),vec3(.55,1.,.98),r.x*r.x);col=mix(blue,vec3(1.,.17,.33),y);al=mix((.34+.6*r.x)*clamp(.45+q.z*.6+.4,.25,1.),.32,r.y)+y*.25;}`));
     gl.attachShader(P, sh(gl.FRAGMENT_SHADER, `precision mediump float;varying vec3 col;varying float al;uniform float dim;void main(){float d=length(gl_PointCoord-.5);float a=al*dim*smoothstep(.5,.18,d);gl_FragColor=vec4(col*a,a);}`));
     gl.linkProgram(P); if (!gl.getProgramParameter(P, gl.LINK_STATUS)) return; gl.useProgram(P);
     gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, D, gl.STATIC_DRAW);

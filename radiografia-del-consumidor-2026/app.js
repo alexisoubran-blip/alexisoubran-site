@@ -24,7 +24,7 @@
   }
   function color(value, min, max) {
     const t = max === min ? .5 : Math.max(0, Math.min(1, (value-min)/(max-min)));
-    const stops = [[73,50,46],[130,67,54],[188,76,53],[241,90,59],[255,186,164]];
+    const stops = [[73,46,52],[130,54,70],[188,53,82],[241,59,98],[255,164,184]];
     const step = Math.min(3, Math.floor(t*4));
     const local = t*4-step;
     return `rgb(${stops[step].map((a,i) => Math.round(a+(stops[step+1][i]-a)*local)).join(',')})`;
