@@ -22,6 +22,8 @@ Alexis Soubran frente a las startups de Whale Tank, con la pregunta «Si mañana
 
 Para prepararla revisé 21 sitios con dos lentes: qué tan fácil es que Google y las IA los entiendan, y si podrían medir un peso de publicidad. Aquí van solo los totales; el detalle de cada empresa es suyo.
 
+Alexis Soubran con Pablo González, de Bitso, y Ron Oliver durante el workshop de Whale Tank en Tulum Con Pablo González, de Bitso, y Ron Oliver, invitados en el workshop.
+
 ## Lo que encontré en 21 sitios
 
 El sitio…Startups, de 21
