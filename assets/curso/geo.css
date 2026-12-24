@@ -8,6 +8,7 @@ body.site-page main.cx.cx h2{font-size:clamp(34px,4.7vw,66px);line-height:1.04;m
 body main.cx h3{letter-spacing:-.04em}
 .cx p{text-wrap:pretty}
 main.cx{overflow-x:clip}
+.cx section:focus{outline:0}
 body.site-page main.cx.cx section[id]{scroll-margin-top:0}
 body main.cx .cx-hero .lead{max-width:29em}
 body:has(.cx) .site-header .site-shell,body:has(.cx) .app-tabbar{background:rgba(3,14,23,.9)}

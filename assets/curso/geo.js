@@ -137,7 +137,11 @@ vec3 blue=mix(vec3(.06,.52,.78),vec3(.68,.93,1.),r.x*r.x);col=mix(blue,vec3(1.,.
   const fine = matchMedia('(pointer: fine)').matches;
   load('gsap.min.js').then(() => Promise.all([load('ScrollTrigger.min.js'), load('SplitText.min.js'), fine ? load('lenis.min.js') : 0])).then(() => document.fonts.ready).then(() => {
     const { gsap, ScrollTrigger, SplitText, Lenis } = window; gsap.registerPlugin(ScrollTrigger, SplitText); root.classList.add('motion');
-    if (fine) { const l = new Lenis({ lerp: .11, anchors: true }); l.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => l.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
+    if (fine) { const l = new Lenis({ lerp: .11 });
+      document.addEventListener('click', e => {
+        const a = e.target.closest('a[href^="#"]'), t = a && a.hash.length > 1 && document.getElementById(a.hash.slice(1)); if (!t || e.metaKey || e.ctrlKey) return;
+        e.preventDefault(); history.pushState(null, '', a.hash); l.scrollTo(Math.round(t.getBoundingClientRect().top + scrollY - (parseFloat(getComputedStyle(t).paddingTop) < 90 ? 90 : 20)), { duration: 1.2, onComplete: () => { t.tabIndex = -1; t.focus({ preventScroll: true }); } });
+      }); l.on('scroll', ScrollTrigger.update); gsap.ticker.add(t => l.raf(t * 1000)); gsap.ticker.lagSmoothing(0); }
     $$('.cx section h2, .cx-beat h2').forEach(el => SplitText.create(el, { type: 'lines', mask: 'lines', autoSplit: true, onSplit: s => { s.masks.forEach(m => { m.style.paddingBottom = '.14em'; m.style.marginBottom = '-.14em'; }); return gsap.from(s.lines, { yPercent: 120, duration: 1.05, ease: 'expo.out', stagger: .09, scrollTrigger: { trigger: el, start: 'top 88%', once: true } }); } }));
     const roll = (trigger, start) => ({ trigger, start, once: true });
     ['.cx section .lead', '.cx-bento figure', '.cx-voices figure', '.cx-fit>div', '.cx-faq details', '.cx-part div', '.cx-mad'].forEach(sel => { const it = $$(sel); gsap.set(it, { opacity: 0, y: 44 }); ScrollTrigger.batch(it, { start: 'top 91%', once: true, onEnter: b => gsap.to(b, { opacity: 1, y: 0, duration: 1, ease: 'expo.out', stagger: .08, clearProps: 'transform' }) }); });
