@@ -6,11 +6,13 @@ Curso en vivo: 19, 21 y 26 de enero de 2027
 
 # Que ChatGPT te recomiende a ti, no a tu competencia.
 
-Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases trabajas en tu negocio y sales con tu plan hecho para empezar a aparecer.
+Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases armas tu plan para empezar a aparecer.
+
+[Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-geo/#quien)
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-$4,500 $3,000 MXN si pagas a más tardar el 10 de enero.$4,500 MXN. Son 20 lugares.
+$4,500 $3,000 MXN hasta el 10 de enero.$4,500 MXN. 20 lugares.
 
 HoyLa meta
 

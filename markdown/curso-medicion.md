@@ -6,11 +6,13 @@ Curso en vivo: 9, 11 y 16 de febrero de 2027
 
 # Deja de adivinar qué te vende.
 
-Pagas anuncios y te llegan mensajes, pero no sabes cuáles terminan en venta. En 3 clases dejas tu medición funcionando y aprendes a decidir con ella.
+Te llegan mensajes, pero no sabes qué anuncio trae las ventas. En 3 clases dejas tu medición funcionando.
+
+[Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
 
-$4,500 $3,000 MXN si pagas a más tardar el 31 de enero.$4,500 MXN. Son 20 lugares.
+$4,500 $3,000 MXN hasta el 31 de enero.$4,500 MXN. 20 lugares.
 
 Lo que ves hoyLo que te vendió
 
