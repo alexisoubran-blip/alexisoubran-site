@@ -8,7 +8,15 @@ Blog
 
 Practical guides for leadership teams entering or scaling in Mexico and Latin America: commercial validation, customer acquisition, measurement and growth leadership.
 
-[GEO · Caso real
+[Medición · Startups
+
+## Revisé 21 startups de Whale Tank: solo una tenía pixel de anuncios
+
+Antes de mi workshop en Tulum Innovation Fest revisé los sitios de 21 startups que buscan capital. Qué encontré y qué medir antes de hablar con un fondo.
+
+23 de diciembre de 20266 minEn español
+
+](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/) [GEO · Caso real
 
 ## Cómo aparecer en ChatGPT: cómo pasamos de #2 a #1 en las respuestas de IA
 

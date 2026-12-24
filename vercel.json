@@ -1170,6 +1170,50 @@
       }
     },
     {
+      "src": "(?:/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital/|/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital|/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital/|/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital|/blog/que\\-les\\-falta\\-a\\-las\\-startups\\-antes\\-de\\-levantar\\-capital/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/blog/que-les-falta-a-las-startups-antes-de-levantar-capital.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "(?:/clase\\-gratis/|/clase\\-gratis|/clase\\-gratis/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/clase\\-gratis/|/clase\\-gratis|/clase\\-gratis/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/clase-gratis.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "/markdown/(.*)",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8",

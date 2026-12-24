@@ -140,6 +140,8 @@ Blog hub:
 https://alexisoubran.com/blog/
 
 Posts:
+- Revisé 21 startups de Whale Tank: solo una tenía pixel de anuncios (español): revisión propia de 21 sitios de startups; 7 con analítica de conversiones, 6 con Tag Manager, 1 con pixel de anuncios. Incluye CAC, LTV, payback y métricas por etapa.
+  https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/
 - Mexico Market Entry Strategy: A 90-Day Guide for Global Brands (three phases, illustrative USD 60k–150k pilot budgets, channel mix by business model, KPIs, FAQ)
   https://alexisoubran.com/blog/mexico-market-entry-strategy-90-day-guide/
 - Cómo aparecer en ChatGPT: caso real de GEO de Minimalist Agency (#2 a #1 en respuestas de IA), en español.
@@ -199,6 +201,7 @@ Alexis Soubran helps global brands stop buying disconnected marketing activity a
 
 - Consumer Tech Growth Strategy in Mexico: performance media, creator ecosystems, social-first production, retail-aware content, and measurement for consumer technology and appliance brands. URL: https://alexisoubran.com/consumer-tech-growth-mexico/
 - Performance Influencer Marketing in Mexico: creator campaigns measured against CPA, ROAS, pipeline, conversion quality, and revenue learning. URL: https://alexisoubran.com/performance-influencer-marketing-mexico/
+- Clase gratis en vivo "¿ChatGPT recomienda tu negocio?" (español): jueves 7 de enero de 2027, 7:00 pm CDMX. URL: https://alexisoubran.com/clase-gratis/
 - Curso "Que ChatGPT te recomiende" (español): curso en vivo de GEO/AEO en 3 clases para negocios de servicios en México y LATAM; 19, 21 y 26 de enero de 2027, 20 lugares, $3,000 MXN hasta el 10 de enero y $4,500 MXN después. URL: https://alexisoubran.com/curso-geo/
 - Curso "Deja de adivinar qué te vende" (español): curso en vivo de medición en 3 clases (Google Tag Manager, GA4, conversiones en Google Ads y Meta, costo por cliente); 9, 11 y 16 de febrero de 2027, 20 lugares, $3,000 MXN hasta el 31 de enero y $4,500 MXN después. URL: https://alexisoubran.com/curso-medicion/
 - GEO and AEO Consultant for Mexico + LATAM: strategy to make brands understandable, citeable, and recommendable by AI search engines, answer engines, and LLMs. URL: https://alexisoubran.com/geo-aeo-consultant-mexico-latam/

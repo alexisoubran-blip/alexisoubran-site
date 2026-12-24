@@ -18,7 +18,7 @@ December 2026
 
 ### Whale Tank · Tulum Innovation Fest
 
-Workshop on tracking and go-to-market for the Whale Tank startups, with Pablo González of Bitso and Ron Oliver as invited guests.
+Workshop on tracking and go-to-market for the Whale Tank startups, with Pablo González of Bitso and Ron Oliver as invited guests. [Read what I found in 21 startup sites (in Spanish)](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/).
 
 Workshop lead
 

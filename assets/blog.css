@@ -32,3 +32,5 @@
 .site-page .blog-card p{color:var(--ash,#a9b8c4);font-size:16px;margin:0 0 14px}
 .site-page .blog-card .meta{margin-top:0}
 @media(max-width:700px){.site-page .blog-video{grid-template-columns:1fr;gap:20px}.site-page .blog-video-frame{max-width:300px;justify-self:center}.site-page .phase{padding:20px}.site-page .author-box{flex-direction:column;align-items:flex-start}}
+
+.site-page .blog-table.is-compact table{min-width:0}
