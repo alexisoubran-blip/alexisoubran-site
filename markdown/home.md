@@ -210,6 +210,26 @@ Co-founder.
 Escuela de Mercadotecnia (EDEM)
 Colectivo23 / Kätedra
 
+Media, schools and events that have featured Alexis
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
 Selected work
 
 ## Results across creators, acquisition and retail.

@@ -52,6 +52,26 @@ Meta Business PartnerMinimalist, la agencia que dirijo
 
 TikTok Marketing PartnerMinimalist, la agencia que dirijo
 
+Medios, escuelas y eventos donde he participado
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
 ## Haz la prueba. ¿Sales tú?
 
 Pregúntale a ChatGPT lo mismo que le preguntaría tu cliente y busca tu nombre en la respuesta. Te toma un minuto.
@@ -142,6 +162,14 @@ Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escr
 
 Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
 
+Resultados publicados por Minimalist con sus clientes
+
+- [+259%conversiones en TikTok, contra el periodo anteriorEdenred](https://www.minimalist.mx/casos-de-exito/edenred-impulsamos-conversiones-en-tiktok)
+
+- [+400%tasa de conversión, contra campañas a sitio webBitso](https://www.minimalist.mx/casos-de-exito/bitso-minimalist-agency)
+
+- [−33%costo por lead, primer semestre de 2025AMD](https://www.minimalist.mx/casos-de-exito/caso-exito-amd-minimalist-latam)
+
 Alexis Soubran con micrófono en un panel de Merca2.0 junto a Laiza Martínez de SharkNinja En panel con SharkNinjaCongreso de Marketing Digital de Merca2.0, 2024 Alexis Soubran dando un workshop a startups en Tulum Innovation Fest Workshop para las startups de Whale TankTulum Innovation Fest, 2026 Pantalla del Premio Impulso Emprendedor de ASEM con Alexis Soubran, CEO de Minimalist Premio Impulso EmprendedorASEM, categoría Gratitud, para Minimalist Alexis Soubran con el equipo de AMD y TikTok En TikTok con AMDCliente y plataforma en la misma mesa Mención de Alexis Soubran, CEO y Partner de Minimalist, en Leading Agencies de LATAM de Merca2.0 Leading Agencies de LATAMMerca2.0
 
 ## Lo que dicen dos personas con las que he trabajado.
@@ -154,17 +182,27 @@ Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosi
 
 María Fernanda Vargas Ruiz V.GBM
 
-## También me puedes leer aquí.
+## No me creas solo a mí.
 
-- [Marketing4eCommerceEntrevista: por qué muchas empresas hacen marketing sin un sistema de ingresos. Junio de 2026](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
-- [Merca2.0Panel sobre performance, producción e influencers en el CNMD 2024](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+- [ Marketing4eCommerce Entrevista: por qué muchas empresas hacen marketing sin un sistema de ingresosJunio de 2026](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
 
-- [EmprendedorMis consejos para presentar una idea en menos de un minuto. Noviembre de 2025](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+- [ Merca2.0 Panel sobre performance, producción e influencers en el CNMDNoviembre de 2024](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
 
-- [ASEMEntrevista sobre cómo nació Minimalist y hacia dónde va](https://asem.mx/entrevistas_asem/alexis-soubran/)
+- [EmprendedorMis consejos para vender una idea en menos de un minutoNoviembre de 2025](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
 
-- [Escuela de MercadotecniaMi perfil en el claustro de profesores](https://escuelademercadotecnia.org/profesoresedem/)
+- [ ASEM, Emprendedores de México Cómo nació Minimalist y hacia dónde vaEntrevista](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest Dirigí el marketing del festivalEdición 2026](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia Mi perfil en el claustro de profesoresDocente](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan Escribí su análisis del Mundial 2026 en México, como embajador2026](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva Cultura Colectiva contó del diplomado de videos cortos que di con EDEMDiciembre de 2025](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK Perfil sobre mi trabajo con marcas que entran a Latinoamérica, en inglésMayo de 2026](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
 ## Tu lugar en el grupo de enero.
 

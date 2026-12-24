@@ -13,3 +13,14 @@
 .reference .moment-media{max-width:440px;margin:18px 0}
 @media(max-width:960px){.moments{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.moments{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;padding:4px 16px 14px;scroll-padding:0 16px;scrollbar-width:none}.moments::-webkit-scrollbar{display:none}.moment{flex:0 0 84%;scroll-snap-align:start}.moment-media{border-radius:20px}}
+
+/* Linked logos: media, schools and events */
+.media-wall{padding:34px 0 8px}.media-wall p{margin:0;color:#a9b8c4;font-size:15.5px}
+.media-wall ul{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
+.media-wall li{margin:0}.media-wall a{display:grid;place-items:center;min-height:48px;color:#eef3f6!important;text-decoration:none!important;border:0!important;opacity:.82;transition:opacity .2s}
+.media-wall a:hover{opacity:1}.media-wall a:focus-visible{outline:2px solid #5cd0f5;outline-offset:4px;border-radius:8px}
+.media-wall img{display:block;width:auto;height:25px;max-width:190px;object-fit:contain}
+.media-wall .l-tulum-innovation-fest,.media-wall .l-merca20,.media-wall .l-influencer-magazine-uk{height:28px}
+.media-wall .l-asem,.media-wall .l-youscan,.media-wall .l-cultura-colectiva{height:38px}.media-wall .l-edem{height:46px}
+.media-wall b{font-family:var(--display,inherit);font-size:24px;letter-spacing:-.04em;line-height:1}
+@media(max-width:760px){.media-wall ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}.media-wall img[class]{height:auto;max-height:34px;max-width:100%}.media-wall b{font-size:16.5px}}

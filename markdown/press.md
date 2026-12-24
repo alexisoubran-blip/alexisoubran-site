@@ -10,6 +10,26 @@ Selected press coverage, faculty listings, speaking records and authored work do
 
 This page brings together coverage and institutional references about Alexis Soubran, CEO and partner at Minimalist Agency. Each entry explains what the source documents.
 
+Media, schools and events that have featured Alexis
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
 ## Press and institutional references
 
 Marketing4eCommerce México · 2026-06-02
@@ -67,6 +87,46 @@ Asociación de Emprendedores de México (ASEM) · Publication date not shown
 Entrepreneur profile describing his role at Minimalist Agency.
 
 Professional record: Documents his agency leadership and entrepreneurship.
+
+Tulum Innovation Fest · Publication date not shown
+
+### [Minimalist Agency, partner of Tulum Innovation Fest](https://www.tuluminnovationfest.com/partners/minimalist-agency)
+
+Partner page describing the relationship between the agency and the festival.
+
+Professional record: Names Alexis Soubran as Chief Marketing Officer of the 2026 edition.
+
+Notipress · 2026-11-04
+
+### [Tulum recibirá a líderes tecnológicos para explorar el futuro de la IA y la innovación](https://notipress.mx/tecnologia/tulum-recibira-lideres-tecnologicos-explorar-futuro-ia-innovacion/amp/40412)
+
+News coverage ahead of Tulum Innovation Fest 2026.
+
+Professional record: Identifies him as the festival’s CMO and part of the Whale Tank mentoring team.
+
+YouScan · Publication date not shown
+
+### [Mundial 2026 en México](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+Social listening analysis of the 2026 World Cup in Mexico, written by Alexis.
+
+Professional record: Credits him as author and lists him as a YouScan ambassador.
+
+Cultura Colectiva · 2025-12-02
+
+### [¿Tienes una marca o creas contenido? Este diplomado de EDEM puede ayudarte](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+Article about the short-form video program at Escuela de Mercadotecnia.
+
+Professional record: Names him as the instructor of the program.
+
+Emprendedor · 2025-11-28
+
+### [Elevator Pitch: 5 pasos para vender tu idea en menos de 60 segundos](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+Feature on elevator pitches built around his method.
+
+Professional record: Quotes him as CEO of Minimalist and speaker on the subject.
 
 ## Awards and industry listings
 

@@ -161,13 +161,26 @@ body.site-page main.cx.cx .cx-who h2{margin-bottom:26px}
 .cx-voices figcaption{font-weight:650;font-size:17px}.cx-voices figcaption small{display:block;font-weight:500;font-size:15px;color:var(--m);margin-top:3px}
 
 /* Medios */
-.cx-press{list-style:none;margin:44px 0 0;padding:0;border-top:1px solid var(--line)}
-.cx-press li{margin:0;border-bottom:1px solid var(--line)}
-.cx .cx-press a:not(.btn){display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr) 20px;gap:28px;align-items:center;padding:24px 0;color:var(--t);text-decoration:none;font-size:18px;line-height:1.4;transition:padding .4s var(--ease),color .2s}
-.cx-press b{font-family:var(--display);font-size:clamp(22px,2.3vw,32px);line-height:1.1;letter-spacing:-.035em;font-weight:650}
-.cx-press span{color:var(--m)}
-.cx-press a::after{content:"";width:12px;height:12px;border:solid var(--you);border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
-.cx .cx-press a:hover:not(.btn){color:var(--you);padding-left:16px}
+.cx-muro{width:min(1160px,calc(100% - 64px));margin:38px auto 0;padding-top:32px;border-top:1px solid var(--line)}
+.cx-muro ul{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 44px}
+.cx-muro li{margin:0}.cx .cx-muro a:not(.btn){display:grid;place-items:center;min-height:48px;color:#eef3f6;text-decoration:none;opacity:.82;transition:opacity .25s,transform .35s var(--ease)}
+.cx .cx-muro a:hover{opacity:1;transform:translateY(-3px)}
+.cx :is(.cx-muro,.cx-press) img{display:block;width:auto;height:25px;max-width:190px;object-fit:contain}
+.cx :is(.cx-muro,.cx-press) img:is(.l-tulum-innovation-fest,.l-merca20,.l-influencer-magazine-uk){height:28px}
+.cx :is(.cx-muro,.cx-press) img:is(.l-asem,.l-youscan,.l-cultura-colectiva){height:38px}
+.cx :is(.cx-muro,.cx-press) img[src*=edem]{height:46px}
+.wm{font-family:var(--display);font-size:25px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.cx-press{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cx-press li{margin:0;display:grid}
+.cx .cx-press a:not(.btn){display:grid;grid-template-rows:64px 1fr auto;gap:14px;padding:26px 28px 24px;border-radius:28px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--t);text-decoration:none;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+.cx .cx-press a:hover:not(.btn){background:rgba(227,174,130,.13);border-color:var(--you);transform:translateY(-4px)}
+.cx-press .lg{display:flex;align-items:center}.cx-press .tx{font-size:17px;line-height:1.45}.cx-press small{font-size:14.5px;color:var(--m)}
+.cx-mini{margin-top:76px}.cx-mini>p{margin:0;color:var(--m);font-size:16px}
+.cx-mini ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+.cx-mini li{margin:0}.cx-mini li+li{border-left:1px solid var(--line);padding-left:32px}
+.cx .cx-mini a:not(.btn){display:grid;gap:6px;padding:28px 20px 28px 0;color:var(--t);text-decoration:none}
+.cx-mini strong{font-family:var(--display);font-size:clamp(44px,5.2vw,76px);line-height:1;letter-spacing:-.06em;color:var(--you)}.cx-mini span{font-size:16px;line-height:1.4;color:var(--m)}.cx-mini b{font-size:17px}
+.cx-mini a:hover b{text-decoration:underline}
 
 /* Curso de medición: dos campañas y calculadora */
 .cx-camps{list-style:none;margin:0;padding:0;position:relative;height:276px}
@@ -278,6 +291,11 @@ body.site-page main.cx.cx .cx-faq h2{position:static}
 .cx-bento figure,.cx-bento .w{flex:0 0 82%;max-width:420px;aspect-ratio:4/3;scroll-snap-align:start}
 .cx-voices figure{flex:0 0 88%;scroll-snap-align:start;gap:24px}
 .cx-shots figure{flex:0 0 auto;width:min(560px,150vw);scroll-snap-align:start}
+.cx-press{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-16px;margin-top:28px;padding-inline:16px;scroll-padding:0 16px;scrollbar-width:none}.cx-press::-webkit-scrollbar{display:none}
+.cx-press li{flex:0 0 76%;max-width:320px;scroll-snap-align:start}.cx .cx-press a:not(.btn){padding:20px 22px}
+.cx-muro{width:calc(100% - 32px)}.cx-muro ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px}
+.cx :is(.cx-muro) img,.cx .cx-muro img:is([class]){height:auto!important;max-height:34px;max-width:100%}.cx .cx-muro .wm{font-size:17px}
+.cx-mini{margin-top:44px}.cx-mini ul{grid-template-columns:minmax(0,1fr)}.cx-mini li+li{border-left:0;border-top:1px solid var(--line);padding-left:0}.cx .cx-mini a:not(.btn){grid-template-columns:auto 1fr;gap:2px 18px;align-items:center;padding:16px 0}.cx-mini strong{grid-row:1/3;font-size:42px;min-width:2.9em}.cx-mini b{order:-1}
 .cx-res,.cx-calc{grid-template-columns:minmax(0,1fr);gap:12px}
 .cx-ticket .stub{order:-1}
 }
@@ -301,7 +319,6 @@ body main.cx .cx-hero .cx-micro{text-align:center;font-size:clamp(12.5px,3.55vw,
 .cx-panels,.cx-case-g{margin-top:36px}.cx-panel{padding:24px 20px 22px;gap:22px}.cx-panel h3{padding-top:14px;margin-bottom:14px}
 .cx-rank{font-size:46vw}.cx-93{margin-top:44px;gap:12px}
 body .cx.cx section.cx-end{padding:88px 0 110px}
-.cx .cx-press a:not(.btn){grid-template-columns:minmax(0,1fr) 20px;gap:4px 16px;padding:18px 0;font-size:16px}.cx-press a::after{grid-area:1/2/3/3}.cx-press span{grid-area:2/1}
 .cx a.cx-other:not(.btn){grid-template-columns:1fr}.cx-other i{text-align:center}
 .cx-mad{margin:34px auto 22px;line-height:1.4}.cx-calc{margin-top:30px}.cx-calc>div{padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;border-radius:22px}.cx-calc strong{margin:0;font-size:36px}
 .cx-chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:-16px;padding:2px 16px;scrollbar-width:none;margin-bottom:22px}.cx-chips button{flex:none}
