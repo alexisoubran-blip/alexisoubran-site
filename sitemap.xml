@@ -238,7 +238,7 @@
   </url>
   <url>
     <loc>https://alexisoubran.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -275,6 +275,12 @@
   <url>
     <loc>https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
   </url>

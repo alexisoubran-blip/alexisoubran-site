@@ -8,7 +8,15 @@ Blog
 
 Practical guides for leadership teams entering or scaling in Mexico and Latin America: commercial validation, customer acquisition, measurement and growth leadership.
 
-[Meta Ads · Medición
+[TikTok · Tendencias
+
+## Tendencias de TikTok 2027: qué haría con ellas una marca en México
+
+TikTok Next 2027 dice que el video viral ya no alcanza. Cómo pasar a una serie que la gente siga, busque y compre, con plan de 90 días e ideas por negocio.
+
+24 de diciembre de 20268 minEn español
+
+](https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/) [Meta Ads · Medición
 
 ## Estructuras de Meta Ads: cuál usar según tu presupuesto
 

@@ -1258,6 +1258,28 @@
       }
     },
     {
+      "src": "(?:/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico/|/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico|/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico/|/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico|/blog/tendencias\\-tiktok\\-2027\\-marcas\\-mexico/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/blog/tendencias-tiktok-2027-marcas-mexico.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "/markdown/(.*)",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8",

@@ -140,6 +140,8 @@ Blog hub:
 https://alexisoubran.com/blog/
 
 Posts:
+- Tendencias de TikTok 2027: qué haría con ellas una marca en México (español): lectura crítica de TikTok Next 2027, método para convertir comentarios en una serie, ideas por tipo de negocio, reglas para usar IA y plan de 90 días.
+  https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/
 - Estructuras de Meta Ads: cuál usar según tu presupuesto (español): regla para calcular el máximo de conjuntos (presupuesto semanal ÷ 50 veces el costo por resultado), diferencias entre ABO, CBO, prueba y escala, y ventas Advantage+.
   https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/
 - Revisé 21 startups de Whale Tank: solo una tenía pixel de anuncios (español): revisión propia de 21 sitios de startups; 7 con analítica de conversiones, 6 con Tag Manager, 1 con pixel de anuncios. Incluye CAC, LTV, payback y métricas por etapa.
