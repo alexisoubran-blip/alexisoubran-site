@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/curso-geo/
 
-[Skip to content](https://alexisoubran.com/curso-geo/#main)
+[Ir al contenido](https://alexisoubran.com/curso-geo/#main)
 
 Curso en vivo: 19, 21 y 26 de enero de 2027
 
@@ -12,40 +12,79 @@ Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases trabajamos 
 
 $3,000 MXN. Son 10 lugares, porque reviso el negocio de cada persona.
 
+HoyLa meta
+
 ¿Qué despacho contable me recomiendas en Guadalajara para una pyme?
 
 Te sugiero estos tres:
 
+- Tu negocio
+
 - Tu competencia
 
-- El que cobra más caro que tú
+- El que cobra más que tú
 
 - Uno que abrió el año pasado
 
-Tú tienes 15 años en esto y no saliste.
+Tú tienes 15 años en esto y no saliste.Que te nombre, y que sepa decir por qué.
 
 Ejemplo ilustrativo
 
-## Haz la prueba. Te toma un minuto.
+## Tu cliente pregunta.
 
-Escribe a qué te dedicas y pregúntale a ChatGPT lo mismo que le preguntaría tu cliente. Luego busca tu nombre en la respuesta.
+Escribe lo que necesita, como se lo diría a un amigo, y espera que le den nombres.
 
-¿Qué eres o qué vendes?¿En qué ciudad?
+## La IA busca qué se dice de ti.
+
+Rankings, directorios, medios, reseñas y tu propio sitio. Si ahí no apareces, es difícil que te nombre.
+
+## Y recomienda a quien encontró.
+
+En el curso armas lo que hace falta para que ese nombre pueda ser el tuyo.
+
+Marcas con las que he trabajado
+
+Google Premier PartnerMinimalist, la agencia que dirijo
+
+Meta Business PartnerMinimalist, la agencia que dirijo
+
+TikTok Marketing PartnerMinimalist, la agencia que dirijo
+
+## Haz la prueba. ¿Sales tú?
+
+Pregúntale a ChatGPT lo mismo que le preguntaría tu cliente y busca tu nombre en la respuesta. Te toma un minuto.
+
+¿Qué  me recomiendas en ?
+
+agencia de marketinginmobiliariadespacho de abogadosconsultoraempresa de software
 
 [Preguntarle a ChatGPT](https://chatgpt.com/)Copiar la pregunta
 
 ## Lo hice primero con mi agencia.
 
-Minimalist pasó del lugar #2 al #1 en respuestas de IA frente a agencias de nuestro rango. En Copilot, nuestra visibilidad subió de 16% a 35%. Te enseño qué movimos, cuánto costó y qué haría distinto.
+Minimalist pasó del segundo al primer lugar en respuestas de IA, frente a agencias de nuestro rango. En el curso te enseño qué movimos, cuánto costó y qué haría distinto.
 
-Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of voice y 38% de visibilidad Ranking en respuestas de IA. Los nombres de la competencia van difuminados.  Visibilidad por modelo: ChatGPT 62%, Microsoft Copilot 35%, Google AI Overview 16% Visibilidad por modelo. Capturas de Temso con 30 preguntas medidas a diario; comparativo de julio a septiembre de 2026 contra los últimos 90 días. [Lee el caso completo](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
+#21
+
+Éramos el #2. Comparativo de julio a septiembre de 2026 contra los últimos 90 días, con 30 preguntas medidas a diario en Temso.
+
+Visibilidad en ChatGPT55% → 62%
+
+Visibilidad en Copilot16% → 35%
+
+Share of voice16% → 23%
+
+93%
+
+de las respuestas nos nombran cuando alguien pregunta “¿Qué agencias son TikTok Marketing Partners en México?”
+
+Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of voice y 38% de visibilidad Ranking en respuestas de IA. Los nombres de la competencia van difuminados.  Visibilidad por modelo: ChatGPT 62%, Microsoft Copilot 35%, Google AI Overview 16% Visibilidad por modelo. Son capturas reales de Temso. [Lee el caso completo](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
 
 ## Tres clases. De cada una sales con algo hecho.
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-Martes 19
-de enero
+Martes 19 de enero
 
 ### Qué le preguntan a la IA tus clientes
 
@@ -53,8 +92,15 @@ Sacamos las preguntas reales de tu categoría y vemos a quién recomienda hoy ca
 
 Te llevas20 preguntas priorizadas y el mapa de quién sale en tu lugar.
 
-Jueves 21
-de enero
+- ¿Quién me ayuda con esto en mi ciudad?
+
+- ¿Cuánto cuesta y qué incluye?
+
+- ¿Cuál me conviene si apenas empiezo?
+
+- ¿Son de confianza?
+
+Jueves 21 de enero
 
 ### Cómo estar donde la IA busca
 
@@ -62,8 +108,15 @@ Rankings, directorios, medios y reseñas: cuáles pesan, cuánto cuestan y cuál
 
 Te llevasTu lista de lugares para aparecer, con costo y orden.
 
-Martes 26
-de enero
+- Reseñas Gratis
+
+- Directorios de tu sector Gratis o de paga
+
+- Rankings y listas Gratis o de paga
+
+- Medios Con nota o con pauta
+
+Martes 26 de enero
 
 ### Que tu sitio se entienda, y saber si funciona
 
@@ -71,7 +124,37 @@ Revisamos lo que tu página le dice a la IA, qué corregir y cómo medir tu avan
 
 Te llevasTu checklist del sitio y un plan de 90 días.
 
-## Todo lo que incluye
+- Primer mesCorregir lo que tu sitio no explica
+
+- Segundo mesAparecer en las fuentes de tu lista
+
+- Tercer mesMedir, comparar y ajustar
+
+Retrato de Alexis Soubran
+
+## Hola, soy Alexis Soubran.
+
+Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
+
+Doy clases en la Escuela de Mercadotecnia y en Colectivo 23, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+
+Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
+
+Alexis Soubran con micrófono en un panel de Merca2.0 junto a Laiza Martínez de SharkNinja En panel con SharkNinjaCongreso de Marketing Digital de Merca2.0, 2024 Alexis Soubran dando un workshop a startups en Tulum Innovation Fest Workshop para las startups de Whale TankTulum Innovation Fest, 2026 Pantalla del Premio Impulso Emprendedor de ASEM con Alexis Soubran, CEO de Minimalist Premio Impulso EmprendedorASEM, categoría Gratitud, para Minimalist Alexis Soubran con el equipo de AMD y TikTok En TikTok con AMDCliente y plataforma en la misma mesa Mención de Alexis Soubran, CEO y Partner de Minimalist, en Leading Agencies de LATAM de Merca2.0 Leading Agencies de LATAMMerca2.0
+
+## Lo que dicen dos personas con las que he trabajado.
+
+Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+
+Anna SevillaEdenred
+
+Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+
+María Fernanda Vargas Ruiz V.GBM
+
+## Tu lugar en el grupo de enero.
+
+### Todo lo que incluye
 
 - 6 horas en vivo conmigo, en grupo de máximo 10
 
@@ -85,23 +168,17 @@ Te llevasTu checklist del sitio y un plan de 90 días.
 
 - Constancia con folio al entregar tu plan
 
-$3,000 MXN
+10 lugares en total
+
+Empezamos el martes 19 de enero, 7:00 pm
+
+$3,000MXN
 
 Sale en $1,000 por clase. Es un solo pago por transferencia, y con eso queda tu lugar.
 
-[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
-
-Alexis Soubran dando un workshop a startups en Tulum Innovation Fest
-
-## Hola, soy Alexis Soubran.
-
-Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
-
-Doy clases en la Escuela de Mercadotecnia y en Colectivo 23, y escribí [Oops, I Bought It](https://alexisoubran.com/book/). En la foto estoy con las startups de Whale Tank, en Tulum Innovation Fest.
-
-Este curso lo doy yo, completo. Si me escribes, también te contesto yo.
 
 ### Te sirve si vendes un servicio
 
@@ -149,8 +226,10 @@ Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para 
 
 Empezamos el martes 19 de enero. Son 10 lugares.
 
-[Apartar mi lugar por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
+
+Empieza el 19 de enero. $3,000 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 [WhatsApp](https://wa.me/525539013827)
