@@ -54,9 +54,23 @@ The public case closed with 131.3M views, 118.2M reach, 8.3M real interactions, 
 
 - CryoGlow: full-funnel TikTok and influencer architecture, reaching a $21.7 CPA.
 
-- Detect Pro: creator-led proof and paid amplification, driving +662% search interest.
+- Detect Pro: creator-led proof and paid amplification, driving +662% search interest. [See the video's results](https://alexisoubran.com/work/sharkninja/#detect-pro).
 
 - Shark Beauty: commerce, PR, creators, and performance working together during Buen Fin, producing +310% YoY ecommerce sales and 6.5M interactions.
+
+## One video: Detect Pro
+
+For the Detect Pro vacuum we worked with the creator Jimmy on a simple idea: put the product to the test on camera. The TikTok stayed in Mexico's national trends for 48 hours, and people in the comments kept asking the same thing: how much does it cost?
+
+12:1ROI
+
+6.5Morganic views
+
+477Klikes
+
+45Ksaves
+
+The views turned into add-to-carts and purchases. That is the difference between a viral video and a viral video that sells.
 
 ## The operating lesson
 
