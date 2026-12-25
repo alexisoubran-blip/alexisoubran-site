@@ -351,3 +351,8 @@ body .cx.cx section.cx-case{margin:0;border-radius:34px}
 @media(max-width:700px){.cx-set .cx-img{gap:10px}.cx-set .cx-img img{height:var(--h)}}
 .cx-set .cx-img img[src*="edenred"]{height:46px}@media(max-width:700px){.cx-set .cx-img img[src*="edenred"]{height:36px}}
 .cx .cx-chat[data-s=meta] .cx-camps .cb .k{color:#101012!important}
+
+.cx-foto{margin:0}.cx-foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:60% 50%;border-radius:36px}.cx-foto figcaption{margin-top:12px;font-size:14.5px;color:var(--m)}
+.cx-fmt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}.cx-fmt article{padding:clamp(24px,3vw,40px);border-radius:32px;border:1px solid var(--line)}
+.cx-fmt strong{display:block;font-family:var(--display);font-size:clamp(38px,4.2vw,60px);line-height:1;letter-spacing:-.05em;color:var(--you)}.cx-fmt h3{margin:18px 0 8px;font-size:22px}body main.cx .cx-fmt p{margin:0;font-size:17px;line-height:1.55;color:var(--m)}
+@media(max-width:900px){.cx-fmt{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:28px}.cx-foto img{aspect-ratio:4/3}}

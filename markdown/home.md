@@ -6,9 +6,9 @@ Alexis Soubran · Strategy & growth leadership
 
 # Revenue systems for Mexico + LATAM.
 
-I help global brands enter and scale in the region, connecting market strategy, paid media, creators and measurement to qualified demand.
+Paying for marketing and still guessing what sells? I find where the money leaks, fix it with your team and measure it against real sales.
 
-[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
+[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/#cursos)
 
 Mexico City · English, Spanish & Italian
 
@@ -227,6 +227,80 @@ Co-founder.
 
 Escuela de Mercadotecnia (EDEM)
 Colectivo23 / Kätedra
+
+Cursos en vivo, en español
+
+## Deja de pagar marketing a ciegas.
+
+Tres cursos conmigo, con tu negocio como caso. 20 lugares por grupo. Si no se juntan 5 personas, te devuelvo todo.
+
+[Ver todos ↗](https://alexisoubran.com/cursos/)
+
+- [
+
+Gratis
+
+### ¿ChatGPT recomienda tu negocio?
+
+Lo revisamos en vivo con tres negocios reales. Una hora, en línea.
+
+CuándoJueves 7 de enero, 7:00 pm
+
+PrecioGratis
+
+Registrarme gratis
+
+](https://alexisoubran.com/clase-gratis/)
+
+- [
+
+Preventa
+
+### Que ChatGPT te recomiende
+
+Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
+
+Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
+
+Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
+
+Apartar mi lugar
+
+](https://alexisoubran.com/curso-geo/)
+
+- [
+
+Preventa
+
+### Deja de adivinar qué te vende
+
+Conectas Tag Manager, GA4, Google Ads y Meta para saber cuánto te cuesta cada cliente.
+
+Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
+
+Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
+
+Apartar mi lugar
+
+](https://alexisoubran.com/curso-medicion/)
+
+- [
+
+Lista de espera
+
+### Tus leads sí sirven. Se te están cayendo
+
+Marketing y ventas con la misma lista, para no perder clientes que ya pagaste.
+
+Cuándo9, 11, 16 y 18 de marzo, 7:00 a 9:00 pm
+
+Precio$4,000 MXN en preventa. Después, $6,000.
+
+Avísame cuando abra
+
+](https://alexisoubran.com/curso-leads/)
+
+[¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)
 
 Media, schools and events that have featured Alexis
 

@@ -4,11 +4,11 @@ Source: https://alexisoubran.com/cursos/
 
 # Cursos en vivo
 
-Aprende a que la IA recomiende tu negocio y a saber qué te trae clientes. Los imparto yo, en español y con tu caso.
+Que la IA te recomiende, saber qué anuncio vende y no perder los leads que ya pagaste. Los doy yo, en vivo y con tu caso.
 
 - [
 
-Clase gratis
+Gratis
 
 ## ¿ChatGPT recomienda tu negocio?
 
@@ -24,7 +24,7 @@ Registrarme gratis
 
 - [
 
-Curso en vivo
+Preventa
 
 ## Que ChatGPT te recomiende
 
@@ -34,13 +34,13 @@ Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
 
 Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
 
-Ver el curso
+Apartar mi lugar
 
 ](https://alexisoubran.com/curso-geo/)
 
 - [
 
-Curso en vivo
+Preventa
 
 ## Deja de adivinar qué te vende
 
@@ -50,9 +50,27 @@ Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
 
 Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
 
-Ver el curso
+Apartar mi lugar
 
 ](https://alexisoubran.com/curso-medicion/)
+
+- [
+
+Lista de espera
+
+## Tus leads sí sirven. Se te están cayendo
+
+Marketing y ventas con la misma lista, para no perder clientes que ya pagaste.
+
+Cuándo9, 11, 16 y 18 de marzo, 7:00 a 9:00 pm
+
+Precio$4,000 MXN en preventa. Después, $6,000.
+
+Avísame cuando abra
+
+](https://alexisoubran.com/curso-leads/)
+
+[¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)
 
 Horario de la Ciudad de México. Los cursos son para 20 personas e incluyen grabaciones y constancia con folio. ¿No sabes cuál te toca? [Pregúntame por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20%C2%BFcu%C3%A1l%20curso%20me%20conviene%3F%20Mi%20negocio%20es%3A%20).
 

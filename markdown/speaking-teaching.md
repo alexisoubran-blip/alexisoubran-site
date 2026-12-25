@@ -12,6 +12,8 @@ Alexis Soubran seated in front of the Merca2.0 congress backdrop Merca2.0
 
 ## Selected record
 
+Need this for your team? [Company workshops (in Spanish)](https://alexisoubran.com/workshops-empresas/).
+
 Constellation Global Network speaker artwork: Alexis Soubran on measuring real business impact
 
 November 26, 2026
