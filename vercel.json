@@ -400,6 +400,28 @@
       }
     },
     {
+      "src": "(?:/work/nintendo/|/work/nintendo|/work/nintendo/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/work/nintendo/|/work/nintendo|/work/nintendo/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/work/nintendo.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "(?:/work/measurement\\-operating\\-system/|/work/measurement\\-operating\\-system|/work/measurement\\-operating\\-system/index\\.html)",
       "headers": {
         "Vary": "Accept",

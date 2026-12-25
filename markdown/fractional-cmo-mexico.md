@@ -60,7 +60,7 @@ Client perspectives
 
 - [SharkNinja](https://alexisoubran.com/work/sharkninja/)
 
-- Nintendo
+- [Nintendo](https://alexisoubran.com/work/nintendo/)
 
 - [AMD](https://alexisoubran.com/work/amd/)
 

@@ -16,7 +16,7 @@ This is not a gallery of campaigns. It is a portfolio of operating systems: crea
 
 3platform partner ecosystem: Google, Meta, TikTok
 
-8deep-dive case pages in this section
+9case pages in this section
 
 1operating principle: every campaign must create learning
 
@@ -124,7 +124,17 @@ B2B fintech / LendingMexico
 
 -16%CPA
 
-](https://alexisoubran.com/work/credijusto/)
+](https://alexisoubran.com/work/credijusto/) [  Nintendo Switch demo station and Mario Kart 8 Deluxe display, Mexico City, 2017
+
+Nintendo · Brand activation
+
+### Before the ads, I put the console in people's hands.
+
+On-ground activation for Mario Kart 8 Deluxe and ARMS on Nintendo Switch.
+
+GamingBTLMexico City, 2017
+
+](https://alexisoubran.com/work/nintendo/)
 
 ## Private operating-system blueprints.
 
