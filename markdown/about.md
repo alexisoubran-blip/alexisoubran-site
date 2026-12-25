@@ -418,6 +418,14 @@ I also play live with Varsovia, my covers band. At Tulum Innovation Fest 2026 I 
 
 Alexis Soubran singing and playing guitar with Cavane Cavane · live performance
 
+[ Alexis Soubran holding a drumstick signed by Charly Alberti, with a red electric guitar Watch video](https://www.tiktok.com/@alexis_soub/video/7722969189845241095)
+
+### The 30 wildest days of my life
+
+I have played guitar since I was 13. In a single month of 2026, Charly Alberti of Soda Stereo signed this drumstick for me, I played with saxophonist Scott Page, and my name appeared in Merca2.0's Leading Agencies.
+
+Then it was back to meetings and client work. I told the story on TikTok, in Spanish.
+
 Alexis Soubran playing electric guitar on stage with Scott Page at Tulum Innovation Fest
 
 Tulum Innovation Fest · 2026On stage with Scott PageSaxophonist known for his work with Pink Floyd, Supertramp and Toto.
