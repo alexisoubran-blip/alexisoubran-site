@@ -74,6 +74,34 @@ Medios, escuelas y eventos donde he participado
 
 - [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
+## Tu cliente ya le preguntó a la IA. Le recomendó a otro.
+
+Lo peor es que no te enteras. Nadie te avisa que preguntaron y no saliste.
+
+-
+
+### Tu página se ve bien, pero no se explica
+
+Dice “soluciones integrales”. No dice qué haces, para quién ni en qué ciudad.
+
+-
+
+### Tu competencia aparece en más lados
+
+No siempre es mejor que tú. A veces solo está en más listas, directorios y reseñas.
+
+-
+
+### Dependes de los anuncios
+
+El día que dejas de pagar, dejas de salir.
+
+-
+
+### Todos te dicen algo distinto
+
+Que si GEO, que si AEO, que si otra herramienta. Y tú solo quieres saber por dónde empezar.
+
 ## Haz la prueba. ¿Sales tú?
 
 Pregúntale a ChatGPT lo mismo que le preguntaría tu cliente y busca tu nombre en la respuesta. Te toma un minuto.
@@ -83,6 +111,28 @@ Pregúntale a ChatGPT lo mismo que le preguntaría tu cliente y busca tu nombre 
 agencia de marketinginmobiliariadespacho de abogadosconsultoraempresa de software
 
 [Preguntarle a ChatGPT](https://chatgpt.com/)Copiar la pregunta
+
+## Lo arreglas en tres pasos, sin programar.
+
+-
+
+### Ves quién sale hoy
+
+Le preguntas a la IA lo mismo que tus clientes y anotas a quién recomienda y de dónde lo sacó.
+
+-
+
+### Corriges lo que encuentra de ti
+
+Tu página, tus reseñas y los lugares donde deberías estar, en orden de importancia.
+
+-
+
+### Mides si vas mejorando
+
+Repites las mismas preguntas cada mes y comparas contra tu competencia.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ## Lo hice primero con mi agencia.
 
@@ -153,6 +203,60 @@ Te llevasTu checklist del sitio y un plan de 90 días.
 - Segundo mesAparecer en las fuentes de tu lista
 
 - Tercer mesMedir, comparar y ajustar
+
+## Mira con qué vas a trabajar.
+
+Son plantillas sencillas. Las llenas durante las clases, con los datos de tu negocio.
+
+Preguntas
+
+Lo que pregunta tu cliente¿Sales?Quién sale
+
+Contador para una pyme en GuadalajaraNoDespacho A
+
+Cuánto cobra un contador al mesNoUn directorio
+
+Quién me ayuda con una carta del SATSíTú y Despacho B
+
+Tus 20 preguntasSabes en cuáles sales y quién te está ganando.
+
+Fuentes
+
+Dónde aparecerCostoOrden
+
+Reseñas en GoogleGratis1
+
+Directorio de tu sectorGratis2
+
+Lista de despachos de tu ciudadDe paga3
+
+Tu lista de lugaresCon costo y orden, para empezar por lo gratis.
+
+Plan de 90 días
+
+- Poner servicio, ciudad y para quién en el inicio
+
+- Responder las 5 preguntas más importantes
+
+- Pedir reseñas a 10 clientes
+
+- Volver a medir las 20 preguntas
+
+Tu plan de 90 díasQué hacer cada mes, para ti o para quien lleva tu página.
+
+Constancia de participación
+
+Tu nombre
+
+Que ChatGPT te recomiende. Curso en vivo de 6 horas, enero de 2027.
+
+Alexis SoubranFolio de ejemplo
+
+Tu constancia con folioTe la doy al entregar tu plan. No es un título oficial.
+
+Vista previa con un despacho contable inventado. El diseño final puede cambiar.
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-geo/#precio)
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
