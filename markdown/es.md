@@ -478,7 +478,7 @@ Mi libro, Oops, I Bought It: What's Behind Influencer Marketing, explica el mét
 
 [Ver el libro ↗](https://alexisoubran.com/book/)[Leer el método ↗](https://alexisoubran.com/perfluencer-marketing/)
 
-Embajador de YouScan. Escribí sus análisis del [Mundial 2026 en México](https://youscan.io/es/blog/mundial-2026-en-mexico/), [Tim Payne](https://youscan.io/blog/tim-payne-latin-america-virality/) y [Stranger Things en México](https://youscan.io/blog/stranger-things-in-mexico/). Doy clases en EDEM y en Colectivo23 / Kätedra. Toco en Cavane. [Más sobre mí ↗](https://alexisoubran.com/es/acerca/)
+Embajador de YouScan. Escribí sus análisis del [Mundial 2026 en México](https://youscan.io/es/blog/mundial-2026-en-mexico/), con 3.4 millones de menciones, [Stranger Things en México](https://youscan.io/es/blog/stranger-things-en-mexico/), con 437 mil, y [Tim Payne en América Latina](https://youscan.io/es/blog/america-latina-ascenso-viral-tim-payne/). Doy clases en EDEM y en Colectivo23 / Kätedra. Toco en Cavane. [Más sobre mí ↗](https://alexisoubran.com/es/acerca/)
 
 Preguntas y respuestas
 
