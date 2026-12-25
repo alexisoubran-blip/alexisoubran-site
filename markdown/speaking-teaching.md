@@ -12,6 +12,16 @@ Alexis Soubran seated in front of the Merca2.0 congress backdrop Merca2.0
 
 ## Selected record
 
+Constellation Global Network speaker artwork: Alexis Soubran on measuring real business impact
+
+November 26, 2026
+
+### Constellation Orbit · Beyond the metrics
+
+Speaker at the first edition, for agencies in the Constellation Global Network, alongside Minerva García of Idearium in Spain. My session covered the gap between platform results and actual sales, incrementality, offline conversions and first-party data.
+
+Speaker
+
 Alexis Soubran giving a workshop to Whale Tank startups at Tulum Innovation Fest
 
 December 2026
@@ -76,7 +86,37 @@ Executive program covering AI readiness, capital allocation, vendor evaluation, 
 
 Scheduled faculty
 
-## Certification signal
+EDEM advertisement in Merca2.0 for the Web Analytics and Results Measurement diploma, listing Alexis Soubran among its faculty EDEM · advertisement in Merca2.0, 2024
+
+July 2024
+
+### EDEM · Web Analytics and Results Measurement
+
+Faculty member on an eight-week, 45-hour online diploma about optimizing Google Ads and social campaigns with accurate data.
+
+Faculty
+
+Artwork for the 2023 online ecommerce diploma naming Alexis Soubran, Managing Director of Minimalist Agency
+
+June 2023
+
+### Online Ecommerce Diploma
+
+Faculty member on the program that started June 29, 2023.
+
+Faculty
+
+## Programs and certifications
+
+Google Partners certificate: Alexis Soubran took part in the 2022 edition of Leadership Circle
+
+2022 edition
+
+### Leadership Circle by Google Partners
+
+Google training and peer program, exclusive to Premier agencies in Spanish-speaking Latin America. Certificate dated October 26, 2022.
+
+Completed
 
 Active through February 12, 2027
 

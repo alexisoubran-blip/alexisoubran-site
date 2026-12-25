@@ -38,6 +38,10 @@ Recent moments
 
 Time with startups, platforms and clients, and recognition for the work at Minimalist Agency.
 
+Google Partners certificate for Alexis Soubran, Leadership Circle 2022
+
+Google Partners · 2022Leadership CircleA program exclusive to Premier agencies in Spanish-speaking Latin America.
+
 Alexis Soubran giving a workshop on tracking and go-to-market to Whale Tank startups at Tulum Innovation Fest
 
 Tulum Innovation Fest · 2026Whale Tank workshopTracking and go-to-market for the Whale Tank startups.

@@ -178,6 +178,20 @@ Este curso lo imparto yo, de principio a fin. Si me escribes, también te contes
 
 Alexis Soubran con micrófono en un panel de Merca2.0 junto a Laiza Martínez de SharkNinja En panel con SharkNinjaCongreso de Marketing Digital de Merca2.0, 2024 Alexis Soubran dando un workshop a startups en Tulum Innovation Fest Workshop para las startups de Whale TankTulum Innovation Fest, 2026 Alexis Soubran con Pablo González, de Bitso, y Ron Oliver en el workshop de Whale Tank, Tulum Innovation Fest 2026 Con Pablo González, de Bitso, y Ron OliverInvitados en mi workshop de Whale Tank Pantalla del Premio Impulso Emprendedor de ASEM con Alexis Soubran, CEO de Minimalist Premio Impulso EmprendedorASEM, categoría Gratitud, para Minimalist Alexis Soubran con el equipo de AMD y TikTok En TikTok con AMDCliente y plataforma en la misma mesa Alexis Soubran en Google con Gustavo Lara, Jessica Pichardo y el equipo de Zeekr y Lynk & Co En Google con Zeekr y Lynk & CoCon Gustavo Lara y Jessica Pichardo
 
+## Este tema ya lo he dado antes.
+
+Anuncio de EDEM en Merca2.0 del Diplomado Analítica Web y Medición de Resultados, con Alexis Soubran entre los profesores
+
+Analítica Web y Medición de ResultadosProfesor del diplomado de EDEM en 2024.
+
+Alexis Soubran, ponente de Constellation Orbit: resultados de las plataformas contra ventas reales
+
+Lo que reporta la plataforma y lo que sí se vendióMi charla para agencias de Constellation, en noviembre de 2026.
+
+Certificado de Google Partners a nombre de Alexis Soubran, Leadership Circle 2022
+
+Leadership Circle de Google PartnersPrograma para agencias Premier de Hispanoamérica, edición 2022.
+
 ## Lo que dicen dos personas con las que he trabajado.
 
 Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
