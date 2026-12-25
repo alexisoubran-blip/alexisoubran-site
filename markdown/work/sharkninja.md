@@ -80,7 +80,7 @@ In 2025, creators published 848 pieces of content for Shark and Ninja: 510 on Ti
 
 - Detect Pro: creator-led proof and paid amplification, driving +662% search interest. [See the video's results](https://alexisoubran.com/work/sharkninja/#detect-pro).
 
-- Shark Beauty: commerce, PR, creators, and performance working together during Buen Fin, producing +310% YoY ecommerce sales and 6.5M interactions.
+- Shark Beauty: commerce, PR, creators, and performance working together during Buen Fin, producing +310% YoY ecommerce sales.
 
 ## One video: Detect Pro
 
