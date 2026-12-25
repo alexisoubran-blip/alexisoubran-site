@@ -34,7 +34,7 @@ SharkNinja · Creator Commerce System
 
 ### How SharkNinja scaled a multi-product creator commerce system in Mexico.
 
-A creator operating system across beauty, home, and kitchen categories — built with functional storytelling, paid amplification, and Perfluencer Marketing measurement.
+Performance, analytics, influencers, social, BTL and production under one team for more than a year, across beauty, home and kitchen.
 
 Consumer goods / Beauty / HomeMexico
 

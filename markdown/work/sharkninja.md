@@ -14,7 +14,7 @@ A creator operating system across beauty, home, and kitchen categories — built
 
 Alexis Soubran, architect of the Creator Commerce System for SharkNinja
 
-ScopeConsumer goods / Beauty / Home · Mexico
+ScopePerformance, analytics, influencers, social, BTL and production · Mexico
 
 131.3Mviews
 
@@ -23,6 +23,24 @@ ScopeConsumer goods / Beauty / Home · Mexico
 8.3Minteractions
 
 6%WER avg.
+
+## Six areas, one team
+
+For more than a year, Minimalist Agency ran six areas for Shark in Mexico at the same time:
+
+- Performance: paid campaigns, from first view to purchase.
+
+- Analytics: knowing what sold and what didn't.
+
+- Influencers: choosing creators and amplifying their best content.
+
+- Social: the brand's day-to-day channels.
+
+- BTL: events, displays and launches.
+
+- Production: the content behind all of it.
+
+With everything in one team, an event could become content, the content could become an ad, and the results could shape the next decision.
 
 ## The business problem
 
@@ -85,6 +103,10 @@ Client / Category
 SharkNinja
 Consumer goods / Beauty / Home
 Mexico
+
+Duration
+
+More than a year with all six areas running together
 
 System type
 

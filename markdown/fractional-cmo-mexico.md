@@ -48,7 +48,7 @@ Selected proof
 
 +400%[Bitso app conversion growth](https://alexisoubran.com/work/bitso/) within a broader acquisition and quality optimization program.
 
-131M+[SharkNinja creator-led views](https://alexisoubran.com/work/sharkninja/) across a multi-brand influencer and commerce system.
+131M+[SharkNinja creator-led views](https://alexisoubran.com/work/sharkninja/), with six marketing areas under one team for more than a year.
 
 +43%[AMD unit sales growth](https://alexisoubran.com/work/amd/) alongside high-intent traffic and CPL efficiency work.
 
