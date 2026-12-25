@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/
 
-[Skip to content](https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/#main)
+[Ir al contenido](https://alexisoubran.com/blog/estructuras-meta-ads-segun-tu-presupuesto/#main)
 
 Meta Ads · Medición
 
@@ -130,7 +130,7 @@ Alexis Soubran
 
 Sobre el autor
 
-Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/about/).
+Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
 ## Deja de adivinar qué te vende
 

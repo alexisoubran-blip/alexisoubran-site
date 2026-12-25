@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/radiografia-del-consumidor-2026
 
-[Skip to content](https://alexisoubran.com/radiografia-del-consumidor-2026#main)
+[Ir al contenido](https://alexisoubran.com/radiografia-del-consumidor-2026#main)
 
 Edición 2026 32 entidades · 18 indicadores
 

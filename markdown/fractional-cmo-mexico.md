@@ -84,15 +84,15 @@ Google, Meta and TikTok partner through Minimalist Agency, which I lead
 
 Alexis Soubran and Laiza Martínez of SharkNinja on a Merca2.0 panel
 
-«La colaboración con Minimalist nos ha permitido adaptar nuestra estrategia global al contexto local…»
+“Working with Minimalist has allowed us to adapt our global strategy to the local context…”
 
-Laiza MartínezMarketing Director, SharkNinja México, in 2024[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
+Laiza MartínezMarketing Director, SharkNinja México, in 2024. Translated from Spanish.[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
 
-Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+I worked with Alexis and Minimalist for three years. From the start he showed a clear strategic vision, a collaborative attitude and exceptional commitment to every project. Together we achieved great results and initiatives that made a real difference for the brand.
 
 Anna SevillaEdenredInvestor · Portfolio Growth Strategist · Business Advisor
 
-Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+Alexis has a deep understanding of business needs and the digital ecosystem. His strategic direction, collaborative skills and focus on project quality make him a solid ally for teams looking for real performance.
 
 María Fernanda Vargas Ruiz V.GBMPerformance & Growth Marketing · Revenue-Driven Customer Lifecycle
 

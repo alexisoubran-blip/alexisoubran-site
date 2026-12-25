@@ -44,9 +44,9 @@ With everything in one team, an event could become content, the content could be
 
 Alexis Soubran and Laiza Martínez of SharkNinja on a Merca2.0 panel
 
-«La colaboración con Minimalist nos ha permitido adaptar nuestra estrategia global al contexto local…»
+“Working with Minimalist has allowed us to adapt our global strategy to the local context…”
 
-Laiza MartínezMarketing Director, SharkNinja México, in 2024[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
+Laiza MartínezMarketing Director, SharkNinja México, in 2024. Translated from Spanish.[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
 
 ## The business problem
 

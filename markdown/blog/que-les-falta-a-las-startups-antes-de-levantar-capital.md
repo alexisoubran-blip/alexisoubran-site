@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/
 
-[Skip to content](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#main)
+[Ir al contenido](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#main)
 
 Medición · Startups
 
@@ -140,7 +140,7 @@ Alexis Soubran
 
 Sobre el autor
 
-Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/about/).
+Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
 ## Clase gratis: ¿ChatGPT recomienda tu negocio?
 

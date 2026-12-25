@@ -440,3 +440,14 @@ body main.cx.cx.cx .cx-ticket .stub .btn.btn{background:#000!important;border-co
 .partner-badges img{display:block;height:84px;width:auto}
 .partner-badges img[src*="meta"]{height:58px}
 @media(max-width:700px){.brand-strip a,.brand-strip span{min-height:62px;padding:8px;gap:3px;flex-direction:column;flex-wrap:nowrap}.brand-strip img{height:auto;max-height:calc(var(--h)*.86)}.brand-strip a:has(img[alt="SharkNinja"]) img{height:auto;max-height:16px}.partner-badges ul{justify-content:space-between;gap:12px}.partner-badges img{height:84px}.partner-badges img[src*="meta"]{height:52px}}
+
+/* idioma */
+body .site-header .lang-sw{order:9;flex:none;display:inline-grid;place-items:center;min-width:44px;height:42px;margin-left:4px;padding:0 12px;border-radius:99px;border:1px solid rgba(255,255,255,.26);color:#fff;font-size:14px;font-weight:650;text-decoration:none}
+body .site-header .lang-sw:hover{border-color:#25f4ee;color:#25f4ee}body .site-header .lang-sw:focus-visible{outline:2px solid #25f4ee;outline-offset:3px}
+@media(min-width:901px){body .site-header .site-menu{margin-left:auto}body .site-header .site-shell{gap:10px}}
+@media(max-width:900px){body .site-header .lang-sw{order:0;margin-left:auto;height:40px;min-width:40px;padding:0 10px}body .site-header .site-shell{gap:8px}}
+html[lang^="es"] main :is(p,li,td) a[hreflang="en"]:not(.btn):not(.card):not(.text-link)::after{content:" (en inglés)";font-size:.86em;opacity:.8}
+.tr-note{margin:18px 0 0;font-size:14px;color:#b6b6b9}
+.lang-tip{position:fixed;z-index:1200;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(520px,calc(100% - 24px));display:flex;align-items:center;gap:12px;padding:12px 12px 12px 20px;border-radius:22px;background:#f2f2f5;color:#101012;box-shadow:0 20px 60px rgba(0,0,0,.6);font:500 15.5px/1.35 Inter,sans-serif}
+.lang-tip span{flex:1}.lang-tip a{flex:none;padding:12px 18px;border-radius:99px;background:#e60f4c;color:#fff!important;font-weight:650;text-decoration:none}.lang-tip button{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:#101012;font-size:22px;cursor:pointer}
+@media(max-width:760px){.lang-tip{bottom:auto;top:calc(72px + env(safe-area-inset-top));padding:8px 6px 8px 16px;font-size:14.5px;gap:8px}}

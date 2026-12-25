@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/cursos/
 
-[Skip to content](https://alexisoubran.com/cursos/#main)
+[Ir al contenido](https://alexisoubran.com/cursos/#main)
 
 # Cursos en vivo
 

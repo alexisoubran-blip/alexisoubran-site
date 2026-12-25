@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/
 
-[Skip to content](https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/#main)
+[Ir al contenido](https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/#main)
 
 TikTok · Tendencias 2027
 
@@ -210,7 +210,7 @@ PreguntaQué mirarSi va mal
 
 ¿Compran?Ventas con pixel, códigos o «¿cómo nos conociste?»Falta el siguiente paso: link, horario o precio
 
-La última fila es la que más se olvida. En Minimalist, con Edenred, las conversiones desde TikTok [subieron 259% contra el periodo anterior](https://alexisoubran.com/work/edenred/), y lo sabemos porque se estaban midiendo. Si todavía no tienes ese paso, empieza por [qué instalar primero](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#orden).
+La última fila es la que más se olvida. En Minimalist, con Edenred, las conversiones desde TikTok [subieron 259% contra el periodo anterior](https://alexisoubran.com/es/casos/edenred/), y lo sabemos porque se estaban midiendo. Si todavía no tienes ese paso, empieza por [qué instalar primero](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#orden).
 
 ## Preguntas frecuentes
 
@@ -236,7 +236,7 @@ Alexis Soubran
 
 Sobre el autor
 
-Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/about/).
+Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
 ## Que tu serie se note en ventas
 

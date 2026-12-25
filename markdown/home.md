@@ -8,7 +8,7 @@ Alexis Soubran · Strategy & growth leadership
 
 Paying for marketing and still guessing what sells? I find where the money leaks, fix it with your team and measure it against real sales.
 
-[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/#cursos)
+[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
 
 Mexico City · English, Spanish & Italian
 
@@ -228,79 +228,13 @@ Co-founder.
 Escuela de Mercadotecnia (EDEM)
 Colectivo23 / Kätedra
 
-Cursos en vivo, en español
+Courses and workshops
 
-## Deja de pagar marketing a ciegas.
+## Train your team in Mexico.
 
-Tres cursos conmigo, con tu negocio como caso. 20 lugares por grupo. Si no se juntan 5 personas, te devuelvo todo.
+I teach live, in Spanish, using your own campaigns, reports and leads.
 
-[Ver todos ↗](https://alexisoubran.com/cursos/)
-
-- [
-
-Gratis
-
-### ¿ChatGPT recomienda tu negocio?
-
-Lo revisamos en vivo con tres negocios reales. Una hora, en línea.
-
-CuándoJueves 7 de enero, 7:00 pm
-
-PrecioGratis
-
-Registrarme gratis
-
-](https://alexisoubran.com/clase-gratis/)
-
-- [
-
-Preventa
-
-### Que ChatGPT te recomiende
-
-Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
-
-Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
-
-Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
-
-Apartar mi lugar
-
-](https://alexisoubran.com/curso-geo/)
-
-- [
-
-Preventa
-
-### Deja de adivinar qué te vende
-
-Conectas Tag Manager, GA4, Google Ads y Meta para saber cuánto te cuesta cada cliente.
-
-Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
-
-Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
-
-Apartar mi lugar
-
-](https://alexisoubran.com/curso-medicion/)
-
-- [
-
-Lista de espera
-
-### Tus leads sí sirven. Se te están cayendo
-
-Marketing y ventas con la misma lista, para no perder clientes que ya pagaste.
-
-Cuándo9, 11, 16 y 18 de marzo, 7:00 a 9:00 pm
-
-Precio$4,000 MXN en preventa. Después, $6,000.
-
-Avísame cuando abra
-
-](https://alexisoubran.com/curso-leads/)
-
-[¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)
+[Workshops for companiesMeasurement, leads and sales, AI and e-commerce. On site or online.See workshops (in Spanish)](https://alexisoubran.com/workshops-empresas/)[Live coursesSmall groups of up to 20 people, starting with a free class.See courses (in Spanish)](https://alexisoubran.com/cursos/)
 
 Media, schools and events that have featured Alexis
 
@@ -372,7 +306,7 @@ Client perspectives
 
 ## From the people I've worked with.
 
-Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+I worked with Alexis and Minimalist for three years. From the start he showed a clear strategic vision, a collaborative attitude and exceptional commitment to every project. Together we achieved great results and initiatives that made a real difference for the brand.
 
 Anna Sevilla
 
@@ -380,13 +314,15 @@ Investor · Portfolio Growth Strategist · Business Advisor
 
 Edenred
 
-Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+Alexis has a deep understanding of business needs and the digital ecosystem. His strategic direction, collaborative skills and focus on project quality make him a solid ally for teams looking for real performance.
 
 María Fernanda Vargas Ruiz V.
 
 Performance & Growth Marketing · Revenue-Driven Customer Lifecycle
 
 GBM
+
+Quotes translated from Spanish.
 
 [Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
 

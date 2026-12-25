@@ -76,17 +76,18 @@
 (() => {
   if (document.querySelector('.app-tabbar')) return;
   const path = location.pathname.replace(/index\.html$/, '');
+  const es = document.documentElement.lang.startsWith('es');
   const icon = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
   const tabs = [
-    { href: '/', label: 'Home', match: p => p === '/', svg: icon('<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>') },
-    { href: '/work/', label: 'Work', match: p => p.startsWith('/work/'), svg: icon('<rect x="3.5" y="7" width="17" height="13" rx="3"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>') },
-    { href: '/insights/', label: 'Insights', match: p => p.startsWith('/insights/'), svg: icon('<path d="M5 4.5h10.5L19 8v11.5H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 7.5h4"/>') },
-    { href: 'https://wa.me/525539013827', label: 'Talk', talk: true, svg: icon('<path d="M4.5 19.5 6 15.6A8 8 0 1 1 9 18.6z"/><path d="M9.2 9.6c.3 2 1.8 3.8 4 4.6l1.2-1.1 1.9.9-.4 1.6c-3.6.2-7.6-3.4-7.7-7.4l1.6-.4.9 1.9z"/>') },
-    { label: 'More', more: true, svg: icon('<circle cx="5.5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18.5" cy="12" r="1.4"/>') }
+    { href: es ? '/es/' : '/', label: es ? 'Inicio' : 'Home', match: p => p === (es ? '/es/' : '/'), svg: icon('<path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/>') },
+    { href: es ? '/es/casos/' : '/work/', label: es ? 'Casos' : 'Work', match: p => p.startsWith(es ? '/es/casos/' : '/work/'), svg: icon('<rect x="3.5" y="7" width="17" height="13" rx="3"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3.5 12.5h17"/>') },
+    { href: es ? '/cursos/' : '/insights/', label: es ? 'Cursos' : 'Insights', match: p => es ? /^\/(cursos|curso-|clase-)/.test(p) : p.startsWith('/insights/'), svg: icon('<path d="M5 4.5h10.5L19 8v11.5H5z"/><path d="M8.5 11h7M8.5 14.5h7M8.5 7.5h4"/>') },
+    { href: 'https://wa.me/525539013827', label: es ? 'Hablemos' : 'Talk', talk: true, svg: icon('<path d="M4.5 19.5 6 15.6A8 8 0 1 1 9 18.6z"/><path d="M9.2 9.6c.3 2 1.8 3.8 4 4.6l1.2-1.1 1.9.9-.4 1.6c-3.6.2-7.6-3.4-7.7-7.4l1.6-.4.9 1.9z"/>') },
+    { label: es ? 'Más' : 'More', more: true, svg: icon('<circle cx="5.5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18.5" cy="12" r="1.4"/>') }
   ];
   const bar = document.createElement('nav');
   bar.className = 'app-tabbar';
-  bar.setAttribute('aria-label', 'App navigation');
+  bar.setAttribute('aria-label', es ? 'Navegación de la app' : 'App navigation');
   bar.innerHTML = tabs.map(t => {
     if (t.more) return `<button class="app-tab" type="button" aria-haspopup="dialog" aria-controls="app-sheet">${t.svg}<span>${t.label}</span></button>`;
     const current = t.match && t.match(path) ? ' aria-current="page"' : '';
@@ -95,8 +96,11 @@
     return `<a class="app-tab${t.talk ? ' app-tab--talk' : ''}" href="${t.href}"${current}${ext}>${ico}<span>${t.label}</span></a>`;
   }).join('');
 
-  const groups = [
-    ['Explore', [['Cursos (in Spanish)', '/cursos/'], ['Engagements', '/#what'], ['Selected work', '/work/'], ['Insights', '/insights/'], ['Blog', '/blog/'], ['GEO calculator', '/cotizador-geo/']]],
+  const groups = es ? [
+    ['Aprende', [['Clase gratis', '/clase-gratis/'], ['Cursos en vivo', '/cursos/'], ['Workshops para empresas', '/workshops-empresas/'], ['Blog', '/blog/']]],
+    ['Trabajemos juntos', [['Fractional CMO', '/es/fractional-cmo-mexico/'], ['Casos', '/es/casos/'], ['Cotizador GEO', '/cotizador-geo/'], ['Acerca de Alexis', '/es/acerca/'], ['English site', '/']]]
+  ] : [
+    ['Explore', [['Engagements', '/#what'], ['Selected work', '/work/'], ['Insights', '/insights/'], ['Fractional CMO', '/fractional-cmo-mexico/'], ['Sitio en español', '/es/']]],
     ['Alexis', [['About', '/about/'], ['Speaking & teaching', '/speaking-teaching/'], ['Press & references', '/press/'], ['Book · Oops, I Bought It', '/book/'], ['Perfluencer Marketing', '/perfluencer-marketing/']]]
   ];
   const sheet = document.createElement('div');
@@ -106,9 +110,9 @@
   sheet.setAttribute('aria-modal', 'true');
   sheet.setAttribute('aria-labelledby', 'app-sheet-title');
   sheet.innerHTML = `<div class="app-sheet-grab" aria-hidden="true"></div>
-    <div class="app-sheet-head"><h2 id="app-sheet-title">Menu</h2><button class="app-sheet-close" type="button" aria-label="Close menu">×</button></div>
+    <div class="app-sheet-head"><h2 id="app-sheet-title">${es ? 'Menú' : 'Menu'}</h2><button class="app-sheet-close" type="button" aria-label="${es ? 'Cerrar menú' : 'Close menu'}">×</button></div>
     ${groups.map(([label, links]) => `<p class="app-sheet-label">${label}</p><div class="app-sheet-group">${links.map(([t, h]) => `<a href="${h}">${t.replace(/&/g, '&amp;')}</a>`).join('')}</div>`).join('')}
-    <a class="btn" href="https://calendly.com/alexis-soubran/contact" target="_blank" rel="noopener" data-click-location="sheet_calendly">Book a diagnostic ↗</a>
+    <a class="btn" href="https://calendly.com/alexis-soubran/contact" target="_blank" rel="noopener" data-click-location="sheet_calendly">${es ? 'Agendar un diagnóstico' : 'Book a diagnostic'} ↗</a>
     <a class="btn secondary" href="mailto:alexis@minimalist.mx">alexis@minimalist.mx</a>`;
   const backdrop = document.createElement('div');
   backdrop.className = 'app-sheet-backdrop';
@@ -121,7 +125,7 @@
     cta.target = '_blank';
     cta.rel = 'noopener';
     cta.dataset.clickLocation = 'mobile_header_calendly';
-    cta.textContent = 'Book a call';
+    cta.textContent = es ? 'Agendar' : 'Book a call';
     shell.append(cta);
   }
 
@@ -169,7 +173,7 @@
   const label = el => {
     const sec = el.closest('section');
     const h = sec && sec.querySelector('h2');
-    return h ? h.textContent.trim() : 'Scrollable content';
+    return h ? h.textContent.trim() : (document.documentElement.lang.startsWith('es') ? 'Contenido desplazable' : 'Scrollable content');
   };
   const fix = () => document.querySelectorAll('.compare-wrap,.table-scroll,.profile-body,.site-home .hero-proof,.site-home .cases,.site-home .engagements,.site-home .photo-pair,.site-home .testimonials').forEach(el => {
     const scrolls = el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1;
@@ -182,4 +186,20 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
   addEventListener('load', () => { fix(); setTimeout(fix, 800); });
   addEventListener('resize', fix, { passive: true });
+})();
+
+/* Sugiere la versión en el idioma del navegador; nunca redirige. */
+(() => {
+  const cur = document.documentElement.lang.slice(0, 2), mine = (navigator.languages && navigator.languages[0] || navigator.language || '').slice(0, 2);
+  const want = mine === 'es' ? 'es' : 'en'; if (want === cur) return;
+  const alt = document.querySelector(`link[rel="alternate"][hreflang="${want}"]`); if (!alt) return;
+  const KEY = 'idioma-visto'; try { if (localStorage.getItem(KEY)) return; } catch (e) { /* sin almacenamiento */ }
+  const seen = () => { try { localStorage.setItem(KEY, '1'); } catch (e) { /* sin almacenamiento */ } };
+  const tip = document.createElement('div'); tip.className = 'lang-tip'; tip.lang = want; tip.setAttribute('role', 'region');
+  tip.setAttribute('aria-label', want === 'es' ? 'Idioma' : 'Language');
+  tip.innerHTML = want === 'es' ? '<span>Esta página también está en español.</span><a>Ver en español</a><button type="button" aria-label="Cerrar">×</button>' : '<span>This page is also available in English.</span><a>View in English</a><button type="button" aria-label="Close">×</button>';
+  const a = tip.querySelector('a'); a.href = new URL(alt.href).pathname; a.dataset.clickLocation = 'sugerencia_idioma_' + want;
+  a.addEventListener('click', seen); tip.querySelector('button').addEventListener('click', () => { seen(); tip.remove(); });
+  document.querySelectorAll('.lang-sw').forEach(x => x.addEventListener('click', seen));
+  document.body.append(tip);
 })();

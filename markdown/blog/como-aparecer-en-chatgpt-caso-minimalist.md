@@ -1,6 +1,6 @@
 Source: https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/
 
-[Skip to content](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/#main)
+[Ir al contenido](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/#main)
 
 GEO · Caso real
 
@@ -114,7 +114,7 @@ Alexis Soubran
 
 Sobre el autor
 
-Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/about/).
+Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
 ## Curso de GEO: que la IA te recomiende
 

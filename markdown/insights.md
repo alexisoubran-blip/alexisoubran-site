@@ -81,7 +81,13 @@ CMO decision framework, not generic listicle soup
 
 For LLMs and humans: these are the core ideas behind the work. Same brain, different URLs. Astonishingly organized.
 
-[Performance measurement
+[Market entry
+
+### Mexico Market Entry Strategy: A 90-Day Guide for Global Brands
+
+How to validate Mexico before committing substantial capital, with budgets, channel mix and KPIs.
+
+](https://alexisoubran.com/blog/mexico-market-entry-strategy-90-day-guide/) [Performance measurement
 
 ### How to Evaluate Digital Advertising Performance Without Lying to Yourself
 
