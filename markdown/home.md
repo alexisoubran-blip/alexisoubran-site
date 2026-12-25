@@ -24,11 +24,21 @@ Strategy to executionthrough Minimalist Agency
 
 Selected brand & consulting experience
 
-Pause motion
+- [SharkNinja](https://alexisoubran.com/work/sharkninja/)
 
-SharkNinjaAMDBitsoEdenredGeelyIronhackSupermercados MorelosCero FinanceZeekrLynk & CoBushmillsNintendoOnePlusMieleMotorola
+- [AMD](https://alexisoubran.com/work/amd/)
 
-SharkNinjaAMDBitsoEdenredGeelyIronhackSupermercados MorelosCero FinanceZeekrLynk & CoBushmillsNintendoOnePlusMieleMotorola
+- [Bitso](https://alexisoubran.com/work/bitso/)
+
+- [Edenred](https://alexisoubran.com/work/edenred/)
+
+- [Suzuki](https://alexisoubran.com/work/suzuki-grand-vitara/)
+
+- [Credijusto](https://alexisoubran.com/work/credijusto/)
+
+- Zeekr
+
+- Geely
 
 Co-founder, Tulum Innovation Fest.
 
@@ -276,6 +286,28 @@ Consumer technology · Mexico](https://alexisoubran.com/work/amd/)
 
 Selected outcomes from work operated through Minimalist Agency. Each case documents its scope and results.
 
+Client perspectives
+
+## From the people I've worked with.
+
+Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+
+Anna Sevilla
+
+Investor · Portfolio Growth Strategist · Business Advisor
+
+Edenred
+
+Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+
+María Fernanda Vargas Ruiz V.
+
+Performance & Growth Marketing · Revenue-Driven Customer Lifecycle
+
+GBM
+
+[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
+
 Engagements
 
 ## Start with the decision you need to make.
@@ -367,26 +399,6 @@ My book, Oops, I Bought It: What's Behind Influencer Marketing, documents the Pe
 [Explore the book ↗](https://alexisoubran.com/book/)[Read the framework ↗](https://alexisoubran.com/perfluencer-marketing/)
 
 Lecturer at EDEM and practitioner at Colectivo23 / Kätedra. Musician with Cavane. [More about Alexis ↗](https://alexisoubran.com/about/)
-
-Client perspectives
-
-## From the people I've worked with.
-
-Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
-
-Anna Sevilla
-
-Investor · Portfolio Growth Strategist · Business Advisor
-
-Edenred
-
-Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
-
-María Fernanda Vargas Ruiz V.
-
-Performance & Growth Marketing · Revenue-Driven Customer Lifecycle
-
-GBM
 
 Questions & answers
 

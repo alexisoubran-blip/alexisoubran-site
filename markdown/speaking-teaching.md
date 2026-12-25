@@ -86,14 +86,6 @@ Active professional media-buying credential. The recertification window is open 
 
 Active
 
-Historical
-
-### Google Ads Apps Certification
-
-Previously held Google Ads Apps Certification. The credential expired in August 2025 and is treated here as historical rather than active.
-
-Expired · not presented as current
-
 ## Teaching notes
 
 [Growth intelligence

@@ -54,6 +54,36 @@ Selected proof
 
 B2B[Edenred performance work](https://alexisoubran.com/work/edenred/) connecting paid social with conversion outcomes.
 
+Client perspectives
+
+## From the people I've worked with.
+
+- [SharkNinja](https://alexisoubran.com/work/sharkninja/)
+
+- [AMD](https://alexisoubran.com/work/amd/)
+
+- [Bitso](https://alexisoubran.com/work/bitso/)
+
+- [Edenred](https://alexisoubran.com/work/edenred/)
+
+- [Suzuki](https://alexisoubran.com/work/suzuki-grand-vitara/)
+
+- [Credijusto](https://alexisoubran.com/work/credijusto/)
+
+- Zeekr
+
+- Geely
+
+Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
+
+Anna SevillaEdenredInvestor · Portfolio Growth Strategist · Business Advisor
+
+Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosistema digital. Su dirección estratégica, capacidad colaborativa y enfoque en calidad de proyecto lo convierten en un aliado sólido para equipos que buscan performance real.
+
+María Fernanda Vargas Ruiz V.GBMPerformance & Growth Marketing · Revenue-Driven Customer Lifecycle
+
+[Book a strategy call](https://calendly.com/alexis-soubran/contact) [View selected work](https://alexisoubran.com/work/)
+
 Operating model
 
 ## The first 90 days.
