@@ -32,7 +32,7 @@ Selected brand & consulting experience
 
 - [Edenred](https://alexisoubran.com/work/edenred/)
 
-- [Suzuki](https://alexisoubran.com/work/suzuki-grand-vitara/)
+- GBM
 
 - [Credijusto](https://alexisoubran.com/work/credijusto/)
 
