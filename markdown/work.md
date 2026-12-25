@@ -34,7 +34,7 @@ SharkNinja · Creator Commerce System
 
 ### How SharkNinja scaled a multi-product creator commerce system in Mexico.
 
-Performance, analytics, influencers, social, BTL and production under one team for more than a year, across beauty, home and kitchen.
+Performance, analytics, influencers, social, BTL and production under one team, from 2024 to 2026, across beauty, home and kitchen.
 
 Consumer goods / Beauty / HomeMexico
 

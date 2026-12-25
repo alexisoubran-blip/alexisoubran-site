@@ -16,9 +16,9 @@ Alexis Soubran, architect of the Creator Commerce System for SharkNinja
 
 ScopePerformance, analytics, influencers, social, BTL and production · Mexico
 
-131.3Mviews
+131.3Mviews in 2025
 
-118.2Mreach
+848pieces of creator content
 
 8.3Minteractions
 
@@ -26,7 +26,7 @@ ScopePerformance, analytics, influencers, social, BTL and production · Mexico
 
 ## Six areas, one team
 
-For more than a year, Minimalist Agency ran six areas for Shark in Mexico at the same time:
+Minimalist Agency worked with SharkNinja in Mexico from January 2024 to February 2026. For more than a year of that time, we ran six areas at once for Shark:
 
 - Performance: paid campaigns, from first view to purchase.
 
@@ -41,6 +41,12 @@ For more than a year, Minimalist Agency ran six areas for Shark in Mexico at the
 - Production: the content behind all of it.
 
 With everything in one team, an event could become content, the content could become an ad, and the results could shape the next decision.
+
+Alexis Soubran and Laiza Martínez of SharkNinja on a Merca2.0 panel
+
+«La colaboración con Minimalist nos ha permitido adaptar nuestra estrategia global al contexto local…»
+
+Laiza MartínezMarketing Director, SharkNinja México, in 2024[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
 
 ## The business problem
 
@@ -68,7 +74,7 @@ For Shark Beauty, the system also worked off-screen: a brand ambassador, launch 
 
 ## The results
 
-The public case closed with 131.3M views, 118.2M reach, 8.3M real interactions, and a 6% weighted engagement rate. That matters because the system did not just create visibility; it created repeatable rules for deciding which creators, products, and narratives deserved more budget.
+In 2025, creators published 848 pieces of content for Shark and Ninja: 510 on TikTok, 314 Reels, 20 on YouTube and 4 on Facebook. Together they reached 131.3M views, 118.2M reach, 8.3M real interactions, and a 6% weighted engagement rate. That matters because the system did not just create visibility; it created repeatable rules for deciding which creators, products, and narratives deserved more budget.
 
 - CryoGlow: full-funnel TikTok and influencer architecture, reaching a $21.7 CPA.
 
@@ -104,9 +110,9 @@ SharkNinja
 Consumer goods / Beauty / Home
 Mexico
 
-Duration
+Dates
 
-More than a year with all six areas running together
+January 2024 to February 2026
 
 System type
 

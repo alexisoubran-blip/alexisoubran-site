@@ -48,7 +48,7 @@ Selected proof
 
 +400%[Bitso app conversion growth](https://alexisoubran.com/work/bitso/) within a broader acquisition and quality optimization program.
 
-131M+[SharkNinja creator-led views](https://alexisoubran.com/work/sharkninja/), with six marketing areas under one team for more than a year.
+131M+[SharkNinja creator-led views](https://alexisoubran.com/work/sharkninja/) in 2025, with six marketing areas under one team.
 
 +43%[AMD unit sales growth](https://alexisoubran.com/work/amd/) alongside high-intent traffic and CPL efficiency work.
 
@@ -73,6 +73,12 @@ Client perspectives
 - Zeekr
 
 - Geely
+
+Alexis Soubran and Laiza Martínez of SharkNinja on a Merca2.0 panel
+
+«La colaboración con Minimalist nos ha permitido adaptar nuestra estrategia global al contexto local…»
+
+Laiza MartínezMarketing Director, SharkNinja México, in 2024[After our panel at the Merca2.0 congress ↗](https://www.minimalist.mx/blog/minimalist-y-sharkninja-congreso-merca20)
 
 Tuve la oportunidad de colaborar con Alexis y Minimalist durante tres años. Desde el inicio demostró una visión estratégica clara, actitud colaborativa y compromiso excepcional con cada proyecto. Juntos alcanzamos grandes resultados e iniciativas que marcaron una diferencia real para la marca.
 
