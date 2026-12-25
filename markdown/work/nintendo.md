@@ -12,7 +12,7 @@ In July 2017 I worked on the ground for Nintendo in Mexico, activating Mario Kar
 
 [Book a diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
-Alexis Soubran in 2017 beside a Nintendo Switch demo station and a Mario Kart 8 Deluxe display Expo Santa Fe México, July 2017
+Four visitors playing with Joy-Con controllers at a red Nintendo Switch demo station Visitors playing at the Nintendo Switch demo station
 
 ## The moment
 
@@ -21,6 +21,8 @@ Nintendo Switch had been on sale for only a few months. Mario Kart 8 Deluxe arri
 ## What I did
 
 I ran the on-site activation for both games: demo stations, screens and displays where visitors could play.
+
+Alexis Soubran in 2017 beside a Nintendo Switch demo station and a Mario Kart 8 Deluxe display Me at Expo Santa Fe México, July 2017
 
 ## What I took from it
 

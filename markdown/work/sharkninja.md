@@ -44,6 +44,10 @@ The creative rule was simple: if the product benefit could not be seen in the fr
 
 Creator assets were not treated as organic posts with a media boost. They became performance assets: segmented, tested, amplified, and read against engagement quality, search lift, CPA, and conversion behavior.
 
+### 4. Physical experiences built to be shared
+
+For Shark Beauty, the system also worked off-screen: a brand ambassador, launch events, retail displays, a drone show and TV. Each event was planned to give creators something worth filming, so the experience kept working after it ended.
+
 ## The results
 
 The public case closed with 131.3M views, 118.2M reach, 8.3M real interactions, and a 6% weighted engagement rate. That matters because the system did not just create visibility; it created repeatable rules for deciding which creators, products, and narratives deserved more budget.

@@ -124,7 +124,7 @@ B2B fintech / LendingMexico
 
 -16%CPA
 
-](https://alexisoubran.com/work/credijusto/) [  Nintendo Switch demo station and Mario Kart 8 Deluxe display, Mexico City, 2017
+](https://alexisoubran.com/work/credijusto/) [  Visitors playing at a Nintendo Switch demo station
 
 Nintendo · Brand activation
 
