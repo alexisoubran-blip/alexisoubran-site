@@ -104,13 +104,25 @@ News coverage ahead of Tulum Innovation Fest 2026.
 
 Professional record: Identifies him as the festival’s CMO and part of the Whale Tank mentoring team.
 
-YouScan · Publication date not shown
+YouScan · 2026-06-24
+
+### [How Latin America built Tim Payne’s viral rise](https://youscan.io/blog/tim-payne-latin-america-virality/)
+
+Social listening study written by Alexis Soubran as a YouScan ambassador, with YouScan data.
+
+YouScan · 2026-04-20
 
 ### [Mundial 2026 en México](https://youscan.io/es/blog/mundial-2026-en-mexico/)
 
 Social listening analysis of the 2026 World Cup in Mexico, written by Alexis.
 
 Professional record: Credits him as author and lists him as a YouScan ambassador.
+
+YouScan · 2026-01-20
+
+### [Stranger Things in Mexico](https://youscan.io/blog/stranger-things-in-mexico/)
+
+Social listening study of the series finale in Mexico, written by Alexis Soubran with YouScan data.
 
 Cultura Colectiva · 2025-12-02
 

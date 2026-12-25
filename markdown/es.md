@@ -56,8 +56,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 
 ### Marcas y proyectos de clientes
 
-- Airbnb
-
 - AMD
 
 - Atelier Central
@@ -188,8 +186,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 
 - Stradia
 
-- Suzuki
-
 - Tecnoweb
 
 - Televisa
@@ -197,8 +193,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 - Temposatis
 
 - Thermo Fisher Scientific
-
-- Uber Eats
 
 - Vest
 
@@ -480,7 +474,7 @@ Mi libro, Oops, I Bought It: What's Behind Influencer Marketing, explica el mét
 
 [Ver el libro ↗](https://alexisoubran.com/book/)[Leer el método ↗](https://alexisoubran.com/perfluencer-marketing/)
 
-Doy clases en EDEM y en Colectivo23 / Kätedra. Toco en Cavane. [Más sobre mí ↗](https://alexisoubran.com/es/acerca/)
+Embajador de YouScan. Escribí sus análisis del [Mundial 2026 en México](https://youscan.io/es/blog/mundial-2026-en-mexico/), [Tim Payne](https://youscan.io/blog/tim-payne-latin-america-virality/) y [Stranger Things en México](https://youscan.io/blog/stranger-things-in-mexico/). Doy clases en EDEM y en Colectivo23 / Kätedra. Toco en Cavane. [Más sobre mí ↗](https://alexisoubran.com/es/acerca/)
 
 Preguntas y respuestas
 

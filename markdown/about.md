@@ -214,8 +214,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 
 ### Brands & client projects
 
-- Airbnb
-
 - AMD
 
 - Atelier Central
@@ -346,8 +344,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 
 - Stradia
 
-- Suzuki
-
 - Tecnoweb
 
 - Televisa
@@ -355,8 +351,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 - Temposatis
 
 - Thermo Fisher Scientific
-
-- Uber Eats
 
 - Vest
 

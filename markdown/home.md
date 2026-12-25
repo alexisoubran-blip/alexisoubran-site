@@ -56,8 +56,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 
 ### Brands & client projects
 
-- Airbnb
-
 - AMD
 
 - Atelier Central
@@ -188,8 +186,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 
 - Stradia
 
-- Suzuki
-
 - Tecnoweb
 
 - Televisa
@@ -197,8 +193,6 @@ Selected engagements across my career and Minimalist Agency. Scope and dates var
 - Temposatis
 
 - Thermo Fisher Scientific
-
-- Uber Eats
 
 - Vest
 
@@ -416,7 +410,7 @@ My book, Oops, I Bought It: What's Behind Influencer Marketing, documents the Pe
 
 [Explore the book ↗](https://alexisoubran.com/book/)[Read the framework ↗](https://alexisoubran.com/perfluencer-marketing/)
 
-Lecturer at EDEM and practitioner at Colectivo23 / Kätedra. Musician with Cavane. [More about Alexis ↗](https://alexisoubran.com/about/)
+YouScan ambassador. I wrote its studies on [Tim Payne’s viral rise](https://youscan.io/blog/tim-payne-latin-america-virality/), [Stranger Things in Mexico](https://youscan.io/blog/stranger-things-in-mexico/) and the [2026 World Cup](https://youscan.io/es/blog/mundial-2026-en-mexico/) (in Spanish). Lecturer at EDEM and practitioner at Colectivo23 / Kätedra. Musician with Cavane. [More about Alexis ↗](https://alexisoubran.com/about/)
 
 Questions & answers
 

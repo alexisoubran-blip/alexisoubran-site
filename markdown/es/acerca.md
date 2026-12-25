@@ -214,8 +214,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 
 ### Marcas y proyectos de clientes
 
-- Airbnb
-
 - AMD
 
 - Atelier Central
@@ -346,8 +344,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 
 - Stradia
 
-- Suzuki
-
 - Tecnoweb
 
 - Televisa
@@ -355,8 +351,6 @@ Proyectos de mi carrera y de Minimalist Agency. El alcance y las fechas cambian 
 - Temposatis
 
 - Thermo Fisher Scientific
-
-- Uber Eats
 
 - Vest
 
