@@ -350,3 +350,4 @@ body .cx.cx section.cx-case{margin:0;border-radius:34px}
 .cx-set .cx-img{display:flex;align-items:center;gap:14px}.cx-set .cx-img img{display:block;height:calc(var(--h)*1.3);width:auto;max-width:none}
 @media(max-width:700px){.cx-set .cx-img{gap:10px}.cx-set .cx-img img{height:var(--h)}}
 .cx-set .cx-img img[src*="edenred"]{height:46px}@media(max-width:700px){.cx-set .cx-img img[src*="edenred"]{height:36px}}
+.cx .cx-chat[data-s=meta] .cx-camps .cb .k{color:#101012!important}
