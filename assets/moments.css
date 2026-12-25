@@ -24,3 +24,5 @@
 .media-wall .l-asem,.media-wall .l-youscan,.media-wall .l-cultura-colectiva{height:38px}.media-wall .l-edem{height:46px}
 .media-wall b{font-family:var(--display,inherit);font-size:24px;letter-spacing:-.04em;line-height:1}
 @media(max-width:760px){.media-wall ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px}.media-wall img[class]{height:auto;max-height:34px;max-width:100%}.media-wall b{font-size:16.5px}}
+
+@media(min-width:1000px){.media-strip .media-wall ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));justify-items:center}.media-strip .media-wall li:nth-child(5n+1){justify-self:start}.media-strip .media-wall li:nth-child(5n){justify-self:end}}

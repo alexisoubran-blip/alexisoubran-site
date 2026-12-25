@@ -22,7 +22,7 @@
 }
 
 /* ---------- Ground: deep void with fixed spectral light ---------- */
-html{background:var(--void)}
+html{background:var(--void);overflow-x:clip}
 body.site-page,body.site-home{background:var(--void);color:var(--bone)}
 body.site-page::before,body.site-home::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
   background:

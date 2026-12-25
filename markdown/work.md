@@ -218,7 +218,9 @@ NC CPA, NC ROAS, cohorts, MER, contribution by channel role, experiment logs.
 
 Consumer tech, automotive, fintech, ecommerce, B2B, beauty, retail, food, wine, pet care, and healthcare-adjacent categories.
 
-SharkNinjaAMDBitsoEdenredSuzukiZeekrLynk & CoGeelyUber EatsAirbnbMieleNintendoMotorolaBimboPetcoThermo Fisher ScientificReebokOnePlusRoyal CaninSabadellTelevisaBroxelCasillero del DiabloCredijustoHiPP OrganicCasa CuervoSEIMAGBMConcha y Toro
+SharkNinjaAMDBitsoEdenredZeekrLynk & CoGeelyMieleNintendoMotorolaBimboPetcoThermo Fisher ScientificReebokOnePlusRoyal CaninSabadellTelevisaBroxelCasillero del DiabloCredijustoHiPP OrganicCasa CuervoSEIMAGBMConcha y Toro
+
+See the approach by category: [automotive growth in Mexico](https://alexisoubran.com/automotive-growth-strategy-mexico/) and [consumer tech growth in Mexico](https://alexisoubran.com/consumer-tech-growth-mexico/).
 
 ## Need a system, not another campaign calendar?
 
