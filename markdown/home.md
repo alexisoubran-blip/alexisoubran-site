@@ -24,21 +24,29 @@ Strategy to executionthrough Minimalist Agency
 
 Selected brand & consulting experience
 
-- [SharkNinja](https://alexisoubran.com/work/sharkninja/)
+- [ SharkNinja ](https://alexisoubran.com/work/sharkninja/)
 
-- [Nintendo](https://alexisoubran.com/work/nintendo/)
+- [ Nintendo ](https://alexisoubran.com/work/nintendo/)
 
-- [AMD](https://alexisoubran.com/work/amd/)
+- [ AMD ](https://alexisoubran.com/work/amd/)
 
-- [Bitso](https://alexisoubran.com/work/bitso/)
+- [ Bitso ](https://alexisoubran.com/work/bitso/)
 
-- [Edenred](https://alexisoubran.com/work/edenred/)
+- [ Edenred ](https://alexisoubran.com/work/edenred/)
 
-- GBM
+-  GBM
 
-- Zeekr
+-  Zeekr
 
-- Geely
+-  Geely
+
+Google, Meta and TikTok partner through Minimalist Agency, which I lead
+
+-  Google Partner Premier 2026
+
+-  Meta Business Partner
+
+-  TikTok Agency Partner
 
 Co-founder, Tulum Innovation Fest.
 

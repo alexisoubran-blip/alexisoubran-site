@@ -38,7 +38,7 @@ Del clic al mensaje, y del mensaje a la venta. Con eso ya sabes a dónde mover t
 
 Marcas con las que he trabajado
 
-SharkNinjaNintendoBitsoEdenredGBMZeekr
+SharkNinja  Nintendo  Bitso  Edenred  GBM  Zeekr
 
 Google Premier PartnerMinimalist, la agencia que dirijo
 

@@ -429,3 +429,14 @@ body main.cx.cx.cx .cx-ticket .stub .btn.btn{background:#000!important;border-co
 @media(max-width:700px){.quote-grid{grid-template-columns:1fr}.brand-strip{gap:8px}.brand-strip a,.brand-strip span{font-size:14px;min-height:48px;padding:6px 4px}}
 
 .laiza{margin:34px 0;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:26px;align-items:center;padding:22px;border:1px solid var(--border-soft,rgba(255,255,255,.12));border-radius:22px}.laiza img{width:100%;height:auto;border-radius:14px;display:block}.laiza blockquote{margin:0 0 16px;padding:0;border:0;font-size:20px;line-height:1.5}.laiza figcaption{display:grid;gap:4px;font-size:14px}@media(max-width:760px){.laiza{grid-template-columns:1fr;padding:18px}.laiza blockquote{font-size:18px}}
+
+.brand-strip a,.brand-strip span{gap:8px;flex-wrap:wrap;min-height:68px}
+.brand-strip img{display:block;height:var(--h);width:auto;max-width:100%;object-fit:contain}
+.brand-strip a:has(img[alt="SharkNinja"]) img{height:calc(var(--h) - 3px)}
+.partner-badges{margin-top:26px}
+.partner-badges p{margin:0 0 14px;font-size:14px;color:#b6b6b9}
+.partner-badges ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.partner-badges li{margin:0}
+.partner-badges img{display:block;height:84px;width:auto}
+.partner-badges img[src*="meta"]{height:58px}
+@media(max-width:700px){.brand-strip a,.brand-strip span{min-height:62px;padding:8px;gap:3px;flex-direction:column;flex-wrap:nowrap}.brand-strip img{height:auto;max-height:calc(var(--h)*.86)}.brand-strip a:has(img[alt="SharkNinja"]) img{height:auto;max-height:16px}.partner-badges ul{justify-content:space-between;gap:12px}.partner-badges img{height:84px}.partner-badges img[src*="meta"]{height:52px}}
