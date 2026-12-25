@@ -335,3 +335,6 @@ body .cx.cx section.cx-case{margin:0;border-radius:34px}
 @media(min-width:901px){body main.cx:has([data-camps]) h1{font-size:clamp(44px,min(5vw,10.2vh),74px)}}
 @media(max-height:700px) and (min-width:901px){.cx-panel{position:relative;top:0}}
 @media(prefers-reduced-motion:reduce){.cx-view{position:absolute;inset:0 0 auto}.cx-beat{min-height:0;padding:44px 0;align-items:flex-start}.cx-beat .in{width:min(100%,720px)}.cx-tags{display:none}.cx-mq-t{flex-wrap:wrap;width:auto}.cx-set{flex-wrap:wrap;justify-content:center;padding:0 24px;gap:28px 48px;flex:1}.cx-pause{display:none}.cx-mq{-webkit-mask:none;mask:none}.cx-panel{position:relative;top:0}}
+
+.cx-set .cx-marca{font-size:28px;font-weight:700;letter-spacing:-.02em;color:#ededf0;white-space:nowrap}
+@media(max-width:700px){.cx-set .cx-marca{font-size:22px}}

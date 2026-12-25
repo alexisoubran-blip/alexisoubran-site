@@ -32,6 +32,8 @@ Te llevas la lista de lo que puedes revisar en tu negocio esa misma semana.
 
 Marcas con las que he trabajado
 
+SharkNinjaNintendoBitsoEdenredGBMZeekr
+
 Google Premier PartnerMinimalist, la agencia que dirijo
 
 Meta Business PartnerMinimalist, la agencia que dirijo

@@ -60,6 +60,8 @@ Client perspectives
 
 - [SharkNinja](https://alexisoubran.com/work/sharkninja/)
 
+- Nintendo
+
 - [AMD](https://alexisoubran.com/work/amd/)
 
 - [Bitso](https://alexisoubran.com/work/bitso/)
@@ -67,8 +69,6 @@ Client perspectives
 - [Edenred](https://alexisoubran.com/work/edenred/)
 
 - GBM
-
-- [Credijusto](https://alexisoubran.com/work/credijusto/)
 
 - Zeekr
 

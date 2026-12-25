@@ -46,6 +46,8 @@ En el curso armas lo que hace falta para que ese nombre pueda ser el tuyo.
 
 Marcas con las que he trabajado
 
+SharkNinjaNintendoBitsoEdenredGBMZeekr
+
 Google Premier PartnerMinimalist, la agencia que dirijo
 
 Meta Business PartnerMinimalist, la agencia que dirijo

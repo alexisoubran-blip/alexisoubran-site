@@ -38,6 +38,8 @@ Del clic al mensaje, y del mensaje a la venta. Con eso ya sabes a dónde mover t
 
 Marcas con las que he trabajado
 
+SharkNinjaNintendoBitsoEdenredGBMZeekr
+
 Google Premier PartnerMinimalist, la agencia que dirijo
 
 Meta Business PartnerMinimalist, la agencia que dirijo
