@@ -68,6 +68,14 @@ Qué haría yoLee los comentarios un mes antes de participar.
 
 Lo que TikTok te ofreceSymphony
 
+[ Portada del video de Alexis Soubran: La época del interest media Ver video](https://www.tiktok.com/@alexis_soub/video/7511561006133398791)
+
+### De ver a tus amigos a ver lo que te interesa
+
+Lo platiqué en este video en junio de 2025. Ya no entras a TikTok a ver qué hacen tus amigos: entras a ver lo que te interesa. A eso se le llama interest media.
+
+Para tu marca cambia algo importante: muchas personas te van a ver sin saber quién eres. Cada video tiene que entenderse solo.
+
 ## Qué tanto creerle a TikTok
 
 Fíjate en la última línea de cada tarjeta. TikTok hace el pronóstico y también vende la herramienta para aprovecharlo. Eso no lo vuelve falso, pero sí es la opinión de quien vende.

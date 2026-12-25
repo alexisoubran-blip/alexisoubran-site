@@ -82,6 +82,16 @@ $1,667te cuesta un cliente, solo en anuncios
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
+[ Portada del video de Alexis Soubran: ¿Cuánto es un buen ROAS? Ver video](https://www.tiktok.com/@alexis_soub/video/7510755122910170386)
+
+## ¿Cuánto es un buen ROAS?
+
+Compararte con el promedio es como medir tu salud contra el peso promedio de un ser humano. Le falta contexto.
+
+El ROAS es cuánto vendes por cada peso que pones en anuncios. Un 3 a 1 puede ser muy bueno para un negocio y una pérdida para otro: depende de tus costos y de tu margen.
+
+Por eso en el curso trabajamos con tus números, no con los de alguien más.
+
 ## Así trabajamos la medición en la agencia.
 
 En estas tres campañas de Minimalist, la agencia que dirijo, conectar bien los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
@@ -162,7 +172,7 @@ Alexis Soubran con micrófono en el escenario de Merca2.0
 
 Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
-Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
 Este curso lo imparto yo, de principio a fin. Si me escribes, también te contesto yo.
 

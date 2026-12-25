@@ -66,7 +66,7 @@ Alexis Soubran con micrófono en el escenario de Merca2.0
 
 Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
-Doy clases en la Escuela de Mercadotecnia, en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
 La clase la imparto yo, en vivo. Trae tu negocio y tus dudas.
 
