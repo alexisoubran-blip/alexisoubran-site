@@ -75,10 +75,20 @@
     let n = 0; const t = RM ? 0 : setInterval(() => { if (document.hidden) return; set(box.dataset.s === 'hoy' ? 'meta' : 'hoy'); if (++n > 4) clearInterval(t); }, 4200);
     btn.forEach(b => b.addEventListener('click', () => { clearInterval(t); set(b.dataset.to); }));
     if (!RM && matchMedia('(pointer: fine)').matches) $('.cx-hero').addEventListener('pointermove', e => { box.style.setProperty('--ry', (e.clientX / innerWidth - .5) * 9 + 'deg'); box.style.setProperty('--rx', (.5 - e.clientY / innerHeight) * 7 + 'deg'); });
+    if (!$('#c-gasto')) return;
     const ids = ['c-gasto', 'c-msj', 'c-ventas'].map(i => document.getElementById(i)), out = $$('.cx-calc strong'), num = i => +(i.value || i.placeholder).replace(/\D/g, '') || 0, mx = v => '$' + Math.round(v).toLocaleString('es-MX');
     const fit = !CSS.supports('field-sizing', 'content'); let sent = false;
     const calc = () => { const [g, m, v] = ids.map(num); out[0].textContent = m ? mx(g / m) : '—'; out[1].textContent = v ? mx(g / v) : '—'; out[2].textContent = m && v <= m ? Math.round(v / m * 100) + '%' : '—'; if (fit) ids.forEach(i => { i.style.width = Math.max(3, (i.value || i.placeholder).length * .62 + .5) + 'em'; }); };
     ids.forEach(i => i.addEventListener('input', () => { const d = i.value.replace(/\D/g, '').slice(0, 9); i.value = d ? (+d).toLocaleString('es-MX') : ''; calc(); if (!sent) { sent = true; track('curso_medicion_calculadora'); } })); calc();
+  })();
+
+  /* ---------- Curso de leads: cuántos se caen ---------- */
+  (() => {
+    const ids = ['l-leads', 'l-hablo', 'l-ventas'].map(i => document.getElementById(i)); if (!ids[0]) return;
+    const out = $$('.cx-calc strong'), num = i => +(i.value || i.placeholder).replace(/\D/g, '') || 0, f = v => v.toLocaleString('es-MX'); let sent = false;
+    const fit = !CSS.supports('field-sizing', 'content');
+    const calc = () => { const [l, h, v] = ids.map(num), ok = h > 0 && h <= l && v <= h; out[0].textContent = h <= l ? f(l - h) : '—'; out[1].textContent = ok ? f(Math.round((l - h) * v / h)) : '—'; out[2].textContent = ok ? Math.round(v / h * 100) + '%' : '—'; if (fit) ids.forEach(i => { i.style.width = Math.max(3, (i.value || i.placeholder).length * .62 + .5) + 'em'; }); };
+    ids.forEach(i => i.addEventListener('input', () => { const d = i.value.replace(/\D/g, '').slice(0, 7); i.value = d ? (+d).toLocaleString('es-MX') : ''; calc(); if (!sent) { sent = true; track('curso_leads_calculadora'); } })); calc();
   })();
 
   /* ---------- Barra fija de escritorio ---------- */
