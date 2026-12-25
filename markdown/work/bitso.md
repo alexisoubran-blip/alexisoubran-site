@@ -10,7 +10,7 @@ Bitso · Mobile Acquisition Quality System
 
 A UAC + Firebase acquisition architecture optimized toward post-install quality, registered users, and active funding behavior.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, architect of the Mobile Acquisition Quality System for Bitso
 
@@ -88,6 +88,6 @@ Useful for
 
 Campaigns end. Systems compound. Annoying for agencies. Useful for EBITDA.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

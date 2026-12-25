@@ -10,7 +10,7 @@ AMD · Retail Intent Engine
 
 A performance-first paid media architecture designed to convert platform attention into measurable retailer intent — using Click eTailer signals, in-market audiences, and creative built for clarity.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, Revenue Systems Operator for global brands in Mexico and LATAM
 
@@ -94,6 +94,6 @@ Brands that sell through third-party retailers and need media to create measurab
 
 Useful when your conversion path includes retailers, marketplaces, distributors, dealers, or other wonderful places where attribution goes to die.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

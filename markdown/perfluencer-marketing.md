@@ -240,6 +240,6 @@ Start by auditing your creator spend, content library, paid amplification setup,
 
 For global brands entering or scaling in Mexico + LATAM that need creator content tied to revenue, not screenshot applause.
 
-[Book a Revenue Systems Diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

@@ -456,3 +456,7 @@ html[lang^="es"] main :is(p,li,td) a[hreflang="en"]:not(.btn):not(.card):not(.te
 .site-home .testimonial-meta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;align-items:center;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
 .site-home .testimonial-name{grid-column:1;font-size:19px;line-height:1.3;font-weight:700;color:#fff}.site-home .testimonial-role{grid-column:1;font-size:15px;line-height:1.4;color:#c4c4c7}
 .site-home .t-logo{grid-column:2;grid-row:1/3;display:block;width:auto;height:26px}.site-home .t-edenred{height:52px}
+
+/* diagnóstico: duración y precio */
+.site-home .engagement .eng-meta{font-size:15px;font-weight:700;color:#fff;margin:6px 0 12px}
+.site-home .hero-note strong{color:#fff}.site-home .hero-note+.hero-note{margin-top:6px}

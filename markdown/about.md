@@ -10,7 +10,7 @@ About Alexis Soubran
 
 I operate at the layer where GTM strategy, paid media, creators, production, CRM, and measurement become one commercial system — not six disconnected workstreams pretending to be alignment.
 
-[Book a Revenue Systems Diagnostic](https://calendly.com/alexis-soubran/contact) [See case studies](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [See case studies](https://alexisoubran.com/work/)
 
 Based in Mexico City Languages English, Spanish, Italian Currently CEO & Partner, Minimalist Agency
 
@@ -504,6 +504,6 @@ Led a tracking and go-to-market workshop for the Whale Tank startups.
 
 For CMOs, Country Managers, and Growth Leads entering or scaling in Mexico + LATAM who need better demand signals, better budget decisions, and less marketing theater.
 
-[Book a Revenue Systems Diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

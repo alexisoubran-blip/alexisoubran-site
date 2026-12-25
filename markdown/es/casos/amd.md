@@ -10,7 +10,7 @@ AMD · Clics que llegan a la tienda
 
 Anuncios pensados para llevar a la gente a la tienda y poder medirlo: el clic hacia la tienda como señal, audiencias que ya buscaban comprar y contenido fácil de entender.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
 
 Alexis Soubran, Fractional CMO para marcas en México y LATAM
 
@@ -94,6 +94,6 @@ Marcas que venden en tiendas de terceros y necesitan que sus anuncios generen de
 
 Sirve cuando vendes en tiendas, marketplaces o distribuidores, donde es difícil saber qué anuncio trajo la venta.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

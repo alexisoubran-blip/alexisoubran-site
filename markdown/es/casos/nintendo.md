@@ -10,7 +10,7 @@ Nintendo · Activación de marca
 
 En julio de 2017 trabajé en piso para Nintendo en México, con la activación de Mario Kart 8 Deluxe y ARMS en el nuevo Nintendo Switch.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
 
 Cuatro visitantes juegan con controles Joy-Con en una estación roja de Nintendo Switch Visitantes jugando en la estación de Nintendo Switch
 
@@ -54,6 +54,6 @@ Ciudad de México, julio de 2017
 
 Planeemos cómo la experiencia, los creadores y los anuncios trabajan juntos.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

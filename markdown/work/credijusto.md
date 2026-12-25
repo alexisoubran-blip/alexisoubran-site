@@ -10,7 +10,7 @@ Credijusto · Fintech Revenue Efficiency System
 
 A lending-category performance system built around conversion value, CPA discipline, and ROI — not vanity lead volume.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, Revenue Systems Operator for global brands in Mexico and LATAM
 
@@ -94,6 +94,6 @@ Businesses where leads must be qualified before revenue can be counted.
 
 We can audit where your acquisition model is optimizing for the wrong signal. Bring CAC, CPA, pipeline, revenue, and your most suspicious dashboard.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

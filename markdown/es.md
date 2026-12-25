@@ -8,7 +8,9 @@ Alexis Soubran · Estrategia y crecimiento
 
 Encuentro dónde se te va el dinero, lo corrijo con tu equipo y lo mido contra lo que de verdad vendiste. Trabajo con marcas que ya están en México y con las que vienen llegando.
 
-[Agendar un diagnóstico ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/es/#cursos)
+[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/es/#cursos)
+
+Diagnóstico de 30 minutos, gratis. Sales con las tres cosas que arreglaría primero.
 
 Ciudad de México · Español, inglés e italiano
 
@@ -382,7 +384,7 @@ Performance y growth marketing · Ciclo de vida del cliente
 
 GBM
 
-[Agendar un diagnóstico ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO en México ↗](https://alexisoubran.com/es/fractional-cmo-mexico/)
+[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO en México ↗](https://alexisoubran.com/es/fractional-cmo-mexico/)
 
 Cómo trabajamos
 
@@ -392,13 +394,15 @@ Cómo trabajamos
 
 ### Diagnóstico de ingresos
 
+30 minutos · Gratis · Videollamada
+
 Para equipos que no saben por qué no cuadran lo que gastan, los leads que llegan y lo que se vende.
 
-- Revisión de canales, embudo, creatividad y CRM
+- Revisamos tu medición y tu pauta
 
-- Qué no se está midiendo y qué atender primero
+- Vemos qué pasa con tus leads después del anuncio
 
-- Plan de acción de 30 días
+- Sales con las tres cosas que arreglaría primero
 
 02 / CONSTRUCCIÓN
 
@@ -504,7 +508,7 @@ Es un método para cuidar la demanda desde la primera impresión hasta recuperar
 
 ¿Cómo puedo contratarte?
 
-De tres formas. Un diagnóstico, para una revisión rápida. Un proyecto, para entrar al mercado, medir, vender con creadores o calificar leads. O como Fractional Operator, con acompañamiento continuo en estrategia, medios, creadores, CRM y medición.
+De tres formas. Un diagnóstico: 30 minutos por videollamada, sin costo. Un proyecto, para entrar al mercado, medir, vender con creadores o calificar leads. O como Fractional Operator, con acompañamiento continuo en estrategia, medios, creadores, CRM y medición.
 
 ¿En qué mercados trabajas?
 
@@ -514,9 +518,9 @@ Hablemos
 
 ## ¿Qué necesita tu siguiente etapa?
 
-Trae tu mercado, tu meta de ventas y lo que hoy no puedes medir. Vemos si te sirve un diagnóstico o un proyecto.
+Trae tu mercado, tu meta de ventas y lo que hoy no puedes medir. En 30 minutos, sin costo, te digo las tres cosas que arreglaría primero.
 
-[Agendar un diagnóstico ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 Para CMOs, directores de país y líderes de crecimiento en México y LATAM.
 

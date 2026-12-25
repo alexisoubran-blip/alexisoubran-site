@@ -10,7 +10,7 @@ Selected Work
 
 This is not a gallery of campaigns. It is a portfolio of operating systems: creator commerce, mobile acquisition, retail intent, B2B lead generation, automotive demand control, and measurement architecture.
 
-[Book a Revenue Systems Diagnostic](https://calendly.com/alexis-soubran/contact) [Read the framework](https://alexisoubran.com/perfluencer-marketing/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Read the framework](https://alexisoubran.com/perfluencer-marketing/)
 
 10+years operating growth systems
 
@@ -226,6 +226,6 @@ See the approach by category: [automotive growth in Mexico](https://alexisoubran
 
 Bring the dashboard, CRM export, media mix, agency reports, and whatever attribution model currently causes the most internal fighting. We’ll find the leak.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

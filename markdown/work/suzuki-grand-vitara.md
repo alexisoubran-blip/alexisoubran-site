@@ -12,7 +12,7 @@ A brand experience and digital amplification case built around talent, live ente
 
 Credit where it belongs: this launch was led by DOREMI, with key leadership from Alfredo Fares and Miriam Chávez. My role was limited and collaborative within the broader agency ecosystem, not lead ownership.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, Revenue Systems Operator for global brands in Mexico and LATAM
 
@@ -132,6 +132,6 @@ Useful for
 
 Launches should not die the day after the event. They should become assets that feed PR, creators, search, paid media and buyer confidence.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

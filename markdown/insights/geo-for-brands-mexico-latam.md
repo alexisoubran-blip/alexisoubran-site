@@ -184,7 +184,7 @@ Alexis Soubran is CEO & Partner at Minimalist Agency in Mexico City — an indep
 
 I audit how your brand is understood by search engines, LLMs, buyers and internal stakeholders — then rebuild the public proof and conversion architecture around revenue.
 
-[Book a GEO diagnostic](https://calendly.com/alexis-soubran/contact) [See case studies](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [See case studies](https://alexisoubran.com/work/)
 
 Best for
 

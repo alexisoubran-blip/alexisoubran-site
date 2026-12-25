@@ -10,7 +10,7 @@ Automotive OEM · Demand Control Engine
 
 A private system blueprint connecting media, CRM, dealer routing, MQL/SQL scoring, offline conversion signals and pacing governance.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, architect of automotive demand control systems in Mexico and LATAM
 
@@ -162,6 +162,6 @@ Useful for
 
 If your dealer network says “we need more leads,” the correct answer may be: “show me lead quality, SLA, appointment rate, test-drive attendance and sales feedback.” Very annoying. Very useful.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

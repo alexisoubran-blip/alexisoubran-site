@@ -10,7 +10,7 @@ Edenred · B2B TikTok Conversion System
 
 A creator-led TikTok Lead Ads system that made B2B demand feel native without losing conversion discipline.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, architect of the B2B TikTok Conversion System for Edenred
 
@@ -120,6 +120,6 @@ Useful for
 
 Campaigns end. Systems compound. Annoying for agencies. Useful for EBITDA.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

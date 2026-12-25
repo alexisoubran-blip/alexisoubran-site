@@ -8,7 +8,9 @@ Alexis Soubran · Strategy & growth leadership
 
 Paying for marketing and still guessing what sells? I find where the money leaks, fix it with your team and measure it against real sales.
 
-[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
+[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
+
+Free 30-minute diagnostic. You leave with the three things I’d fix first.
 
 Mexico City · English, Spanish & Italian
 
@@ -318,7 +320,7 @@ GBM
 
 Quotes translated from Spanish.
 
-[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
+[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
 
 Engagements
 
@@ -328,13 +330,15 @@ Engagements
 
 ### Revenue Systems Diagnostic
 
+30 minutes · Free · Video call
+
 For teams that need to understand where marketing spend, buyer quality and sales signals diverge.
 
-- Channel, funnel, creative and CRM review
+- We review your measurement and paid media
 
-- Measurement gaps and commercial priorities
+- We look at what happens to leads after the ad
 
-- A 30-day action plan
+- You leave with the three things I’d fix first
 
 02 / BUILD
 
@@ -440,7 +444,7 @@ The Demand Control Engine is a framework for governing demand from first impress
 
 What engagement models do you offer?
 
-Three. Revenue Systems Diagnostics for fast strategic audits. System Builds for specific market-entry, attribution, creator commerce, or lead qualification projects. Fractional Operator retainers for embedded senior leadership across strategy, media, creators, CRM, and measurement.
+Three. A Revenue Systems Diagnostic: a free 30-minute video call. System Builds for specific market-entry, attribution, creator commerce, or lead qualification projects. Fractional Operator retainers for embedded senior leadership across strategy, media, creators, CRM, and measurement.
 
 What markets do you cover?
 
@@ -450,9 +454,9 @@ Let's talk
 
 ## What does your next stage of growth require?
 
-Bring your market, commercial target and current measurement gaps. We'll discuss where a diagnostic or engagement could help.
+Bring your market, commercial target and current measurement gaps. In 30 minutes, free of charge, I’ll tell you the three things I’d fix first.
 
-[Book a diagnostic ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 For CMOs, country managers and growth leads entering or scaling in Mexico + LATAM.
 

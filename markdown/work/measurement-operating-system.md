@@ -10,7 +10,7 @@ DTC Supplements · Measurement Operating System
 
 A private advisory blueprint using Triple Whale, Shopify, cohorts, creative testing, PDP diagnostics and weekly decision rules.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, architect of the Measurement Operating System for DTC supplement brands
 
@@ -150,6 +150,6 @@ Useful for
 
 Scaling a noisy attribution system is just buying confusion at higher volume. Finance loves that. Kidding. Finance hates everyone.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

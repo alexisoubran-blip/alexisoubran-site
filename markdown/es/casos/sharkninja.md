@@ -10,7 +10,7 @@ SharkNinja · Ventas con creadores
 
 Creadores para belleza, hogar y cocina, con demostraciones, pauta y medición Perfluencer Marketing.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
 
 Alexis Soubran, a cargo del trabajo con creadores para SharkNinja
 
@@ -136,6 +136,6 @@ Le sirve a
 
 Las campañas se acaban. Lo que se aprende se queda y ayuda a vender más.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

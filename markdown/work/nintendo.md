@@ -10,7 +10,7 @@ Nintendo · Brand activation
 
 In July 2017 I worked on the ground for Nintendo in Mexico, activating Mario Kart 8 Deluxe and ARMS on the new Nintendo Switch.
 
-[Book a diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Four visitors playing with Joy-Con controllers at a red Nintendo Switch demo station Visitors playing at the Nintendo Switch demo station
 
@@ -54,6 +54,6 @@ Mexico City, July 2017
 
 Let's plan how the experience, the creators and the ads work together.
 
-[Book a diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

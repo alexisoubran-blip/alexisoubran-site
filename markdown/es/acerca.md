@@ -10,7 +10,7 @@ Acerca de Alexis Soubran
 
 Trabajo donde la estrategia, los anuncios, los creadores, la producción, el CRM y la medición se juntan en un solo sistema. No en seis equipos que dicen estar alineados.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Ver los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Ver los casos](https://alexisoubran.com/es/casos/)
 
 Vivo en Ciudad de México Idiomas Español, inglés e italiano Hoy CEO y socio de Minimalist Agency
 
@@ -504,6 +504,6 @@ Di un workshop de medición y salida a mercado para las startups de Whale Tank.
 
 Para CMOs, directores de país y líderes de crecimiento que necesitan mejores datos, mejores decisiones de presupuesto y menos teatro de marketing.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

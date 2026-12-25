@@ -10,7 +10,7 @@ Bitso · Usuarios de app de calidad
 
 Campañas universales de app y Firebase, optimizadas a lo que pasa después de instalar: registros y usuarios que fondean su cuenta.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
 
 Alexis Soubran, a cargo de la adquisición de usuarios para Bitso
 
@@ -88,6 +88,6 @@ Le sirve a
 
 Las campañas se acaban. Lo que se aprende se queda y ayuda a vender más.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

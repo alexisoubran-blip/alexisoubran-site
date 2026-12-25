@@ -10,7 +10,7 @@ Edenred · B2B en TikTok
 
 Creadores y Lead Ads de TikTok para que lo B2B se sintiera natural, sin descuidar la conversión.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Volver a los casos](https://alexisoubran.com/es/casos/)
 
 Alexis Soubran, a cargo de la campaña B2B en TikTok para Edenred
 
@@ -120,6 +120,6 @@ Le sirve a
 
 Las campañas se acaban. Lo que se aprende se queda y ayuda a vender más.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

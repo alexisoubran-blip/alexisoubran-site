@@ -10,7 +10,7 @@ Casos
 
 No es una galería de campañas. Es cómo ordenamos el marketing de cada marca: ventas con creadores, apps, clics hacia la tienda, leads B2B, automotriz y medición.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [Leer el método](https://alexisoubran.com/perfluencer-marketing/)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [Leer el método](https://alexisoubran.com/perfluencer-marketing/)
 
 10+años haciendo crecer marcas
 
@@ -226,6 +226,6 @@ Cómo lo trabajo por categoría: [crecimiento automotriz en México](https://ale
 
 Trae el tablero, la exportación del CRM, el plan de medios, los reportes de la agencia y ese modelo de atribución que causa más pleitos. Encontramos la fuga.
 
-[Agendar un diagnóstico](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar diagnóstico gratis](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)

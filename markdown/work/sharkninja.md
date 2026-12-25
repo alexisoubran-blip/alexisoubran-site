@@ -10,7 +10,7 @@ SharkNinja · Creator Commerce System
 
 A creator operating system across beauty, home, and kitchen categories — built with functional storytelling, paid amplification, and Perfluencer Marketing measurement.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [Back to work](https://alexisoubran.com/work/)
 
 Alexis Soubran, architect of the Creator Commerce System for SharkNinja
 
@@ -136,6 +136,6 @@ Useful for
 
 Campaigns end. Systems compound. Annoying for agencies. Useful for EBITDA.
 
-[Book diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free diagnostic](https://calendly.com/alexis-soubran/contact) [alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 [WhatsApp](https://wa.me/525539013827)
