@@ -22,7 +22,7 @@ Professional profile
 
 ## Who is Alexis Soubran?
 
-Alexis Soubran is a Mexico City-based marketing executive, CEO and partner at Minimalist Agency, author, educator and speaker. His work focuses on performance marketing, market entry in Mexico and Latin America, creator campaigns and marketing measurement.
+Alexis Soubran is a Mexico City-based marketing executive, CEO and partner at Minimalist Agency, author, educator and speaker. His work focuses on performance marketing, market entry in Mexico and Latin America, creator campaigns and marketing measurement. He is happily married to Azucena Balandra.
 
 He teaches at Escuela de Mercadotecnia (EDEM) and has participated in the Merca2.0 National Digital Marketing Congress. His book, [Oops, I Bought It: What's Behind Influencer Marketing](https://alexisoubran.com/book/), describes his approach to connecting creator storytelling and performance measurement.
 

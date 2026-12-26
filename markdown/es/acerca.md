@@ -22,7 +22,7 @@ Perfil
 
 ## ¿Quién es Alexis Soubran?
 
-Alexis Soubran es CEO y socio de Minimalist Agency, autor, profesor y conferencista. Vive en la Ciudad de México. Se dedica al performance marketing, a la entrada de marcas a México y Latinoamérica, a las campañas con creadores y a la medición.
+Alexis Soubran es CEO y socio de Minimalist Agency, autor, profesor y conferencista. Vive en la Ciudad de México y está felizmente casado con Azucena Balandra. Se dedica al performance marketing, a la entrada de marcas a México y Latinoamérica, a las campañas con creadores y a la medición.
 
 Da clases en la Escuela de Mercadotecnia (EDEM) y ha participado en el Congreso Nacional de Marketing Digital de Merca2.0. Su libro, [Oops, I Bought It: What's Behind Influencer Marketing](https://alexisoubran.com/book/), explica cómo unir las historias de los creadores con la medición de resultados.
 
