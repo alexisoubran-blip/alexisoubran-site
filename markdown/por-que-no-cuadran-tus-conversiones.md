@@ -4,7 +4,7 @@ Source: https://alexisoubran.com/por-que-no-cuadran-tus-conversiones/
 
 # Por qué Meta te reporta 30 conversiones y tú solo recibiste 9
 
-Por Alexis Soubran26 de diciembre de 2026 · 2 minutos de lectura. Al final te cuento de mi curso.
+Por Alexis Soubran26 de diciembre de 2026 · 3 minutos de lectura. Al final te cuento de mi curso.
 
 Lo que reporta Meta30
 
@@ -12,9 +12,55 @@ Los formularios que te llegaron9
 
 Ejemplo ilustrativo
 
+Minimalist, la agencia que dirijo, es partner de las tres plataformas
+
+-  Google Partner Premier 2026 Google Premier Partner
+
+-  Meta Business Partner Meta Business Partner
+
+-  TikTok, Agency Partner TikTok Marketing Partner
+
+Marcas con las que he trabajado
+
+SharkNinja  Nintendo  Bitso  Edenred  GBM  Zeekr
+
+Medios, escuelas y eventos donde he participado
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
 Abres tu reporte y dice que te fue muy bien. Luego abres tu correo y no están. ¿Quién miente?
 
 Casi siempre, nadie. Tu página y tu cuenta de anuncios están contando cosas distintas. El problema es que tú decides tu presupuesto con el número equivocado.
+
+## ¿A dónde se fueron las otras 21?
+
+- Conversiones que reporta Meta30
+
+- Dieron clic en “Enviar”, pero no se envió−16
+
+- La misma persona, contada dos veces−4
+
+- Se envió, pero cayó en spam−1
+
+- Formularios que te llegaron9
+
+Ejemplo ilustrativo. En tu cuenta las cantidades van a ser otras.
 
 ## Cuatro razones por las que no cuadra
 
@@ -26,23 +72,31 @@ Puede ser una o varias al mismo tiempo.
 
 La persona oprime “Enviar”, le falta un campo y se va. Tu cuenta sumó una conversión y a ti no te llegó nada.
 
+Clic en “Enviar”Falta un campo+1 conversión
+
 -
 
 ### Cuentas dos veces a la misma persona
 
 Pasa si recarga la página de gracias. También si tu página y tu servidor mandan el mismo aviso sin decir que es el mismo.
 
+1 personaRecarga “Gracias”+2 conversiones
+
 -
 
-### Cuentas a quien solo vio el anuncio
+### Dos plataformas se apuntan el mismo formulario
 
-Según tu configuración, Meta puede sumar a alguien que vio tu anuncio, no le dio clic y después llegó por otro lado.
+Vio tu anuncio en Meta y después llegó por Google. Cada una se lo apunta. Si sumas sus reportes, te salen más formularios de los que hay.
+
+1 formularioMeta: +1Google: +1
 
 -
 
 ### Sí te llegó, pero no lo viste
 
 El formulario se envió y el correo cayó en spam, o le llega a alguien que ya no trabaja contigo.
+
+Formulario enviadoCayó en spamNadie contesta
 
 ## Lo caro no es el reporte. Es lo que haces después.
 
@@ -73,6 +127,16 @@ Pon juntos lo que reporta la plataforma, los formularios que recibiste y las ven
 Para ver si se contó, usa la Vista previa de Tag Manager o los eventos de prueba de Meta. Los reportes normales pueden tardar.
 
 [Calcular gratis lo que me cuesta un cliente](https://alexisoubran.com/curso-medicion/#prueba)
+
+## Así se ve cuando sí cuadra.
+
+Un formulario enviado, una conversión. Y tu tabla te dice cuál terminó en venta.
+
+Tu anuncioTu páginaFormulario enviado
+
+Tag Manager avisa una sola vezMetaGoogle AdsGA4
+
+Tu tabla lo sigue hasta el final¿Compró?Costo por cliente
 
 ## Si quieres, lo arreglamos juntos.
 
