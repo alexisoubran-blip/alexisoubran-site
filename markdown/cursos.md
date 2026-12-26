@@ -8,6 +8,22 @@ Que la IA te recomiende, saber qué anuncio vende y no perder los leads que ya p
 
 - [
 
+Preventa
+
+## Deja de adivinar qué te vende
+
+Tag Manager, analítica y medición con IA. De bono, haces tu página gratis.
+
+Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
+
+Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
+
+Apartar mi lugar
+
+](https://alexisoubran.com/curso-medicion/)
+
+- [
+
 Gratis
 
 ## ¿ChatGPT recomienda tu negocio?
@@ -40,22 +56,6 @@ Apartar mi lugar
 
 - [
 
-Preventa
-
-## Deja de adivinar qué te vende
-
-Mides bien tus conversiones, mejoras tu formulario y sabes cuánto te cuesta cada cliente.
-
-Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
-
-Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
-
-Apartar mi lugar
-
-](https://alexisoubran.com/curso-medicion/)
-
-- [
-
 Lista de espera
 
 ## Tus leads sí sirven. Se te están cayendo
@@ -72,6 +72,6 @@ Avísame cuando abra
 
 [¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)
 
-Horario de la Ciudad de México. Los cursos son para 20 personas e incluyen grabaciones y constancia con folio. ¿No sabes cuál te toca? [Pregúntame por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20%C2%BFcu%C3%A1l%20curso%20me%20conviene%3F%20Mi%20negocio%20es%3A%20).
+Horario de la Ciudad de México. Los precios ya incluyen IVA. Los cursos son para 20 personas e incluyen grabaciones y constancia con folio. ¿No sabes cuál te toca? [Pregúntame por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20%C2%BFcu%C3%A1l%20curso%20me%20conviene%3F%20Mi%20negocio%20es%3A%20).
 
 [WhatsApp](https://wa.me/525539013827)

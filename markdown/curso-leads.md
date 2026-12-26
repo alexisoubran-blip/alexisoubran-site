@@ -302,7 +302,7 @@ Sí, con folio, al entregar tu plan de 90 días. La emito yo; no es un título o
 
 ¿Dan factura?
 
-Sí. Dímelo antes de pagar y te doy el total con IVA.
+Sí, y el precio ya incluye IVA. Mándame tus datos fiscales al pagar.
 
 [Deja de adivinar qué te vende.Aprende a medir qué anuncio trae clientes, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 

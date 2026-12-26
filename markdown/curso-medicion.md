@@ -6,7 +6,7 @@ Curso en vivo: 9, 11 y 16 de febrero de 2027
 
 # Deja de adivinar qué te vende.
 
-Te llegan formularios, pero no sabes qué anuncio trae las ventas. En 3 clases mides bien tus conversiones y mejoras tu formulario.
+Te llegan formularios, pero no sabes qué anuncio trae las ventas. En 3 clases lo mides con Tag Manager y analítica, y usas IA para mejorar.
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
@@ -124,7 +124,7 @@ Martes 9 de febrero
 
 ### Mide tus conversiones sin romper tu página
 
-Ponemos Tag Manager y GA4 en tu sitio, y medimos desde que alguien empieza tu formulario hasta que lo envía.
+Ponemos Tag Manager y GA4 en tu sitio, y medimos desde que alguien empieza tu formulario hasta que lo envía. La IA te ayuda a planear qué medir.
 
 Te llevasTu Tag Manager instalado y tus conversiones ya contándose.
 
@@ -140,7 +140,7 @@ Jueves 11 de febrero
 
 ### Que Google y Meta reciban la señal correcta
 
-Conectamos tus conversiones con tus anuncios, quitamos las duplicadas y probamos que lleguen.
+Conectamos tus conversiones con tus anuncios, quitamos las duplicadas y probamos que lleguen. Si algo falla, usas IA para encontrar por qué.
 
 Te llevasTus conversiones conectadas y tu lista de revisión.
 
@@ -156,7 +156,7 @@ Martes 16 de febrero
 
 ### Que más personas terminen tu formulario
 
-Vemos dónde lo abandonan y qué campos sobran. Luego juntamos gasto, formularios y ventas para decidir qué campaña subes.
+Vemos dónde lo abandonan y qué campos sobran. Luego la IA te ayuda a leer gasto, formularios y ventas, sin subir datos de tus clientes, y tú decides qué campaña subes.
 
 Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
@@ -165,6 +165,28 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 - Luego¿Qué campo quito o explico mejor?
 
 - Al final¿Qué campaña trae a los que compran?
+
+## ¿No tienes página? Haces una gratis.
+
+Al apartar tu lugar te doy un bono en video para armarla con IA antes de la primera clase. Así llegas con dónde practicar.
+
+-
+
+### Le cuentas a la IA qué vendes
+
+Te doy las instrucciones para copiar y pegar, y tú las llenas con tu negocio.
+
+-
+
+### Te arma una página con formulario
+
+Sencilla, clara y pensada para el celular. Le pides cambios escribiendo, sin programar.
+
+-
+
+### La publicas sin pagar hospedaje
+
+Queda en internet y lista para medirla. Si quieres tu propio dominio, ese se paga aparte.
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -240,6 +262,10 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Tabla de costo por cliente en Google Sheets
 
+- Instrucciones para usar IA en cada paso, listas para copiar
+
+- Bono en video: haz tu página gratis con IA
+
 - Las grabaciones de las 3 clases
 
 - Constancia con folio al entregar tu tabla
@@ -252,7 +278,7 @@ $4,500 precio regular
 
 $3,000$4,500MXN
 
-Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Es un solo pago por transferencia, y con eso queda tu lugar.
+Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
@@ -262,9 +288,9 @@ Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo t
 
 Tus clientes llenan un formulario, agendan una cita o compran en tu tienda en línea, y quieres saber qué anuncio los trae. También si llevas las campañas de una empresa.
 
-### No te sirve si todavía no tienes sitio
+### No te sirve si solo vendes por mensajes
 
-Vamos a trabajar sobre tu página, así que necesitas una donde puedas pegar código. Si no sabes si la tuya se puede, mándame la liga antes de pagar y te digo.
+Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la haces con el bono. Si ya tienes y no sabes si se le puede pegar código, mándame la liga antes de pagar.
 
 ## Aquí respondo tus dudas
 
@@ -286,7 +312,7 @@ Sí, si tu plan te deja agregar código. Si no estás seguro, mándame la liga d
 
 ¿Tengo que pagar herramientas?
 
-No. Usamos las versiones gratuitas de Tag Manager, GA4 y Google Sheets. Lo que gastes en anuncios va por tu cuenta.
+No. Usamos las versiones gratuitas de Tag Manager, GA4, Google Sheets y una IA como ChatGPT, Claude o Gemini. Lo que gastes en anuncios va por tu cuenta.
 
 ¿Ven campañas de mensajes o WhatsApp?
 
@@ -302,7 +328,7 @@ Sí, con folio, al entregar tu tabla de costo por cliente. La emito yo; no es un
 
 ¿Cómo pago? ¿Dan factura?
 
-Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. Si necesitas factura, dímelo antes de pagar y te doy el total con IVA.
+Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
 [Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
 

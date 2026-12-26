@@ -334,7 +334,7 @@ $4,500 precio regular
 
 $3,000$4,500MXN
 
-Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Es un solo pago por transferencia, y con eso queda tu lugar.
+Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
@@ -376,13 +376,13 @@ Sí, con folio, al entregar tu plan de 90 días. La emito yo; no es un título o
 
 ¿Cómo pago? ¿Dan factura?
 
-Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. Si necesitas factura, dímelo antes de pagar y te doy el total con IVA.
+Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
 ¿Qué es GEO o AEO?
 
 Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
-[Deja de adivinar qué te vende.Conversiones, formularios y costo por cliente, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+[Deja de adivinar qué te vende.Tag Manager, analítica y medición con IA, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 
 ## La próxima vez que pregunten, que salga tu nombre.
 

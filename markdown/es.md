@@ -234,6 +234,22 @@ Los doy yo, no un video grabado. 20 lugares por grupo. Si no se juntan 5 persona
 
 - [
 
+Preventa
+
+### Deja de adivinar qué te vende
+
+Tag Manager, analítica y medición con IA. De bono, haces tu página gratis.
+
+Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
+
+Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
+
+Apartar mi lugar
+
+](https://alexisoubran.com/curso-medicion/)
+
+- [
+
 Gratis
 
 ### ¿ChatGPT recomienda tu negocio?
@@ -263,22 +279,6 @@ Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
 Apartar mi lugar
 
 ](https://alexisoubran.com/curso-geo/)
-
-- [
-
-Preventa
-
-### Deja de adivinar qué te vende
-
-Mides bien tus conversiones, mejoras tu formulario y sabes cuánto te cuesta cada cliente.
-
-Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
-
-Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
-
-Apartar mi lugar
-
-](https://alexisoubran.com/curso-medicion/)
 
 - [
 
