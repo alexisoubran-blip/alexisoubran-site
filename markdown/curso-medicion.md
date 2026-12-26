@@ -6,7 +6,7 @@ Curso en vivo: 9, 11 y 16 de febrero de 2027
 
 # Deja de adivinar qué te vende.
 
-Te llegan mensajes, pero no sabes qué anuncio trae las ventas. En 3 clases dejas tu medición funcionando.
+Te llegan formularios, pero no sabes qué anuncio trae las ventas. En 3 clases mides bien tus conversiones y mejoras tu formulario.
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
@@ -16,9 +16,9 @@ $4,500 $3,000 MXN hasta el 31 de enero.$4,500 MXN. 20 lugares.
 
 Lo que ves hoyLo que te vendió
 
-- Campaña A120$3,000Cada mensaje te costó $50Cerraste 2 clientesmensajespor cliente
+- Campaña A120$3,000Cada formulario te costó $50Cerraste 2 clientesformulariospor cliente
 
-- Campaña B30$533Cada mensaje te costó $160Cerraste 9 clientesmensajespor cliente
+- Campaña B30$533Cada formulario te costó $160Cerraste 9 clientesformulariospor cliente
 
 Con estos datos, apagarías la B.Ibas a apagar la que sí te vende.
 
@@ -34,7 +34,7 @@ Google se apunta la venta y Meta también. A veces, si sumas sus reportes, vendi
 
 ## Tú sigue el dinero.
 
-Del clic al mensaje, y del mensaje a la venta. Con eso ya sabes a dónde mover tu presupuesto.
+Del clic al formulario, y del formulario a la venta. Con eso ya sabes a dónde mover tu presupuesto.
 
 Marcas con las que he trabajado
 
@@ -70,13 +70,13 @@ Medios, escuelas y eventos donde he participado
 
 Pon tus números del mes pasado, aunque sean aproximados.
 
-Gasté $ en anuncios, me escribieron  personas y me compraron
+Gasté $ en anuncios, llegaron  visitas,  llenaron el formulario y me compraron
 
-$125te cuesta que alguien te escriba
+$125te cuesta cada formulario
 
 $1,667te cuesta un cliente, solo en anuncios
 
-8%de los que te escriben terminan comprando
+8%de tus visitas llena el formulario
 
 ¿Te faltó algún número, o no sabes de qué anuncio salió cada venta? Eso es lo que arreglamos en el curso.
 
@@ -122,19 +122,19 @@ De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si 
 
 Martes 9 de febrero
 
-### Instala Tag Manager sin romper tu página
+### Mide tus conversiones sin romper tu página
 
-Ponemos Tag Manager y GA4 en tu sitio, y medimos lo que de verdad te trae clientes.
+Ponemos Tag Manager y GA4 en tu sitio, y medimos desde que alguien empieza tu formulario hasta que lo envía.
 
-Te llevasTu Tag Manager instalado y tus contactos ya contándose.
+Te llevasTu Tag Manager instalado y tus conversiones ya contándose.
 
-- Clic en tu WhatsApp
+- Empezó el formulario
 
 - Formulario enviado
 
-- Clic para llamarte
-
 - Cita agendada
+
+- Compra hecha
 
 Jueves 11 de febrero
 
@@ -154,17 +154,17 @@ Te llevasTus conversiones conectadas y tu lista de revisión.
 
 Martes 16 de febrero
 
-### Decide qué apagas y qué subes
+### Que más personas terminen tu formulario
 
-Juntamos gasto, contactos y ventas para saber cuánto te cuesta cada cliente, y armamos tu revisión semanal.
+Vemos dónde lo abandonan y qué campos sobran. Luego juntamos gasto, formularios y ventas para decidir qué campaña subes.
 
-Te llevasTu tabla de costo por cliente y tu rutina de cada lunes.
+Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
-- Primero¿Qué campaña trajo clientes?
+- Primero¿Dónde abandonan el formulario?
 
-- Luego¿Cuánto costó cada uno?
+- Luego¿Qué campo quito o explico mejor?
 
-- Al final¿Qué apago, qué dejo y qué subo?
+- Al final¿Qué campaña trae a los que compran?
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -236,6 +236,8 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Lista para probar que tus conversiones sí lleguen
 
+- Guía para revisar y mejorar tu formulario
+
 - Tabla de costo por cliente en Google Sheets
 
 - Las grabaciones de las 3 clases
@@ -258,7 +260,7 @@ Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo t
 
 ### Te sirve si ya pagas anuncios
 
-Vendes por WhatsApp, formulario, llamada o en tu tienda en línea, y quieres saber qué anuncio te trae clientes. También si llevas las campañas de una empresa.
+Tus clientes llenan un formulario, agendan una cita o compran en tu tienda en línea, y quieres saber qué anuncio los trae. También si llevas las campañas de una empresa.
 
 ### No te sirve si todavía no tienes sitio
 
@@ -285,6 +287,10 @@ Sí, si tu plan te deja agregar código. Si no estás seguro, mándame la liga d
 ¿Tengo que pagar herramientas?
 
 No. Usamos las versiones gratuitas de Tag Manager, GA4 y Google Sheets. Lo que gastes en anuncios va por tu cuenta.
+
+¿Ven campañas de mensajes o WhatsApp?
+
+No. El curso es de conversiones en tu página: formularios, citas y compras.
 
 ¿Ven apps, SDK o MMP?
 

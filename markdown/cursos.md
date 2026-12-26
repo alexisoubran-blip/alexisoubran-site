@@ -44,7 +44,7 @@ Preventa
 
 ## Deja de adivinar qué te vende
 
-Conectas Tag Manager, GA4, Google Ads y Meta para saber cuánto te cuesta cada cliente.
+Mides bien tus conversiones, mejoras tu formulario y sabes cuánto te cuesta cada cliente.
 
 Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
 

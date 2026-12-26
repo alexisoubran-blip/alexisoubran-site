@@ -382,7 +382,7 @@ Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para tra
 
 Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
-[Deja de adivinar qué te vende.Tag Manager, conversiones y costo por cliente, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+[Deja de adivinar qué te vende.Conversiones, formularios y costo por cliente, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 
 ## La próxima vez que pregunten, que salga tu nombre.
 

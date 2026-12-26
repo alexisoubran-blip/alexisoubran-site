@@ -76,9 +76,9 @@
     btn.forEach(b => b.addEventListener('click', () => { clearInterval(t); set(b.dataset.to); }));
     if (!RM && matchMedia('(pointer: fine)').matches) $('.cx-hero').addEventListener('pointermove', e => { box.style.setProperty('--ry', (e.clientX / innerWidth - .5) * 9 + 'deg'); box.style.setProperty('--rx', (.5 - e.clientY / innerHeight) * 7 + 'deg'); });
     if (!$('#c-gasto')) return;
-    const ids = ['c-gasto', 'c-msj', 'c-ventas'].map(i => document.getElementById(i)), out = $$('.cx-calc strong'), num = i => +(i.value || i.placeholder).replace(/\D/g, '') || 0, mx = v => '$' + Math.round(v).toLocaleString('es-MX');
+    const ids = ['c-gasto', 'c-msj', 'c-ventas', 'c-vis'].map(i => document.getElementById(i)), out = $$('.cx-calc strong'), num = i => +(i.value || i.placeholder).replace(/\D/g, '') || 0, mx = v => '$' + Math.round(v).toLocaleString('es-MX');
     const fit = !CSS.supports('field-sizing', 'content'); let sent = false;
-    const calc = () => { const [g, m, v] = ids.map(num); out[0].textContent = m ? mx(g / m) : '—'; out[1].textContent = v ? mx(g / v) : '—'; out[2].textContent = m && v <= m ? Math.round(v / m * 100) + '%' : '—'; if (fit) ids.forEach(i => { i.style.width = Math.max(3, (i.value || i.placeholder).length * .62 + .5) + 'em'; }); };
+    const calc = () => { const [g, m, v, w] = ids.map(num); out[0].textContent = m ? mx(g / m) : '—'; out[1].textContent = v ? mx(g / v) : '—'; out[2].textContent = w && m <= w ? (Math.round(m / w * 1000) / 10).toLocaleString('es-MX') + '%' : '—'; if (fit) ids.forEach(i => { i.style.width = Math.max(3, (i.value || i.placeholder).length * .62 + .5) + 'em'; }); };
     ids.forEach(i => i.addEventListener('input', () => { const d = i.value.replace(/\D/g, '').slice(0, 9); i.value = d ? (+d).toLocaleString('es-MX') : ''; calc(); if (!sent) { sent = true; track('curso_medicion_calculadora'); } })); calc();
   })();
 
