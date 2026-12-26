@@ -802,6 +802,28 @@
       }
     },
     {
+      "src": "(?:/por\\-que\\-no\\-cuadran\\-tus\\-conversiones/|/por\\-que\\-no\\-cuadran\\-tus\\-conversiones|/por\\-que\\-no\\-cuadran\\-tus\\-conversiones/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/por\\-que\\-no\\-cuadran\\-tus\\-conversiones/|/por\\-que\\-no\\-cuadran\\-tus\\-conversiones|/por\\-que\\-no\\-cuadran\\-tus\\-conversiones/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/por-que-no-cuadran-tus-conversiones.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
       "src": "(?:/curso\\-leads/|/curso\\-leads|/curso\\-leads/index\\.html)",
       "headers": {
         "Vary": "Accept",

@@ -66,6 +66,34 @@ Medios, escuelas y eventos donde he participado
 
 - [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
+## Ya gastaste en anuncios. No adivines cuál te vendió.
+
+Gastar no es el problema. El problema es no saber qué apagar y qué subir.
+
+-
+
+### El reporte dice 30 y a ti te llegaron 9
+
+Muchas veces se cuenta el clic en el botón, aunque el formulario no se haya enviado. [Te explico por qué pasa](https://alexisoubran.com/por-que-no-cuadran-tus-conversiones/).
+
+-
+
+### Empiezan tu formulario y se van
+
+Pagaste por llevarlos hasta ahí. Si no sabes en qué campo se cansan, no lo puedes arreglar.
+
+-
+
+### Subes la campaña equivocada
+
+La que trae más formularios no siempre es la que trae a los que compran.
+
+-
+
+### Dependes de lo que te cuente tu agencia
+
+Si no puedes revisar los números, tampoco puedes preguntar bien.
+
 ## ¿Cuánto te cuesta un cliente?
 
 Pon tus números del mes pasado, aunque sean aproximados.
@@ -116,6 +144,8 @@ Unificamos la medición con GA4 y la API de conversiones. Primer semestre de 202
 
 Resultados publicados por Minimalist. Son campañas de la agencia con equipo completo, no resultados de alumnos, y en cada una hubo más factores que la medición.
 
+[Quiero medir así](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
 ## Tres clases para dejarlo funcionando.
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
@@ -165,6 +195,8 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 - Luego¿Qué campo quito o explico mejor?
 
 - Al final¿Qué campaña trae a los que compran?
+
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
 
 ## ¿No tienes página? Haces una gratis.
 
@@ -224,6 +256,8 @@ Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosi
 
 María Fernanda Vargas Ruiz V.GBM
 
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+
 ## No me creas solo a mí.
 
 Entrevistas, clases y artículos que puedes revisar en su fuente original.
@@ -282,6 +316,8 @@ Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero 
 
 [Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
+Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 11 de febrero a las 7:00 pm y te devuelvo todo tu dinero.
+
 Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
 ### Te sirve si ya pagas anuncios
@@ -325,6 +361,10 @@ No en este curso. Si tienes una app, escríbeme y lo vemos como taller privado c
 ¿Dan constancia?
 
 Sí, con folio, al entregar tu tabla de costo por cliente. La emito yo; no es un título oficial.
+
+¿Y si no me sirve?
+
+Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 11 de febrero a las 7:00 pm y te devuelvo todo tu dinero.
 
 ¿Cómo pago? ¿Dan factura?
 
