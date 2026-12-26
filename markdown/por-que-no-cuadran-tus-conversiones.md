@@ -152,17 +152,17 @@ Este es mi curso en vivo. En 3 clases dejas midiendo tu propia página.
 
 - No necesitas saber programar
 
-9, 11 y 16 de febrero, de 7:00 a 9:00 pm
+19, 21 y 26 de enero, de 7:00 a 9:00 pm
 
 $4,500 precio regular
 
 $3,000$4,500MXN
 
-Hasta el 31 de enero. Ya incluye IVA. Son 20 lugares.
+Hasta el 10 de enero. Ya incluye IVA. Son 20 lugares.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
-Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 11 de febrero a las 7:00 pm y te devuelvo todo tu dinero.
+Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 [Ver el curso completo](https://alexisoubran.com/curso-medicion/)
 
@@ -170,6 +170,6 @@ Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme a
 
 Soy Alexis Soubran. Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica, y di Analítica Web en el diplomado de la Escuela de Mercadotecnia.
 
-Curso en vivo, 9 de febrero. $4,500 $3,000 MXNhasta el 31 de enero$4,500 MXN[Ver el curso](https://alexisoubran.com/curso-medicion/)
+Curso en vivo, 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Ver el curso](https://alexisoubran.com/curso-medicion/)
 
 [WhatsApp](https://wa.me/525539013827)

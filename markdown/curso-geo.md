@@ -2,7 +2,7 @@ Source: https://alexisoubran.com/curso-geo/
 
 [Ir al contenido](https://alexisoubran.com/curso-geo/#main)
 
-Curso en vivo: 19, 21 y 26 de enero de 2027
+Curso en vivo: 9, 11 y 16 de febrero de 2027
 
 # Que ChatGPT te recomiende a ti, no a tu competencia.
 
@@ -10,9 +10,9 @@ Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases armas tu pl
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-geo/#quien)
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-$4,500 $3,000 MXN hasta el 10 de enero.$4,500 MXN. 20 lugares.
+$4,500 $3,000 MXN hasta el 31 de enero.$4,500 MXN. 20 lugares.
 
 HoyLa meta
 
@@ -132,7 +132,7 @@ Tu página, tus reseñas y los lugares donde deberías estar, en orden de import
 
 Repites las mismas preguntas cada mes y comparas contra tu competencia.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
 ## Lo hice primero con mi agencia.
 
@@ -158,7 +158,7 @@ Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of 
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-Martes 19 de enero
+Martes 9 de febrero
 
 ### Qué le preguntan a la IA tus clientes
 
@@ -174,7 +174,7 @@ Te llevas20 preguntas priorizadas y el mapa de quién sale en tu lugar.
 
 - ¿Son de confianza?
 
-Jueves 21 de enero
+Jueves 11 de febrero
 
 ### Cómo estar donde la IA busca
 
@@ -190,7 +190,7 @@ Te llevasTu lista de lugares para aparecer, con costo y orden.
 
 - Medios Con nota o con pauta
 
-Martes 26 de enero
+Martes 16 de febrero
 
 ### Que tu sitio se entienda, y saber si funciona
 
@@ -248,7 +248,7 @@ Constancia de participación
 
 Tu nombre
 
-Que ChatGPT te recomiende. Curso en vivo de 6 horas, enero de 2027.
+Que ChatGPT te recomiende. Curso en vivo de 6 horas, febrero de 2027.
 
 Alexis SoubranFolio de ejemplo
 
@@ -256,7 +256,7 @@ Tu constancia con folioTe la doy al entregar tu plan. No es un título oficial.
 
 Vista previa con un despacho contable inventado. El diseño final puede cambiar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-geo/#precio)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-geo/#precio)
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -310,7 +310,7 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - [ Influencer Magazine UK Perfil sobre mi trabajo con marcas que entran a Latinoamérica, en inglésMayo de 2026](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
-## Tu lugar en el grupo de enero.
+## Tu lugar en el grupo de febrero.
 
 ### Todo lo que incluye
 
@@ -328,17 +328,17 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 20 lugares en total
 
-Empezamos el martes 19 de enero, 7:00 pm
+Empezamos el martes 9 de febrero, 7:00 pm
 
 $4,500 precio regular
 
 $3,000$4,500MXN
 
-Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
+Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
-Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
+Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
 ### Te sirve si vendes un servicio
 
@@ -352,7 +352,7 @@ Nadie puede garantizarte que una IA te recomiende, y desconfía de quien lo prom
 
 ¿A qué hora son las clases?
 
-De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 2027. Son en línea y en vivo.
+De 7:00 a 9:00 pm, hora de CDMX: martes 9, jueves 11 y martes 16 de febrero de 2027. Son en línea y en vivo.
 
 ¿Y si falto a una?
 
@@ -382,16 +382,16 @@ Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para tra
 
 Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
-[Deja de adivinar qué te vende.Tag Manager, analítica y medición con IA, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+[Deja de adivinar qué te vende.Tag Manager, analítica y medición con IA, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 
 ## La próxima vez que pregunten, que salga tu nombre.
 
-Empezamos el martes 19 de enero. Cupo limitado a 20 plazas. Aparta tu lugar.
+Empezamos el martes 9 de febrero. Cupo limitado a 20 plazas. Aparta tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+Empieza el 9 de febrero. $4,500 $3,000 MXNhasta el 31 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
 
 [WhatsApp](https://wa.me/525539013827)

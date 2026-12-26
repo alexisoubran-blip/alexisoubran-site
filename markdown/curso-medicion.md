@@ -2,7 +2,7 @@ Source: https://alexisoubran.com/curso-medicion/
 
 [Ir al contenido](https://alexisoubran.com/curso-medicion/#main)
 
-Curso en vivo: 9, 11 y 16 de febrero de 2027
+Curso en vivo: 19, 21 y 26 de enero de 2027
 
 # Deja de adivinar qué te vende.
 
@@ -10,9 +10,9 @@ Te llegan formularios, pero no sabes qué anuncio trae las ventas. En 3 clases l
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
 
-$4,500 $3,000 MXN hasta el 31 de enero.$4,500 MXN. 20 lugares.
+$4,500 $3,000 MXN hasta el 10 de enero.$4,500 MXN. 20 lugares.
 
 Lo que ves hoyLo que te vendió
 
@@ -108,7 +108,7 @@ $1,667te cuesta un cliente, solo en anuncios
 
 ¿Te faltó algún número, o no sabes de qué anuncio salió cada venta? Eso es lo que arreglamos en el curso.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 [ Portada del video de Alexis Soubran: ¿Cuánto es un buen ROAS? Ver video](https://www.tiktok.com/@alexis_soub/video/7510755122910170386)
 
@@ -144,13 +144,13 @@ Unificamos la medición con GA4 y la API de conversiones. Primer semestre de 202
 
 Resultados publicados por Minimalist. Son campañas de la agencia con equipo completo, no resultados de alumnos, y en cada una hubo más factores que la medición.
 
-[Quiero medir así](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Quiero medir así](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ## Tres clases para dejarlo funcionando.
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-Martes 9 de febrero
+Martes 19 de enero
 
 ### Mide tus conversiones sin romper tu página
 
@@ -166,7 +166,7 @@ Te llevasTu Tag Manager instalado y tus conversiones ya contándose.
 
 - Compra hecha
 
-Jueves 11 de febrero
+Jueves 21 de enero
 
 ### Que Google y Meta reciban la señal correcta
 
@@ -182,7 +182,7 @@ Te llevasTus conversiones conectadas y tu lista de revisión.
 
 - GA4 Eventos clave
 
-Martes 16 de febrero
+Martes 26 de enero
 
 ### Que más personas terminen tu formulario
 
@@ -196,7 +196,7 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
 - Al final¿Qué campaña trae a los que compran?
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
 
 ## ¿No tienes página? Haces una gratis.
 
@@ -256,7 +256,7 @@ Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosi
 
 María Fernanda Vargas Ruiz V.GBM
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ## No me creas solo a mí.
 
@@ -280,7 +280,7 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - [ Influencer Magazine UK Perfil sobre mi trabajo con marcas que entran a Latinoamérica, en inglésMayo de 2026](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
-## Tu lugar en el grupo de febrero.
+## Tu lugar en el grupo de enero.
 
 ### Todo lo que incluye
 
@@ -306,19 +306,19 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 20 lugares en total
 
-Empezamos el martes 9 de febrero, 7:00 pm
+Empezamos el martes 19 de enero, 7:00 pm
 
 $4,500 precio regular
 
 $3,000$4,500MXN
 
-Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
+Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
-Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 11 de febrero a las 7:00 pm y te devuelvo todo tu dinero.
+Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
-Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
+Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
 ### Te sirve si ya pagas anuncios
 
@@ -332,7 +332,7 @@ Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la h
 
 ¿A qué hora son las clases?
 
-De 7:00 a 9:00 pm, hora de CDMX: martes 9, jueves 11 y martes 16 de febrero de 2027. Son en línea y en vivo.
+De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 2027. Son en línea y en vivo.
 
 ¿Y si falto a una?
 
@@ -364,22 +364,22 @@ Sí, con folio, al entregar tu tabla de costo por cliente. La emito yo; no es un
 
 ¿Y si no me sirve?
 
-Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 11 de febrero a las 7:00 pm y te devuelvo todo tu dinero.
+Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 ¿Cómo pago? ¿Dan factura?
 
 Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
-[Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
+[Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
 
 ## El próximo peso, ponlo donde sí te vende.
 
-Empezamos el martes 9 de febrero. Cupo limitado a 20 plazas. Aparta tu lugar.
+Empezamos el martes 19 de enero. Cupo limitado a 20 plazas. Aparta tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 9 de febrero. $4,500 $3,000 MXNhasta el 31 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
 
 [WhatsApp](https://wa.me/525539013827)

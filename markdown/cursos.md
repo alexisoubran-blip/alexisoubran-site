@@ -14,9 +14,9 @@ Preventa
 
 Tag Manager, analítica y medición con IA. De bono, haces tu página gratis.
 
-Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
+Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
 
-Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
+Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
 
 Apartar mi lugar
 
@@ -46,9 +46,9 @@ Preventa
 
 Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
 
-Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
+Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
 
-Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
+Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
 
 Apartar mi lugar
 
