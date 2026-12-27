@@ -4,9 +4,9 @@ Source: https://alexisoubran.com/es/fractional-cmo-mexico/
 
 [Inicio](https://alexisoubran.com/es/) / Fractional CMO en México
 
-Fractional CMO · México y LATAM
+CMO fraccional · Ciudad de México y LATAM
 
-# Un director de marketing senior, sin contratarlo de tiempo completo.
+# Fractional CMO en México: dirección de marketing, sin contratar de tiempo completo.
 
 Me hago cargo de la estrategia, los anuncios, los creadores, el CRM, la medición y las decisiones de cada semana. Sin sumar otro proveedor que nadie coordina.
 
@@ -14,9 +14,9 @@ Me hago cargo de la estrategia, los anuncios, los creadores, el CRM, la medició
 
 Definición
 
-## ¿Qué hace un Fractional CMO?
+## ¿Qué es y qué hace un Fractional CMO?
 
-A Un Fractional CMO es un líder de marketing senior que lleva la estrategia, las prioridades, la medición y el ritmo de trabajo, de medio tiempo o dentro del equipo.
+Un Fractional CMO, o CMO fraccional, es un director de marketing externo que trabaja contigo por tiempo parcial. Lleva la estrategia, las prioridades, el presupuesto y la medición, y coordina a tu equipo y a tus proveedores.
 
 En México, eso significa conectar el mensaje local, los canales, la creatividad, los creadores, el CRM, lo que dice ventas y los reportes a dirección, en lugar de llevar cada cosa por su lado.
 
@@ -122,11 +122,23 @@ El presupuesto y el tiempo del equipo se van a los canales y ofertas que mejor r
 
 Fractional CMO o agencia
 
-## La diferencia es quién responde.
+## Fractional CMO, agencia o CMO de planta: la diferencia es quién responde.
 
 Una agencia suele encargarse de una parte de la ejecución. Un Fractional CMO decide sobre el conjunto: qué se quiere hacer crecer, a dónde va el dinero, qué proveedor responde por qué, qué pruebas importan y cómo llegan los resultados a dirección.
 
 Se pueden combinar. En muchas empresas, el Fractional CMO coordina al equipo interno y a las agencias, en lugar de reemplazarlos.
+
+Fractional CMOAgenciaCMO de planta
+
+Qué haceDirige y decideEjecuta un servicioDirige y decide
+
+TiempoParcialPor proyecto o servicioCompleto
+
+Coordina a otros proveedoresSíNormalmente noSí
+
+Responde porEl conjunto y su efecto en ventasLo que se le contratóEl conjunto y su efecto en ventas
+
+Conviene cuandoYa hay actividad, pero nadie la dirigeYa sabes qué hacer y falta quien lo hagaHay trabajo directivo para toda la semana
 
 El mercado mexicano
 
@@ -161,6 +173,18 @@ Sí. Muchas veces es parte del trabajo: poner la meta de negocio, definir cómo 
 ### ¿Es solo para startups?
 
 No. También sirve para empresas globales que llegan a otro país, áreas en transición y marcas establecidas que necesitan liderazgo sin sumar otro puesto directivo fijo.
+
+### ¿Es lo mismo un CMO fraccional que un director de marketing externo?
+
+Sí, en la práctica. También se le dice Fractional CMO, CMO externo o CMO por horas. Lo importante es que dirija y responda por las decisiones, no que solo dé consejos.
+
+### ¿Para qué empresas no conviene?
+
+Si todavía no compruebas que alguien compra lo que vendes, es muy pronto. Tampoco conviene si solo buscas quien publique o diseñe: para eso funciona mejor una agencia o alguien de planta.
+
+### ¿Trabajas solo en Ciudad de México?
+
+No. Vivo en Ciudad de México y trabajo en línea con empresas de todo el país y de Latinoamérica, en español o en inglés.
 
 Temas relacionados
 

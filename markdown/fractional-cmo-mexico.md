@@ -6,7 +6,7 @@ Source: https://alexisoubran.com/fractional-cmo-mexico/
 
 Fractional CMO · Mexico + LATAM
 
-# Fractional CMO leadership for global brands entering and scaling in Mexico.
+# Fractional CMO in Mexico for companies growing here and global brands moving in.
 
 Senior ownership of GTM, paid media, creators, CRM, measurement and weekly revenue decisions without adding another disconnected vendor to the stack.
 
@@ -16,9 +16,9 @@ Definition
 
 ## What does a Fractional CMO do?
 
-A Fractional CMO is a senior marketing leader who owns strategy, priorities, measurement and operating cadence on a part-time or embedded basis.
+A Fractional CMO in Mexico is a part-time, external marketing director who owns strategy, priorities, budget and measurement, and coordinates your team and vendors. I am based in Mexico City and work in Spanish and English.
 
-For a global brand in Mexico, that means connecting local positioning, channel allocation, creative, creators, CRM, sales feedback and executive reporting into one decision system instead of managing each function in isolation.
+I work with companies already operating in Mexico and with global brands entering the market. In both cases, that means connecting local positioning, channel allocation, creative, creators, CRM, sales feedback and executive reporting into one decision system instead of managing each function in isolation.
 
 Best fit
 
@@ -122,11 +122,23 @@ Move budget and team attention toward the channels and offers with the strongest
 
 Fractional CMO vs agency
 
-## The distinction is ownership.
+## Fractional CMO, agency or full-time CMO: the difference is ownership.
 
 A marketing agency usually owns a defined execution scope. A Fractional CMO owns the decision architecture across scopes: what the company is trying to grow, where capital goes, which partners are accountable, which experiments matter and how results reach leadership.
 
 The two models can work together. In many companies, the Fractional CMO acts as the senior operator coordinating internal teams and specialist agencies rather than replacing them.
+
+Fractional CMOAgencyFull-time CMO
+
+RoleLeads and decidesDelivers a serviceLeads and decides
+
+TimePart-timePer project or serviceFull-time
+
+Coordinates other vendorsYesUsually notYes
+
+Accountable forThe whole system and its effect on salesThe scope it was hired forThe whole system and its effect on sales
+
+Best whenMarketing is active but nobody leads itYou know what to do and need it doneThere is a full week of leadership work
 
 Mexico market context
 
