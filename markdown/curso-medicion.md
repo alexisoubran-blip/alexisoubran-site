@@ -6,7 +6,7 @@ Curso en vivo: 19, 21 y 26 de enero de 2027
 
 # Deja de adivinar qué te vende.
 
-Te llegan formularios, pero no sabes qué anuncio trae las ventas. En 3 clases lo mides con Tag Manager y analítica, y usas IA para mejorar.
+Para negocios que ya pagan anuncios y no saben cuál les trae las ventas. En 3 clases lo mides con Tag Manager y analítica, y usas IA para mejorar.
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
@@ -93,6 +93,30 @@ La que trae más formularios no siempre es la que trae a los que compran.
 ### Dependes de lo que te cuente tu agencia
 
 Si no puedes revisar los números, tampoco puedes preguntar bien.
+
+## Un clic no es un cliente. Compruébalo.
+
+Este ejercicio es de la clase 1. Dale a Enviar con los campos vacíos, luego llénalos, y al final recarga la página de gracias.
+
+### Pide tu cotización
+
+NombreCorreo
+
+EnviarLlenarlo por mí
+
+### ¡Gracias! Recibimos tus datos
+
+Esta es la página de gracias.
+
+Recargar la páginaEmpezar de nuevo
+
+Si cuentas clics en EnviarSuma aunque haya errores0
+
+Si cuentas la página de graciasSuma otra vez si la recargan0
+
+Si cuentas el envío confirmadoSuma una vez por formulario0
+
+Es una simulación. Lo que escribas aquí no se guarda ni se envía.
 
 ## ¿Cuánto te cuesta un cliente?
 
@@ -224,7 +248,7 @@ Alexis Soubran con micrófono en el escenario de Merca2.0
 
 ## Hola, soy Alexis Soubran.
 
-Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
+No vivo de dar cursos: opero anuncios. Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
 Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
