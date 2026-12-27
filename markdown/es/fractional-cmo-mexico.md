@@ -158,6 +158,26 @@ El equipo necesita que medios, creatividad, ventas y dirección se hablen rápid
 
 [Cómo entrar al mercado mexicano](https://alexisoubran.com/mexico-market-entry-growth-strategy/)
 
+Precio
+
+## ¿Cuánto cuesta un Fractional CMO en México?
+
+Como referencia para Latinoamérica, entre $24,000 y $80,000 pesos al mes, según las horas y lo que lleve a su cargo. No encontré un estudio solo de México, así que úsalo para orientarte, no como tarifa oficial.
+
+Horas por semanaAl mes, en pesosQué suele incluir
+
+8 a 10 horas$24,000 a $36,000Estrategia, plan y revisión mensual
+
+16 a 20 horas$36,000 a $56,000Estrategia, dirección del equipo y reportes a dirección
+
+24 a 32 horas$56,000 a $80,000Casi un director completo, para lanzamientos o crecimiento fuerte
+
+Conversión de los rangos en dólares que publicó [Alan Melnick](https://www.alanmelnick.com/blog/cuanto-cuesta-cmo-fractional) en julio de 2026 (1,200 a 4,000 dólares), a unos 19.9 pesos por dólar en diciembre de 2026.
+
+Mi precio depende de cuántos canales y proveedores haya que dirigir. En una llamada de 30 minutos te lo digo, antes de que decidas nada.
+
+[Pedir mi precio](https://calendly.com/alexis-soubran/contact)
+
 Preguntas
 
 ## Lo que más me preguntan.

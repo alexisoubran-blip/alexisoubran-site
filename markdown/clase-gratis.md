@@ -4,31 +4,31 @@ Source: https://alexisoubran.com/clase-gratis/
 
 Clase gratis en vivo: jueves 7 de enero, 7:00 pm
 
-# ¿ChatGPT recomienda tu negocio?
+# ¿Por qué no llenan tu formulario?
 
-En una hora lo revisamos en vivo con tres negocios reales, y te digo qué hace que la IA nombre a unos y a otros no.
+En una hora reviso en vivo tres páginas reales, y te digo dónde se va la gente y qué cambiaría primero.
 
 [La da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/clase-gratis/#quien)
 
 ## Aparta tu lugar gratis
 
-Tu nombre Tu correo A qué te dedicas y en qué ciudad Registrarme gratis
+Tu nombre Tu correo A qué te dedicas y en qué ciudad Tu página, si quieres que la revise Registrarme gratis
 
 No se pudo enviar tu registro. Inténtalo otra vez o [regístrate por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20registrarme%20a%20la%20clase%20gratis%20del%20jueves%207%20de%20enero.%20Mi%20correo%20es%3A%20).
 
 Te voy a escribir sobre esta clase y mis cursos. [Aviso de privacidad](https://alexisoubran.com/privacy/)
 
-## Primero, preguntamos.
+## Primero, entramos como cliente.
 
-Le hacemos a ChatGPT las preguntas que haría un cliente, y vemos a quién nombra.
+Abrimos la página en el celular y tratamos de dejar los datos, sin ayuda.
 
-## Luego vemos de dónde lo sacó.
+## Luego vemos dónde se van.
 
-Rankings, directorios, medios, reseñas y sitios. Ahí se entiende por qué salió uno y no otro.
+Cuántos llegan, cuántos empiezan el formulario y cuántos lo envían. Casi nadie mide el de en medio.
 
 ## Y sales con tu primer paso.
 
-Te llevas la lista de lo que puedes revisar en tu negocio esa misma semana.
+Te llevas la lista para revisar tu propia página esa misma semana.
 
 Marcas con las que he trabajado
 
@@ -82,13 +82,13 @@ Sí. Al final te cuento de mi curso, que es de paga, y tú decides. Lo que veamo
 
 ¿Puedes revisar mi negocio?
 
-Voy a elegir tres entre quienes se registren. Escribe a qué te dedicas y en qué ciudad, para que pueda considerarte.
+Voy a elegir tres páginas entre quienes se registren. Deja la tuya en el registro para que pueda considerarte. La vamos a ver en vivo, frente al grupo.
 
 ¿Necesito saber de tecnología?
 
-No. Solo tu celular o computadora, y ganas de saber qué dice la IA de tu negocio.
+No. Solo tu celular o computadora, y ganas de ver tu página como la ve un cliente.
 
-## Descubre si la IA te conoce.
+## Descubre dónde se te van.
 
 Jueves 7 de enero, 7:00 pm, hora de CDMX. En línea y gratis.
 

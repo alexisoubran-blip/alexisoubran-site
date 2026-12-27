@@ -204,9 +204,9 @@ Let them meet Marketing, Sales, and Product. Then ask each stakeholder: Did they
 
 ## Engagement structures and pricing reference
 
-- Fractional CMO retainer: USD $6,000-$15,000/month for 10-20 hours/week.
+- Fractional CMO retainer, U.S. reference: USD $5,000-$15,000/month for 8-20 hours/week.
 
-- Mexico-based independents: typically 30-50% below U.S. benchmarks, with deeper local operating context.
+- Latin America reference: [published ranges](https://www.alanmelnick.com/blog/cuanto-cuesta-cmo-fractional) run from about USD $1,200 to $2,800/month for 8-20 hours/week, and up to $4,000 for near full-time work. There is no Mexico-only study that I know of, so treat them as orientation.
 
 - Project-scoped: GTM launch, brand repositioning, or audit + 90-day roadmap; often USD $10K-$40K fixed.
 

@@ -142,7 +142,7 @@ Sobre el autor
 
 Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
-## Clase gratis: ¿ChatGPT recomienda tu negocio?
+## Clase gratis: ¿Por qué no llenan tu formulario?
 
 Jueves 7 de enero de 2027, 7:00 pm, hora de la Ciudad de México. En vivo y en línea.
 

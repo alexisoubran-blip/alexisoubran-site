@@ -26,9 +26,9 @@ Apartar mi lugar
 
 Gratis
 
-## ¿ChatGPT recomienda tu negocio?
+## ¿Por qué no llenan tu formulario?
 
-Lo revisamos en vivo con tres negocios reales. Una hora, en línea.
+Reviso tres páginas reales en vivo y te digo dónde se va la gente. Una hora, en línea.
 
 CuándoJueves 7 de enero, 7:00 pm
 
