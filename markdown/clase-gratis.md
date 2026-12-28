@@ -12,7 +12,13 @@ En una hora reviso en vivo tres páginas reales, y te digo dónde se va la gente
 
 ## Aparta tu lugar gratis
 
-Tu nombre Tu correo A qué te dedicas y en qué ciudad Tu página, si quieres que la revise Registrarme gratis
+Tu nombre
+
+Tu correo
+
+Tu página (opcional, para revisarla)
+
+Registrarme gratis
 
 No se pudo enviar tu registro. Inténtalo otra vez o [regístrate por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20registrarme%20a%20la%20clase%20gratis%20del%20jueves%207%20de%20enero.%20Mi%20correo%20es%3A%20).
 

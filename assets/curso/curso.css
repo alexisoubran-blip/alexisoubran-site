@@ -409,3 +409,11 @@ body.site-page main.cx.cx .ar-rz h3{font-size:clamp(22px,2vw,28px);line-height:1
 .ar-rz>li{grid-template-columns:minmax(0,1fr);gap:20px;padding:28px 0}.ar-fl,.ar-ok .a{flex-direction:column;padding:20px}.ar-ok .a{padding:0}.ar-fl>b,.ar-ok .a b{width:100%}.ar-fl .par{width:100%;grid-template-columns:1fr 1fr}.ar-fl .par b{justify-content:center;padding-inline:8px;font-size:15px}
 .fl,.ar-ok .a .fl{flex:none;min-width:0;width:2px;height:22px;margin:5px 0}.fl::after{top:auto;bottom:0;right:-3px;transform:rotate(135deg)}.ar-ok .b{grid-template-columns:minmax(0,1fr);margin-top:22px;padding-top:22px}.ar-ok .b>div{padding:18px}}
 .ar-cas .in b{left:auto;right:18px;color:#101010}
+/* Registro: errores junto al campo y pregunta después de registrarse */
+.cx-f{display:grid;gap:6px}.cx-reg .cx-f label{display:block}.cx-reg label span{font-weight:400;color:#4f4f52}
+.cx-reg input[aria-invalid=true]:not(.hp){border-color:#b3073a;background:#fff5f7}
+body main.cx .cx-e{margin:0;font-size:14.5px;line-height:1.4;font-weight:600;color:#b3073a}.cx-e:empty{display:none}.cx-e button{font:inherit;color:inherit;background:none;border:0;padding:4px 0;text-decoration:underline;cursor:pointer}
+.cx-pg{margin:44px 0 0;padding:clamp(24px,3vw,36px);border:1px solid #36363c;border-radius:30px;max-width:900px}.cx-pg[hidden]{display:none}
+body.site-page main.cx.cx-simple .cx-pg h2{font-size:clamp(23px,2.4vw,30px)!important;margin:0 0 8px!important}.cx-pg p{margin:0;color:#c4c4c9}.cx-pgb{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0 0}
+.cx-pgb button{min-height:54px;padding:8px 12px;border-radius:14px;border:1.5px solid #6b6b73;background:#141416;color:#fff;font:600 16px/1.25 inherit;font-family:inherit;cursor:pointer}.cx-pgb button:hover,.cx-pgb button:focus-visible{border-color:#25f4ee}.cx-pgb button[aria-pressed=true]{background:#25f4ee;border-color:#25f4ee;color:#101010}#g-r:not(:empty){margin-top:16px;color:#fff}
+@media(max-width:760px){.cx-pgb{grid-template-columns:1fr 1fr}}

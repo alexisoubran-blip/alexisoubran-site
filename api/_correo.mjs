@@ -1,4 +1,8 @@
 /* Correos y contactos (Resend). La clave vive en Vercel como RESEND_API_KEY. */
+import { createHmac, timingSafeEqual } from 'node:crypto';
+/* Pase firmado: solo quien acaba de registrarse puede completar sus datos */
+export const pase = email => createHmac('sha256', process.env.RESEND_API_KEY).update(`gasto:${email}`).digest('hex');
+export const paseOk = (email, p) => /^[0-9a-f]{64}$/.test(p || '') && timingSafeEqual(Buffer.from(pase(email), 'hex'), Buffer.from(p, 'hex'));
 export const DE = 'Alexis Soubran <hola@alexisoubran.com>', RESPONDE = 'alexisoubran@gmail.com';
 export const SEG = { registrados: 'aa552d33-e87a-4fa5-b523-df37ad61f760', alumnos: '0497fa8e-4988-4282-a5fa-efc77f8636c0' };
 const API = 'https://api.resend.com';
