@@ -1,6 +1,13 @@
 {
   "routes": [
     {
+      "src": "/ig/?",
+      "status": 307,
+      "headers": {
+        "Location": "/cursos/?utm_source=instagram&utm_medium=bio&utm_campaign=perfil"
+      }
+    },
+    {
       "src": "/clase-gratis(/gracias|/entrar)?/?",
       "status": 308,
       "headers": {

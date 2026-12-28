@@ -1,10 +1,12 @@
 Source: https://alexisoubran.com/cursos/
 
-[Ir al contenido](https://alexisoubran.com/cursos/#main)
+[Ir al contenido](https://alexisoubran.com/cursos/#main)    Alexis Soubran
 
-# Cursos en vivo
+Alexis Soubran
 
-Que la IA te recomiende, saber qué anuncio vende y no perder los leads que ya pagaste. Los doy yo, en vivo y con tu caso.
+# Aprende marketing con IA, en vivo
+
+Dirijo Minimalist y llevo varios años dando cursos a directivos y especialistas de Latinoamérica.
 
 - [
 
