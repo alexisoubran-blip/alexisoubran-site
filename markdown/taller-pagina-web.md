@@ -32,7 +32,7 @@ Hacerla en el taller$300 MXN
 
 Solo 50 lugares por fecha. El precio de $150 termina el 29 de diciembre a medianoche.
 
-¿Qué día puedes?Martes 29de diciembreMartes 5de enero Y después, ¿qué más quieres lograr? Medir quién llega y quién compraCurso de medición: 7, 12 y 14 de enero+ $1,990 MXN Que ChatGPT te recomiende (GEO)Curso en vivo: 19, 21 y 26 de enero+ $1,990 MXN
+¿Qué día puedes?Martes 29de diciembreMartes 5de enero ¿Te interesa medirla o que ChatGPT la recomiende? Medir quién llega y quién compraCurso de medición: 7, 12 y 14 de enero+ $1,990 MXN Que ChatGPT te recomiende (GEO)Curso en vivo: 19, 21 y 26 de enero+ $1,990 MXN
 
 [Pagar $150 MXN con tarjeta](https://buy.stripe.com/5kQ8wQ9Su1Su3drcYH7N608)
 
