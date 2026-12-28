@@ -38,7 +38,7 @@ Solo 50 lugares por fecha. El precio de $280 termina el 29 de diciembre a median
 
 Total: $280 MXN (aprox. $15 USD)
 
-El taller no tiene reembolso. Si no puedes entrar, te quedas con la grabación. Antes de pagar, revisa [qué incluye y qué no](https://alexisoubran.com/taller-pagina-web/#incluye).
+Si no puedes entrar, te quedas con la grabación. El taller no tiene reembolso, así que antes de pagar revisa [qué incluye y qué no](https://alexisoubran.com/taller-pagina-web/#incluye).
 
 Los dólares son aproximados. El cobro es en pesos; si pagas desde otro país, Stripe puede mostrarte el total en tu moneda. Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). La garantía de la primera clase es solo para los cursos. Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
 
@@ -113,6 +113,8 @@ La campaña está lista y la landing no. Aprende a publicar una el mismo día, s
 Con una liga pueden ver tu trabajo desde el celular y escribirte ahí mismo.
 
 ## Así se ve lo que vas a hacer.
+
+Todo cambia cuando sabes qué pedirle a Claude.Si solo le dices «hazme una página», te da una genérica. Con seis indicaciones claras, la misma página se entiende y se antoja.Animación ilustrativa, sin sonido. Donas Nube es un negocio inventado.[Aprender a hacerla](https://alexisoubran.com/taller-pagina-web/#lugar)
 
 Mariana, nutrióloga en CoyoacánPlanes para comer bien sin dejar de vivir. Consulta en línea o en persona, $600.Agendar por WhatsApp
 
