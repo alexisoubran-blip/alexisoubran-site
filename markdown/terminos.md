@@ -12,7 +12,7 @@ En corto
 
 - Tu lugar queda apartado cuando se confirma tu pago.
 
-- Si no se junta el grupo mínimo o cancelo el curso, te devuelvo todo.
+- Si la primera clase no es para ti o cancelo el curso, te devuelvo todo.
 
 - Las clases son en vivo y quedan grabadas.
 
@@ -26,13 +26,13 @@ Al comprar un curso o registrarte a una clase aceptas estas condiciones. Para co
 
 El temario, las fechas, el horario, el precio y lo que incluye cada curso están en su página. Valen las condiciones publicadas el día que pagas. Estos son los grupos con inscripciones abiertas:
 
-CursoClasesPrecio con IVAPara abrir el grupo
+CursoClasesPrecio con IVA
 
-[Medición con IA](https://alexisoubran.com/curso-medicion/)19, 21 y 26 de enero de 2027, de 7:00 a 9:00 pm$3,000 hasta el 10 de enero; después, $4,500Mínimo 5 personas al 15 de enero
+[Medición con IA](https://alexisoubran.com/curso-medicion/)7, 12 y 14 de enero de 2027, de 7:00 a 9:00 pm$1,990 hasta el 5 de enero; después, $2,990
 
-[Que ChatGPT te recomiende](https://alexisoubran.com/curso-geo/)9, 11 y 16 de febrero de 2027, de 7:00 a 9:00 pm$3,000 hasta el 31 de enero; después, $4,500Mínimo 5 personas al 5 de febrero
+[Que ChatGPT te recomiende](https://alexisoubran.com/curso-geo/)19, 21 y 26 de enero de 2027, de 7:00 a 9:00 pm$1,990 hasta el 12 de enero; después, $2,990
 
-Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 20 lugares. Necesitas internet y una computadora. Lo que gastes en anuncios o en herramientas de paga va por tu cuenta.
+Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 50 lugares, y se abre sin importar cuántos se inscriban. Hasta el 5 de enero puedes comprar los dos cursos juntos por $2,990. Necesitas internet y una computadora. Lo que gastes en anuncios o en herramientas de paga va por tu cuenta.
 
 ## Pago y factura
 
@@ -50,11 +50,9 @@ Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 20 lugares
 
 Te devuelvo todo tu dinero en estos casos:
 
-- No se junta el grupo. Si no llegamos al mínimo en la fecha publicada, no se abre.
-
 - Cancelo el curso. O cambio las fechas y las nuevas no te quedan.
 
-- Garantía de la primera clase, en Medición con IA. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero de 2027 a las 7:00 pm.
+- Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes de que empiece la segunda: martes 12 de enero de 2027 a las 7:00 pm en Medición con IA, y jueves 21 de enero a las 7:00 pm en Que ChatGPT te recomiende. Si compraste los dos cursos, la fecha es la del 12 de enero y te devuelvo el paquete completo.
 
 - Te arrepientes a tiempo. En cualquier curso, tienes 5 días hábiles después de pagar para cancelar, si al comprar faltaban más de 10 días hábiles para la primera clase.
 
@@ -80,7 +78,7 @@ Se entrega con folio al terminar el trabajo que indica la página de cada curso.
 
 ## Clase gratis
 
-No cuesta nada y no te obliga a comprar. Si dejas la liga de tu página al registrarte, puedo revisarla en vivo frente al grupo. Si prefieres que no, avísame antes de la clase.
+No cuesta nada y no te obliga a comprar. Las cuentas que crees en Claude, GitHub y Vercel son tuyas, y cada servicio tiene sus propias condiciones y planes.
 
 ## Resultados
 

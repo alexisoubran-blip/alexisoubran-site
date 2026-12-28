@@ -298,7 +298,7 @@ Sí, con folio, al entregar tu plan de 90 días. La emito yo; no es un título o
 
 Sí, y el precio ya incluye IVA. Mándame tus datos fiscales al pagar.
 
-[Deja de adivinar qué te vende.Aprende a medir qué anuncio trae clientes, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+[Deja de adivinar qué te vende.Aprende a medir qué anuncio trae clientes, en 3 clases. Empieza el 7 de enero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 
 ## Ese cliente ya te buscó. Que no se te caiga.
 

@@ -2,7 +2,7 @@ Source: https://alexisoubran.com/curso-geo/
 
 [Ir al contenido](https://alexisoubran.com/curso-geo/#main)
 
-Curso en vivo: 9, 11 y 16 de febrero de 2027
+Curso en vivo: 19, 21 y 26 de enero de 2027
 
 # Que ChatGPT te recomiende a ti, no a tu competencia.
 
@@ -10,9 +10,9 @@ Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases armas tu pl
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-geo/#quien)
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
+[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-$4,500 $3,000 MXN hasta el 31 de enero.$4,500 MXN. 20 lugares.
+$1,990 MXN con IVA hasta el 12 de enero. Después, $2,990.$2,990 MXN con IVA.
 
 HoyLa meta
 
@@ -132,7 +132,7 @@ Tu página, tus reseñas y los lugares donde deberías estar, en orden de import
 
 Repites las mismas preguntas cada mes y comparas contra tu competencia.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)
 
 ## Lo hice primero con mi agencia.
 
@@ -158,7 +158,7 @@ Ranking de marcas en respuestas de IA: Minimalist Agency #1 con 23% de share of 
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-Martes 9 de febrero
+Martes 19 de enero
 
 ### Qué le preguntan a la IA tus clientes
 
@@ -174,7 +174,7 @@ Te llevas20 preguntas priorizadas y el mapa de quién sale en tu lugar.
 
 - ¿Son de confianza?
 
-Jueves 11 de febrero
+Jueves 21 de enero
 
 ### Cómo estar donde la IA busca
 
@@ -190,7 +190,7 @@ Te llevasTu lista de lugares para aparecer, con costo y orden.
 
 - Medios Con nota o con pauta
 
-Martes 16 de febrero
+Martes 26 de enero
 
 ### Que tu sitio se entienda, y saber si funciona
 
@@ -256,7 +256,7 @@ Tu constancia con folioTe la doy al entregar tu plan. No es un título oficial.
 
 Vista previa con un despacho contable inventado. El diseño final puede cambiar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-geo/#precio)
+[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)[Ver qué incluye y el precio](https://alexisoubran.com/curso-geo/#precio)
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -308,11 +308,11 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - [ Influencer Magazine UK Perfil sobre mi trabajo con marcas que entran a Latinoamérica, en inglésMayo de 2026](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
 
-## Tu lugar en el grupo de febrero.
+## Tu lugar en el grupo de enero.
 
 ### Todo lo que incluye
 
-- 6 horas en vivo conmigo, en grupo de máximo 20
+- 6 horas en vivo conmigo, en grupo de máximo 50
 
 - Revisión de casos del grupo durante las clases
 
@@ -324,21 +324,25 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Constancia con folio al entregar tu plan
 
-20 lugares en total
+50 lugares en total
 
-Empezamos el martes 9 de febrero, 7:00 pm
+Empezamos el martes 19 de enero, 7:00 pm
 
-$4,500 precio regular
+$1,990$2,990MXN
 
-$3,000$4,500MXN
+Precio de preventa hasta el 12 de enero. Desde el 13 de enero cuesta $2,990. Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
 
-Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
+[Pagar con tarjeta, $1,990](https://buy.stripe.com/8x2dRaaWy8gScO17En7N605)[Pagar con tarjeta, $2,990](https://buy.stripe.com/aFaaEY8Oq9kWbJXaQz7N606)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
-
-Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
+Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
+
+### Llévate los dos cursos por $2,990
+
+Medición y ChatGPT, 6 clases en vivo. Por separado, en preventa, son $3,980. Hasta el 5 de enero, con IVA incluido.
+
+[Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 
 ### Te sirve si vendes un servicio
 
@@ -352,7 +356,7 @@ Nadie puede garantizarte que una IA te recomiende, y desconfía de quien lo prom
 
 ¿A qué hora son las clases?
 
-De 7:00 a 9:00 pm, hora de CDMX: martes 9, jueves 11 y martes 16 de febrero de 2027. Son en línea y en vivo.
+De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 2027. Son en línea y en vivo.
 
 ¿Y si falto a una?
 
@@ -376,22 +380,22 @@ Sí, con folio, al entregar tu plan de 90 días. La emito yo; no es un título o
 
 ¿Cómo pago? ¿Dan factura?
 
-Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
+Con tarjeta Visa o Mastercard, en la página segura de Stripe. Si prefieres transferir, escríbeme por WhatsApp y te paso los datos. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
 ¿Qué es GEO o AEO?
 
 Son las siglas de moda para lo mismo: trabajar tu reputación y tu página para que las IA te entiendan y te citen. No reemplaza al SEO, lo complementa.
 
-[Deja de adivinar qué te vende.Tag Manager, analítica y medición con IA, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
+[Deja de adivinar qué te vende.Tag Manager, analítica y medición con IA, en 3 clases. Empieza el 7 de enero.Ver el otro curso](https://alexisoubran.com/curso-medicion/)
 
 ## La próxima vez que pregunten, que salga tu nombre.
 
-Empezamos el martes 9 de febrero. Cupo limitado a 20 plazas. Aparta tu lugar.
+Empezamos el martes 19 de enero, a las 7:00 pm. Son 50 lugares.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 9 de febrero. $4,500 $3,000 MXNhasta el 31 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%209%20de%20febrero.%20Mi%20negocio%20es%3A%20)
+Empieza el 19 de enero. $1,990 MXNhasta el 12 de enero$2,990 MXN[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)
 
 [WhatsApp](https://wa.me/525539013827)

@@ -1,22 +1,21 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Alexis Soubran//Clase gratis//ES
+CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:clase-gratis-20270107@alexisoubran.com
-SEQUENCE:1
-DTSTAMP:20261227T030000Z
-DTSTART:20270108T010000Z
-DTEND:20270108T020000Z
-SUMMARY:Clase gratis: ¿Por qué no llenan tu formulario?
-DESCRIPTION:Clase en vivo con Alexis Soubran. Entra aquí: 
- https://alexisoubran.com/clase-gratis/entrar/
-LOCATION:https://alexisoubran.com/clase-gratis/entrar/
-URL:https://alexisoubran.com/clase-gratis/entrar/
+UID:clase-web-20261229@alexisoubran.com
+SEQUENCE:2
+DTSTAMP:20261228T030000Z
+DTSTART:20261230T010000Z
+DTEND:20261230T020000Z
+SUMMARY:Clase gratis: haz tu página web en una hora
+DESCRIPTION:Con Alexis Soubran. Entra aquí:
+  https://alexisoubran.com/clase-gratis/entrar/
 BEGIN:VALARM
-TRIGGER:-PT30M
+TRIGGER:-PT1H
 ACTION:DISPLAY
-DESCRIPTION:La clase empieza en 30 minutos
+DESCRIPTION:Empieza en una hora
 END:VALARM
 END:VEVENT
 END:VCALENDAR

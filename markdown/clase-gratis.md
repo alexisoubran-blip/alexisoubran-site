@@ -2,11 +2,11 @@ Source: https://alexisoubran.com/clase-gratis/
 
 [Ir al contenido](https://alexisoubran.com/clase-gratis/#main)
 
-Clase gratis en vivo: jueves 7 de enero, 7:00 pm
+Clase gratis en vivo, 7:00 pm, hora de CDMX
 
-# ¿Por qué no llenan tu formulario?
+# Haz tu página web en una hora.
 
-En una hora reviso en vivo tres páginas reales, y te digo dónde se va la gente y qué cambiaría primero.
+La armamos juntos con Claude, GitHub y Vercel, sin saber programar. Terminas con tu página personal en internet. Este sitio está hecho así.
 
 [La da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/clase-gratis/#quien)
 
@@ -16,25 +16,23 @@ Tu nombre
 
 Tu correo
 
-Tu página (opcional, para revisarla)
+¿Qué día puedes?Martes 29de diciembreMartes 5de enero Registrarme gratis
 
-Registrarme gratis
-
-No se pudo enviar tu registro. Inténtalo otra vez o [regístrate por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20registrarme%20a%20la%20clase%20gratis%20del%20jueves%207%20de%20enero.%20Mi%20correo%20es%3A%20).
+No se pudo enviar tu registro. Inténtalo otra vez o [regístrate por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20registrarme%20a%20la%20clase%20gratis%20de%20p%C3%A1gina%20web.%20Mi%20correo%20es%3A%20).
 
 Alexis Rivera Soubran usa tus datos para darte la clase y escribirte sobre sus cursos. Puedes darte de baja cuando quieras. [Aviso de privacidad](https://alexisoubran.com/privacidad/)
 
-## Primero, entramos como cliente.
+## Le cuentas a Claude quién eres.
 
-Abrimos la página en el celular y tratamos de dejar los datos, sin ayuda.
+Qué haces, qué quieres mostrar y cómo quieres que se vea. Con eso te arma la primera versión.
 
-## Luego vemos dónde se van.
+## La guardas en GitHub.
 
-Cuántos llegan, cuántos empiezan el formulario y cuántos lo envían. Casi nadie mide el de en medio.
+Es donde viven los archivos de tu página. Así la puedes cambiar cuando quieras, y sigue siendo tuya.
 
-## Y sales con tu primer paso.
+## Y Vercel la pone en internet.
 
-Te llevas la lista para revisar tu propia página esa misma semana.
+Sales de la clase con una liga que ya puedes mandar.
 
 Marcas con las que he trabajado
 
@@ -74,32 +72,36 @@ Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Part
 
 Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
-La clase la imparto yo, en vivo. Trae tu negocio y tus dudas.
+La clase la doy yo, en vivo. Este sitio está hecho con Claude, GitHub y Vercel, y te enseño los mismos pasos.
 
 ## Aquí respondo tus dudas
 
+¿Qué necesito?
+
+Una computadora y tres cuentas gratis: Claude, GitHub y Vercel. Al registrarte te paso las ligas para crearlas antes de la clase.
+
+¿Necesito saber programar?
+
+No. Tú escribes lo que quieres y Claude arma la página. Yo te digo qué pedirle y dónde dar clic.
+
+¿Me cuesta algo tenerla en internet?
+
+Si es tu página personal, puedes usar el plan gratis de Vercel. Ese plan no es para uso comercial: si la página es para vender, necesitas el de paga. Tu propio dominio también se paga aparte.
+
 ¿Cuánto dura?
 
-Una hora: de 7:00 a 8:00 pm, hora de CDMX, el jueves 7 de enero de 2027.
+Una hora, de 7:00 a 8:00 pm, hora de CDMX. La clase del martes 5 de enero es la misma que la del martes 29 de diciembre.
 
 ¿De verdad es gratis?
 
-Sí. Al final te cuento de mi curso, que es de paga, y tú decides. Lo que veamos en la clase te sirve aunque no lo tomes.
+Sí. Al final te cuento de mis cursos, que son de paga, y tú decides. Tu página se queda contigo aunque no los tomes.
 
-¿Puedes revisar mi negocio?
+## Sal con tu página en internet.
 
-Voy a elegir tres páginas entre quienes se registren. Deja la tuya en el registro para que pueda considerarte. La vamos a ver en vivo, frente al grupo.
-
-¿Necesito saber de tecnología?
-
-No. Solo tu celular o computadora, y ganas de ver tu página como la ve un cliente.
-
-## Descubre dónde se te van.
-
-Jueves 7 de enero, 7:00 pm, hora de CDMX. En línea y gratis.
+Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX. En línea y gratis.
 
 [Registrarme gratis](https://alexisoubran.com/clase-gratis/#registro)
 
-Clase gratisjueves 7 de enero, 7:00 pm[Registrarme](https://alexisoubran.com/clase-gratis/#registro)
+Clase gratis29 de diciembre o 5 de enero, 7:00 pm[Registrarme](https://alexisoubran.com/clase-gratis/#registro)
 
 [WhatsApp](https://wa.me/525539013827)

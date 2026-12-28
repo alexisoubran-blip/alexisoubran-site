@@ -59,6 +59,7 @@
     p.addEventListener('click', () => { const on = t.parentNode.classList.toggle('stop'); p.setAttribute('aria-pressed', on); });
   })();
 
+  document.querySelectorAll('[data-fin]').forEach(e => { if (Date.now() > new Date(e.dataset.fin)) e.remove(); });
   /* ---------- Preventa: fecha límite real; al pasar, queda el precio regular ---------- */
   (() => {
     const m = $('main.cx'), els = $$('.cx-count'), pre = new Date(m.dataset.preventa), start = new Date(m.dataset.inicio);

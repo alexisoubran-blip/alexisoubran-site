@@ -2,7 +2,7 @@ Source: https://alexisoubran.com/curso-medicion/
 
 [Ir al contenido](https://alexisoubran.com/curso-medicion/#main)
 
-Curso en vivo: 19, 21 y 26 de enero de 2027
+Curso en vivo: 7, 12 y 14 de enero de 2027
 
 # Deja de adivinar qué te vende.
 
@@ -12,7 +12,7 @@ Para negocios que ya pagan anuncios y no saben cuál les trae las ventas. En 3 c
 
 [Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
 
-$4,500 $3,000 MXN hasta el 10 de enero.$4,500 MXN. 20 lugares.
+$1,990 MXN con IVA hasta el 5 de enero. Después, $2,990.$2,990 MXN con IVA.
 
 Lo que ves hoyLo que te vendió
 
@@ -168,7 +168,7 @@ Resultados publicados por Minimalist. Son campañas de la agencia con equipo com
 
 De 7:00 a 9:00 pm, hora de CDMX, en vivo y en línea. Se quedan grabadas por si un día no llegas.
 
-Martes 19 de enero
+Jueves 7 de enero
 
 ### Mide tus conversiones sin romper tu página
 
@@ -184,7 +184,7 @@ Te llevasTu Tag Manager instalado y tus conversiones ya contándose.
 
 - Compra hecha
 
-Jueves 21 de enero
+Martes 12 de enero
 
 ### Que Google y Meta reciban la señal correcta
 
@@ -200,7 +200,7 @@ Te llevasTus conversiones conectadas y tu lista de revisión.
 
 - GA4 Eventos clave
 
-Martes 26 de enero
+Jueves 14 de enero
 
 ### Que más personas terminen tu formulario
 
@@ -216,9 +216,9 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
 [Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
 
-## ¿No tienes página? Haces una gratis.
+## ¿No tienes página? La hacemos antes.
 
-Al apartar tu lugar te doy un bono en video para armarla con IA antes de la primera clase. Así llegas con dónde practicar.
+En la clase gratis la armamos en una hora, con Claude, GitHub y Vercel. Si no puedes entrar, tu lugar en el curso incluye la grabación.
 
 -
 
@@ -234,9 +234,11 @@ Sencilla, clara y pensada para el celular. Le pides cambios escribiendo, sin pro
 
 -
 
-### La publicas sin pagar hospedaje
+### La publicas
 
-Queda en internet y lista para medirla. Si quieres tu propio dominio, ese se paga aparte.
+Queda en internet y lista para medirla. Los planes gratis son para páginas personales; para la de tu negocio, revisa el de paga.
+
+[Ir a la clase gratis](https://alexisoubran.com/clase-gratis/)
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -302,7 +304,7 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 ### Todo lo que incluye
 
-- 6 horas en vivo conmigo, en grupo de máximo 20
+- 6 horas en vivo conmigo, en grupo de máximo 50
 
 - Revisión de casos del grupo durante las clases
 
@@ -316,29 +318,31 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Instrucciones para usar IA en cada paso, listas para copiar
 
-- Bono en video: haz tu página gratis con IA
+- La grabación de la clase para hacer tu página con Claude
 
 - Las grabaciones de las 3 clases
 
 - Constancia con folio al entregar tu tabla
 
-20 lugares en total
+50 lugares en total
 
-Empezamos el martes 19 de enero, 7:00 pm
+Empezamos el jueves 7 de enero, 7:00 pm
 
-$4,500 precio regular
+$1,990$2,990MXN
 
-$3,000$4,500MXN
+Precio de preventa hasta el 5 de enero. Desde el 6 de enero cuesta $2,990. Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
 
-Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
+[Pagar con tarjeta, $1,990](https://buy.stripe.com/28E14o2q2dBc8xLf6P7N603)[Pagar con tarjeta, $2,990](https://buy.stripe.com/00wbJ2c0CeFgbJX7En7N604)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%207%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
 
-[Pagar con tarjeta, $3,000](https://buy.stripe.com/dRm5kEggSeFgg0dgaT7N600)[Pagar con tarjeta, $4,500](https://buy.stripe.com/fZu6oI1lY1Su8xL8Ir7N601)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
-
-Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
-
-Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
+Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del martes 12 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
+
+### Llévate los dos cursos por $2,990
+
+Medición y ChatGPT, 6 clases en vivo. Por separado, en preventa, son $3,980. Hasta el 5 de enero, con IVA incluido.
+
+[Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 
 ### Te sirve si ya pagas anuncios
 
@@ -346,13 +350,13 @@ Tus clientes llenan un formulario, agendan una cita o compran en tu tienda en l�
 
 ### No te sirve si solo vendes por mensajes
 
-Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la haces con el bono. Si ya tienes y no sabes si se le puede pegar código, mándame la liga antes de pagar.
+Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la hacemos en la [clase gratis](https://alexisoubran.com/clase-gratis/). Si ya tienes y no sabes si se le puede pegar código, mándame la liga antes de pagar.
 
 ## Aquí respondo tus dudas
 
 ¿A qué hora son las clases?
 
-De 7:00 a 9:00 pm, hora de CDMX: martes 19, jueves 21 y martes 26 de enero de 2027. Son en línea y en vivo.
+De 7:00 a 9:00 pm, hora de CDMX: jueves 7, martes 12 y jueves 14 de enero de 2027. Son en línea y en vivo.
 
 ¿Y si falto a una?
 
@@ -384,22 +388,22 @@ Sí, con folio, al entregar tu tabla de costo por cliente. La emito yo; no es un
 
 ¿Y si no me sirve?
 
-Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
+Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del martes 12 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 ¿Cómo pago? ¿Dan factura?
 
 Con tarjeta Visa o Mastercard, en la página segura de Stripe. Si prefieres transferir, escríbeme por WhatsApp y te paso los datos. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
-[Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
+[Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 19 de enero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
 
 ## El próximo peso, ponlo donde sí te vende.
 
-Empezamos el martes 19 de enero. Cupo limitado a 20 plazas. Aparta tu lugar.
+Empezamos el jueves 7 de enero, a las 7:00 pm. Son 50 lugares.
 
 [Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
+Empieza el 7 de enero. $1,990 MXNhasta el 5 de enero$2,990 MXN[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 [WhatsApp](https://wa.me/525539013827)

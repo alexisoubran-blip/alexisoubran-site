@@ -35,19 +35,29 @@ export const PIE_REGISTRO = `Te llega porque te registraste en alexisoubran.com.
 export const PIE_ALUMNO = `Te llega porque compraste el curso en alexisoubran.com. ${PRIV}`;
 export const PIE_LISTA = `Te llega porque te registraste o compraste en alexisoubran.com. <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#5f5f66">Darme de baja</a>. ${PRIV}`;
 
-export const registro = n => ({ asunto: 'Ya tienes lugar el jueves 7', html: carta([
-  `Hola ${esc(n)}, ya quedaste para la clase del jueves 7 de enero, 7:00 pm, hora de CDMX.`,
-  'Ese día entras desde esta página:', { boton: 'Entrar a la clase', url: 'https://alexisoubran.com/clase-gratis/entrar/' },
-  'Antes de la clase haz una prueba de dos minutos: abre tu página en el celular y trata de dejar tus datos como si fueras cliente. Apunta dónde te dio flojera seguir. Eso es justo lo que vamos a ver.',
-  'Si quieres que revise tu página en vivo, respóndeme con la liga.', 'Alexis'], PIE_REGISTRO) });
+/* Fechas de la clase gratis; al pasar la primera, solo queda la segunda */
+export const DIAS = { '29 de diciembre': 'martes 29 de diciembre', '5 de enero': 'martes 5 de enero' };
+export const diaClase = (d, ahora = Date.now()) => (ahora > Date.parse('2026-12-29T20:00:00-06:00') || !DIAS[d] ? (ahora > Date.parse('2026-12-29T20:00:00-06:00') ? '5 de enero' : '29 de diciembre') : d);
+const A = (u, t) => `<a href="${u}" style="color:#c4083f">${t}</a>`;
+export const registro = (n, d) => ({ asunto: `Tu lugar para el ${DIAS[d]}`, html: carta([
+  `Hola ${esc(n)}, ya tienes lugar en la clase del ${DIAS[d]}, 7:00 pm, hora de CDMX. En una hora vas a tener tu página en internet.`,
+  'Ese día entras desde aquí:', { boton: 'Entrar a la clase', url: 'https://alexisoubran.com/clase-gratis/entrar/' },
+  'Para no perder tiempo, crea antes estas tres cuentas gratis:',
+  { ol: [A('https://claude.ai/', 'Claude') + ', para armar la página.', A('https://github.com/signup', 'GitHub') + ', para guardarla.', A('https://vercel.com/signup', 'Vercel') + ', para ponerla en internet. Entra con tu cuenta de GitHub.'] },
+  'Ten a la mano una foto tuya, tres líneas sobre lo que haces y las ligas que quieras mostrar.', 'Si algo no te deja crear una cuenta, respóndeme y lo vemos antes.', 'Alexis'], PIE_REGISTRO) });
 
-export const alumno = n => ({ asunto: 'Ya estás dentro. Empieza por aquí', html: carta([
-  `Hola ${esc(n)}, recibí tu pago. Tu lugar está apartado.`,
-  'Clases: martes 19, jueves 21 y martes 26 de enero, de 7:00 a 9:00 pm, hora de CDMX.',
-  { boton: 'Guardar las 3 clases', url: 'https://alexisoubran.com/curso-medicion/curso.ics' }, 'Antes del 19 necesito dos cosas:',
-  { ol: ['Respóndeme con la liga de tu página. Si no tienes, te mando el video para hacer una gratis.', 'Si alguien más administra tu página, pídele acceso desde hoy.'] },
+const PAG = ['Respóndeme con la liga de tu página. Si no tienes, entra a la ' + A('https://alexisoubran.com/clase-gratis/', 'clase gratis') + ' o te mando la grabación para hacerla.', 'Si alguien más administra tu página, pídele acceso desde hoy.'];
+export const CURSOS = {
+  medicion: { que: 'Medición con IA', clases: 'jueves 7, martes 12 y jueves 14 de enero', ics: 'curso-medicion', n: 3, ol: PAG, limite: 'martes 12 de enero' },
+  geo: { que: 'Que ChatGPT te recomiende', clases: 'martes 19, jueves 21 y martes 26 de enero', ics: 'curso-geo', n: 3, ol: ['Respóndeme con la liga de tu página, qué servicio vendes y en qué ciudad.', 'Pregúntale a ChatGPT a quién recomienda para lo que vendes, y guarda la respuesta.'], limite: 'jueves 21 de enero' },
+  pack: { que: 'los dos cursos', clases: 'medición, el 7, 12 y 14 de enero; ChatGPT, el 19, 21 y 26 de enero', ics: 'cursos', n: 6, ol: PAG, limite: 'martes 12 de enero' },
+};
+export const alumno = (n, c) => { const k = CURSOS[c]; return { asunto: 'Ya estás dentro. Empieza por aquí', html: carta([
+  `Hola ${esc(n)}, recibí tu pago. Tu lugar está apartado: ${k.que}.`,
+  `Clases: ${k.clases}, de 7:00 a 9:00 pm, hora de CDMX. La liga para entrar te llega por correo antes de la primera.`,
+  { boton: `Guardar las ${k.n} clases`, url: `https://alexisoubran.com/${k.ics}/curso.ics` }, 'Antes de empezar necesito dos cosas:', { ol: k.ol },
   '¿Necesitas factura? Mándame tu constancia de situación fiscal y el uso de CFDI.',
-  'Si para el 15 de enero no somos al menos 5, te devuelvo todo tu dinero.', 'Alexis'], PIE_ALUMNO) });
+  `Si tomas la primera clase y no es para ti, escríbeme antes del ${k.limite} a las 7:00 pm y te devuelvo todo tu dinero.`, 'Alexis'], PIE_ALUMNO) }; };
 
 export const enviar = (a, { asunto, html }, idem, extra = {}) => api('POST', '/emails', { from: DE, to: [a], reply_to: RESPONDE, subject: asunto, html, text: plano(html), ...extra }, idem);
 /* Aviso para Alexis; si falla, no detiene nada */

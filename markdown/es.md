@@ -227,7 +227,7 @@ Cursos en vivo
 
 ## Cursos en vivo, con tu negocio como caso.
 
-Los doy yo, no un video grabado. 20 lugares por grupo. Si no se juntan 5 personas, te devuelvo todo.
+Los doy yo, en vivo. Y si la primera clase no es para ti, te devuelvo tu dinero.
 
 [Ver todos ↗](https://alexisoubran.com/cursos/)
 
@@ -237,11 +237,11 @@ Preventa
 
 ### Deja de adivinar qué te vende
 
-Tag Manager, analítica y medición con IA. De bono, haces tu página gratis.
+Tag Manager, analítica y medición con IA. Sabes qué anuncio te trae clientes.
 
-Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
+Cuándo7, 12 y 14 de enero, 7:00 a 9:00 pm
 
-Precio$3,000 MXN hasta el 10 de enero. Después, $4,500.
+Precio$1,990 MXN hasta el 5 de enero. Después, $2,990.
 
 Apartar mi lugar
 
@@ -251,11 +251,11 @@ Apartar mi lugar
 
 Gratis
 
-### ¿Por qué no llenan tu formulario?
+### Haz tu página web en una hora
 
-Reviso tres páginas reales en vivo y te digo dónde se va la gente. Una hora, en línea.
+La armamos en vivo con Claude, GitHub y Vercel, sin saber programar.
 
-CuándoJueves 7 de enero, 7:00 pm
+Cuándo29 de diciembre o 5 de enero, 7:00 pm
 
 PrecioGratis
 
@@ -271,9 +271,9 @@ Preventa
 
 Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
 
-Cuándo9, 11 y 16 de febrero, 7:00 a 9:00 pm
+Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
 
-Precio$3,000 MXN hasta el 31 de enero. Después, $4,500.
+Precio$1,990 MXN hasta el 12 de enero. Después, $2,990.
 
 Apartar mi lugar
 

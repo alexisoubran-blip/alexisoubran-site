@@ -8,6 +8,8 @@
   const f = document.getElementById('registro');
   if (f) {
     f.elements.origen.value = get('origen') || 'directo';
+    /* La primera fecha se quita cuando ya pasó */
+    f.querySelectorAll('[data-pasa]').forEach(l => { if (Date.now() > new Date(l.dataset.pasa)) { l.hidden = true; l.querySelector('input').disabled = true; f.querySelector('[data-pasa] ~ label input').checked = true; } });
     let begun = false; f.addEventListener('input', () => { if (!begun) { begun = true; dl({ event: 'clase_gratis_inicio' }); } });
     /* Errores junto a cada campo, en español */
     f.noValidate = true;
@@ -25,23 +27,26 @@
         /* Registro propio; si no responde, sale por FormSubmit como respaldo */
         if (PROPIO) {
           const n = await fetch('/api/registro', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f))) }).then(x => x.json()).catch(() => ({}));
-          if (n.success === true) { put('registro', '1'); put('correo', C.value); put('pase', n.pase || ''); location.href = '/clase-gratis/gracias/'; return; }
+          if (n.success === true) { put('registro', '1'); put('dia', f.elements.dia.value); put('correo', C.value); put('pase', n.pase || ''); location.href = '/clase-gratis/gracias/'; return; }
         }
         const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) }), j = await r.json();
         if (!r.ok || String(j.success) !== 'true') throw 0;
-        put('registro', '1'); location.href = '/clase-gratis/gracias/';
+        put('registro', '1'); put('dia', f.elements.dia.value); location.href = '/clase-gratis/gracias/';
       } catch (x) {
         /* Si falla, sus datos se van listos en el mensaje de WhatsApp */
         const v = n => (f.elements[n] ? f.elements[n].value.trim() : ''), w = err.querySelector('a[href*="wa.me"]');
-        if (w) w.href = 'https://wa.me/525539013827?text=' + encodeURIComponent(`Hola Alexis, quiero entrar a la clase gratis del 7 de enero.\nNombre: ${v('nombre')}\nCorreo: ${v('correo') || v('email')}${v('pagina') ? '\nMi página: ' + v('pagina') : ''}`);
+        if (w) w.href = 'https://wa.me/525539013827?text=' + encodeURIComponent(`Hola Alexis, quiero entrar a la clase gratis del ${v('dia')}.\nNombre: ${v('nombre')}\nCorreo: ${v('correo') || v('email')}${v('pagina') ? '\nMi página: ' + v('pagina') : ''}`);
         err.hidden = false; b.disabled = false; b.textContent = t; dl({ event: 'clase_gratis_error' }); }
     });
   }
   /* El registro cuenta una sola vez y solo si de verdad se envió */
   if (location.pathname.includes('/gracias') && get('registro') === '1') { put('registro', '2'); dl({ event: 'clase_gratis_registro', origen: get('origen') || 'directo' }); }
+  /* Fecha que eligió */
+  const dia = get('dia') || (Date.now() > new Date('2026-12-29T20:00:00-06:00') ? '5 de enero' : '');
+  if (dia) document.querySelectorAll('[data-dia]').forEach(e => { e.hidden = e.dataset.dia !== dia; });
   /* Pregunta después del registro: no estorba para apartar el lugar */
   const g = document.getElementById('g-q'), pase = get('pase'), correo = get('correo');
-  if (g && correo) { const s = document.getElementById('g-c'); s.textContent = ` También te mandé la confirmación a ${correo}.`; s.hidden = false; }
+  if (g && correo && pase) { const s = document.getElementById('g-c'); s.textContent = ` También te mandé la confirmación a ${correo}.`; s.hidden = false; }
   if (g && pase && correo) {
     g.hidden = false; const B = [...g.querySelectorAll('button')], res = document.getElementById('g-r');
     B.forEach(b => { b.onclick = async () => {

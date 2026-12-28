@@ -134,7 +134,7 @@ Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Me
 
 ## Deja de adivinar qué te vende
 
-Curso en vivo de 3 clases: Tag Manager, GA4, Google Ads y Meta, con tu propia cuenta. 9, 11 y 16 de febrero de 2027.
+Curso en vivo de 3 clases: Tag Manager, GA4, Google Ads y Meta, con tu propia cuenta. 7, 12 y 14 de enero de 2027.
 
 [Ver el curso de medición](https://alexisoubran.com/curso-medicion/)
 

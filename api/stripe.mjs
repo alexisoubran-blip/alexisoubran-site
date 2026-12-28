@@ -1,7 +1,7 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { SEG, alumno, enviar, avisar, contacto, agregar, quitar } from './_correo.mjs';
+import { SEG, CURSOS, alumno, enviar, avisar, contacto, agregar, quitar } from './_correo.mjs';
 
-const LIGAS = ['plink_1UrRcKJTZeWmhjLLCKGqc6zY', 'plink_1UrRcKJTZeWmhjLL5hlLOPrP']; /* preventa y precio regular, enero 2027 */
+const LIGAS = { plink_1UrTU1JTZeWmhjLL2CdsK0uJ: 'medicion', plink_1UrTU2JTZeWmhjLLHMpQio19: 'medicion', plink_1UrTU3JTZeWmhjLLKhdHYQAf: 'geo', plink_1UrTU3JTZeWmhjLLwFUcswnp: 'geo', plink_1UrTU4JTZeWmhjLL17yJLR5v: 'pack' }; /* enero 2027 */
 
 export function firma(cuerpo, cabecera, secreto, ahora = Date.now() / 1000) {
   const p = (cabecera || '').split(',').map(x => x.split('=')), t = p.find(x => x[0] === 't')?.[1];
@@ -16,7 +16,7 @@ export async function POST(req) {
   const cuerpo = await req.text();
   if (!firma(cuerpo, req.headers.get('stripe-signature'), s)) return new Response('Firma inválida', { status: 400 });
   const ev = JSON.parse(cuerpo), x = ev.data?.object;
-  if (ev.type !== 'checkout.session.completed' || x.payment_status !== 'paid' || !LIGAS.includes(x.payment_link)) return new Response('Sin acción');
+  if (ev.type !== 'checkout.session.completed' || x.payment_status !== 'paid' || !Object.hasOwn(LIGAS, x.payment_link || '')) return new Response('Sin acción');
   const email = (x.customer_details?.email || '').toLowerCase(), nombre = x.customer_details?.name || '', corto = nombre.split(/\s+/)[0] || 'qué tal';
   const campo = k => { const c = (x.custom_fields || []).find(f => f.key === k); return c?.text?.value || c?.dropdown?.value || ''; };
   if (!email) return new Response('Sin correo');
@@ -24,8 +24,8 @@ export async function POST(req) {
     await contacto(email, corto, { pagina: campo('pagina') });
     await agregar(email, SEG.alumnos);
     await quitar(email, SEG.registrados);
-    await enviar(email, alumno(corto), `alumno/${x.id}`);
-    await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
+    await enviar(email, alumno(corto, LIGAS[x.payment_link]), `alumno/${x.id}`);
+    await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Curso', CURSOS[LIGAS[x.payment_link]].que], ['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
     return new Response('ok');
   } catch (e) { console.error('stripe', e.message); return new Response('Reintentar', { status: 500 }); }
 }

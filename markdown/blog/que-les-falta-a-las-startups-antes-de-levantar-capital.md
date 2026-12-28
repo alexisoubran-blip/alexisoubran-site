@@ -134,7 +134,7 @@ Conviene tenerlo listo y probado antes de invertir. Así la primera campaña emp
 
 ## ¿Quieres dejar tu medición lista?
 
-En febrero doy un curso en vivo de 3 clases donde armamos justo esto: Tag Manager, GA4, conversiones en Google Ads y Meta, y costo por cliente. Son el 9, 11 y 16 de febrero de 2027: [Deja de adivinar qué te vende](https://alexisoubran.com/curso-medicion/). Y si lo que te preocupa es cómo te describe la IA, lee [cómo pasamos de #2 a #1 en ChatGPT](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
+En febrero doy un curso en vivo de 3 clases donde armamos justo esto: Tag Manager, GA4, conversiones en Google Ads y Meta, y costo por cliente. Son el 7, 12 y 14 de enero de 2027: [Deja de adivinar qué te vende](https://alexisoubran.com/curso-medicion/). Y si lo que te preocupa es cómo te describe la IA, lee [cómo pasamos de #2 a #1 en ChatGPT](https://alexisoubran.com/blog/como-aparecer-en-chatgpt-caso-minimalist/).
 
 Alexis Soubran
 
@@ -142,9 +142,9 @@ Sobre el autor
 
 Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
 
-## Clase gratis: ¿Por qué no llenan tu formulario?
+## Clase gratis: haz tu página web en una hora
 
-Jueves 7 de enero de 2027, 7:00 pm, hora de la Ciudad de México. En vivo y en línea.
+Con Claude, GitHub y Vercel. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de la Ciudad de México.
 
 [Apartar mi lugar gratis](https://alexisoubran.com/clase-gratis/)
 
