@@ -10,7 +10,7 @@ Para negocios que ya pagan anuncios y no saben cuál les trae las ventas. En 3 c
 
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
+[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
 
 $4,500 $3,000 MXN hasta el 10 de enero.$4,500 MXN. 20 lugares.
 
@@ -132,7 +132,7 @@ $1,667te cuesta un cliente, solo en anuncios
 
 ¿Te faltó algún número, o no sabes de qué anuncio salió cada venta? Eso es lo que arreglamos en el curso.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 [ Portada del video de Alexis Soubran: ¿Cuánto es un buen ROAS? Ver video](https://www.tiktok.com/@alexis_soub/video/7510755122910170386)
 
@@ -168,7 +168,7 @@ Unificamos la medición con GA4 y la API de conversiones. Primer semestre de 202
 
 Resultados publicados por Minimalist. Son campañas de la agencia con equipo completo, no resultados de alumnos, y en cada una hubo más factores que la medición.
 
-[Quiero medir así](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Quiero medir así](https://alexisoubran.com/curso-medicion/#precio)
 
 ## Tres clases para dejarlo funcionando.
 
@@ -220,7 +220,7 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
 - Al final¿Qué campaña trae a los que compran?
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
+[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)[Ver qué incluye y el precio](https://alexisoubran.com/curso-medicion/#precio)
 
 ## ¿No tienes página? Haces una gratis.
 
@@ -280,7 +280,7 @@ Alexis tiene un profundo entendimiento de las necesidades de negocio y del ecosi
 
 María Fernanda Vargas Ruiz V.GBM
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 ## No me creas solo a mí.
 
@@ -336,9 +336,9 @@ $4,500 precio regular
 
 $3,000$4,500MXN
 
-Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago por transferencia, y con eso queda tu lugar.
+Precio de preventa si pagas a más tardar el 10 de enero. Desde el 11 de enero cuesta $4,500. Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Pagar con tarjeta, $3,000](https://buy.stripe.com/dRm5kEggSeFgg0dgaT7N600)[Pagar con tarjeta, $4,500](https://buy.stripe.com/fZu6oI1lY1Su8xL8Ir7N601)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
 
 Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
@@ -394,7 +394,7 @@ Tienes garantía de la primera clase. Si la tomas y ves que no es para ti, escr�
 
 ¿Cómo pago? ¿Dan factura?
 
-Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para transferir. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
+Con tarjeta Visa o Mastercard, en la página segura de Stripe. Si prefieres transferir, escríbeme por WhatsApp y te paso los datos. El precio ya incluye IVA. Si necesitas factura, mándame tus datos fiscales al pagar.
 
 [Que ChatGPT te recomiende a ti.Haz que la IA encuentre tu negocio, en 3 clases. Empieza el 9 de febrero.Ver el otro curso](https://alexisoubran.com/curso-geo/)
 
@@ -402,10 +402,10 @@ Me escribes por WhatsApp, te confirmo que hay lugar y te paso los datos para tra
 
 Empezamos el martes 19 de enero. Cupo limitado a 20 plazas. Aparta tu lugar.
 
-[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%2019%20de%20enero.%20Mi%20negocio%20es%3A%20)
+Empieza el 19 de enero. $4,500 $3,000 MXNhasta el 10 de enero$4,500 MXN[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 [WhatsApp](https://wa.me/525539013827)

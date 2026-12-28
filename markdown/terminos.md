@@ -38,7 +38,7 @@ Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 20 lugares
 
 - Es un solo pago por persona, por transferencia o por los medios que aparezcan en la página del curso.
 
-- Si se habilita el pago con tarjeta, el cobro lo procesa Stripe. Si tu tarjeta es de otra moneda, tu banco puede aplicar su tipo de cambio o comisión.
+- Si pagas con tarjeta, el cobro lo procesa Stripe. Si tu tarjeta es de otra moneda, tu banco puede aplicar su tipo de cambio o comisión.
 
 - Tu lugar queda apartado cuando se confirma el pago, no antes.
 
