@@ -36,9 +36,9 @@ Solo 50 lugares por fecha. El precio de $280 termina el 29 de diciembre a median
 
 [Pagar $280 MXN con tarjeta](https://buy.stripe.com/14AeVe5Cebt415j1fZ7N60k)
 
-Sales con tu página o te devuelvo lo del taller. Si sigues los pasos y no queda publicada, me escribes y listo.
+El taller no tiene reembolso. Si no puedes entrar, te quedas con la grabación. Antes de pagar, revisa [qué incluye y qué no](https://alexisoubran.com/taller-pagina-web/#incluye).
 
-Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). Los cursos tienen garantía de la primera clase. Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
+Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). La garantía de la primera clase es solo para los cursos. Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
 
 ## Le cuentas a Claude quién eres.
 
@@ -50,7 +50,7 @@ Es donde viven los archivos de tu página. Así la puedes cambiar cuando quieras
 
 ## Y Vercel la pone en internet.
 
-Sales del taller con una liga que ya puedes mandar.
+Si sigues los pasos, sales del taller con una liga que ya puedes mandar.
 
 Marcas con las que he trabajado
 
@@ -114,9 +114,9 @@ Con una liga pueden ver tu trabajo desde el celular y escribirte ahí mismo.
 
 -
 
-### Tu página publicada
+### Tu página, paso a paso
 
-Una sola página con lo que haces, tu foto, tus ligas y un botón para contactarte.
+La armamos y la publicamos juntos: una sola página con lo que haces, tu foto, tus ligas y un botón para contactarte.
 
 -
 
@@ -129,6 +129,26 @@ Listas para copiar. Te sirven para hacer otra página o cambiar esta.
 ### La grabación
 
 Por si te atoras en un paso o quieres repetirlo con calma.
+
+### Incluye
+
+- Una hora en vivo conmigo, de 7:00 a 8:00 pm, hora de CDMX.
+
+- Los pasos para armar y publicar una página sencilla: lo que haces, tu foto, tus ligas y un botón de contacto.
+
+- Las instrucciones para Claude, listas para copiar.
+
+- La grabación.
+
+### No incluye
+
+- Tu propio dominio.
+
+- Planes de paga de Claude, GitHub o Vercel.
+
+- Tienda en línea, cobros o reservaciones.
+
+- Que yo te haga la página, ni asesoría uno a uno.
 
 [Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
 
@@ -158,15 +178,23 @@ Si es tu página personal, puedes usar el plan gratis de Vercel. Ese plan no per
 
 ¿Y si no puedo entrar ese día?
 
-Te queda la grabación. También puedes elegir la otra fecha: el taller del 5 de enero es el mismo que el del 29 de diciembre.
+Te queda la grabación. Si pagaste el del 29 de diciembre y me avisas antes de que empiece, te cambio al 5 de enero, si hay lugar. Es el mismo taller.
 
 ¿Y si no me sale?
 
-Me dices en el taller y lo resolvemos. Si seguiste los pasos y tu página no quedó publicada, te devuelvo lo que pagaste por el taller.
+Dímelo ahí mismo y lo vemos. Después te quedan la grabación y mi correo, [alexisoubran@gmail.com](mailto:alexisoubran@gmail.com).
+
+¿Hay reembolso?
+
+En el taller, no. Solo te devuelvo tu dinero si yo lo cancelo. Si agregas un curso, ese sí tiene garantía de la primera clase.
+
+¿Cuánto dura?
+
+Una hora, de 7:00 a 8:00 pm, hora de CDMX. Entra unos minutos antes, con tus tres cuentas ya creadas.
 
 ¿Qué pasa si agrego un curso?
 
-Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos, cuestan $2,990 MXN en lugar de $3,980. Son en enero, a las 7:00 pm, y si la primera clase no es para ti te devuelvo lo del curso.
+Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos, cuestan $2,990 MXN en lugar de $3,980. Son en enero, a las 7:00 pm, y si la primera clase no es para ti, te devuelvo lo del curso, no lo del taller.
 
 ¿Dan factura?
 

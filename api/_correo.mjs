@@ -33,13 +33,30 @@ export const PIE_LISTA = `Te llega porque te registraste o compraste en alexisou
 /* Taller de página web */
 export const DIAS = { taller29: 'martes 29 de diciembre', taller5: 'martes 5 de enero' };
 const A = (u, t) => `<a href="${u}" style="color:#c4083f">${t}</a>`;
+const TERM = 'https://alexisoubran.com/terminos/#taller', ENTRAR = 'https://alexisoubran.com/taller-pagina-web/entrar/';
+const REDES = `Si quieres seguirme, estoy en ${A('https://www.linkedin.com/in/alexis-soubran/', 'LinkedIn')} y en ${A('https://www.instagram.com/alexissoubran/', 'Instagram')}. No publico mucho, pero ahí ando.`;
 export const taller = (n, d) => ({ asunto: `Tu lugar para el ${DIAS[d]}`, html: carta([
-  `Hola ${esc(n)}, recibí tu pago. Ya tienes lugar en el taller del ${DIAS[d]}, 7:00 pm, hora de CDMX. En una hora vas a tener tu página en internet.`,
-  'Ese día entras desde aquí:', { boton: 'Entrar al taller', url: 'https://alexisoubran.com/taller-pagina-web/entrar/' },
-  'Para no perder tiempo, crea antes estas tres cuentas gratis:',
+  `Hola ${esc(n)}, recibí tu pago. Ya tienes lugar en el taller.`,
+  `<b>Cuándo:</b> ${DIAS[d]}, de 7:00 a 8:00 pm, hora de CDMX. Es en vivo y dura una hora.`,
+  'Ese día entras desde aquí:', { boton: 'Entrar al taller', url: ENTRAR },
+  '<b>Antes del taller,</b> crea estas tres cuentas gratis:',
   { ol: [A('https://claude.ai/', 'Claude') + ', para armar la página.', A('https://github.com/signup', 'GitHub') + ', para guardarla.', A('https://vercel.com/signup', 'Vercel') + ', para ponerla en internet. Entra con tu cuenta de GitHub.'] },
-  'Ten a la mano una foto tuya o de tu negocio, tres líneas sobre lo que haces y las ligas que quieras mostrar.', 'Si algo no te deja crear una cuenta, respóndeme y lo vemos antes.',
-  '¿Necesitas factura? Mándame tu constancia de situación fiscal y el uso de CFDI.', 'Alexis'], PIE_ALUMNO) });
+  'Ten a la mano una foto tuya o de tu negocio, tres líneas sobre lo que haces y las ligas que quieras mostrar.',
+  '<b>Incluye:</b> los pasos para armar y publicar una página sencilla, las instrucciones para Claude y la grabación.',
+  '<b>No incluye:</b> dominio propio, planes de paga, tienda en línea ni asesoría uno a uno.',
+  `<b>El taller no tiene reembolso.</b> ${d === 'taller29' ? 'Si no puedes entrar, avísame antes de que empiece y te cambio al 5 de enero, si hay lugar.' : 'Si no puedes entrar, te queda la grabación.'} Aquí están los ${A(TERM, 'términos completos')}.`,
+  '¿Tienes dudas o necesitas factura? Responde este correo. Para la factura, mándame tu constancia de situación fiscal y el uso de CFDI.', REDES, 'Alexis'], PIE_ALUMNO) });
+/* Se programan al comprar: la mañana del taller y el día siguiente (hora de CDMX) */
+const FECHA = { taller29: ['2026-12-29T10:00:00-06:00', '2026-12-30T11:00:00-06:00'], taller5: ['2027-01-05T10:00:00-06:00', '2027-01-06T11:00:00-06:00'] };
+export const seguimiento = (n, d, ahora = Date.now()) => [
+  { clave: 'recordatorio', cuando: FECHA[d][0], asunto: 'Hoy hacemos tu página, 7:00 pm', html: carta([
+    `Hola ${esc(n)}, hoy es el taller: de 7:00 a 8:00 pm, hora de CDMX.`, { boton: 'Entrar al taller', url: ENTRAR },
+    'Entra unos minutos antes, desde una computadora y con tus cuentas de Claude, GitHub y Vercel abiertas. Así usamos la hora completa en tu página.',
+    'Si algo no te deja entrar, responde este correo.', 'Alexis'], PIE_ALUMNO) },
+  { clave: 'despues', cuando: FECHA[d][1], asunto: '¿Cómo quedó tu página?', html: carta([
+    `Hola ${esc(n)}, gracias por tomar el taller.`, 'Respóndeme con la liga de tu página, me da gusto ver cómo quedó. Si te atoraste, dime en qué paso y qué te aparece en la pantalla.',
+    `En cuanto esté lista, la grabación queda en ${A(ENTRAR, 'la misma página por donde entraste')}.`, REDES, 'Alexis'], PIE_ALUMNO) },
+].filter(x => new Date(x.cuando) - ahora > 3e5);
 
 const PAG = ['Respóndeme con la liga de tu página. Si no tienes, te mando la grabación del taller para hacerla.', 'Si alguien más administra tu página, pídele acceso desde hoy.'];
 export const CURSOS = {
@@ -52,7 +69,7 @@ export const alumno = (n, c) => { const k = CURSOS[c]; return { asunto: 'Ya est�
   `Clases: ${k.clases}, de 7:00 a 9:00 pm, hora de CDMX. La liga para entrar te llega por correo antes de la primera.`,
   { boton: `Guardar las ${k.n} clases`, url: `https://alexisoubran.com/${k.ics}/curso.ics` }, 'Antes de empezar necesito dos cosas:', { ol: k.ol },
   '¿Necesitas factura? Mándame tu constancia de situación fiscal y el uso de CFDI.',
-  `Si tomas la primera clase y no es para ti, escríbeme antes del ${k.limite} a las 7:00 pm y te devuelvo todo tu dinero.`, 'Alexis'], PIE_ALUMNO) }; };
+  `Si tomas la primera clase y no es para ti, escríbeme antes del ${k.limite} a las 7:00 pm y te devuelvo lo que pagaste por ${c === 'pack' ? 'los cursos' : 'el curso'}.`, 'Alexis'], PIE_ALUMNO) }; };
 
 export const enviar = (a, { asunto, html }, idem, extra = {}) => api('POST', '/emails', { from: DE, to: [a], reply_to: RESPONDE, subject: asunto, html, text: plano(html), ...extra }, idem);
 /* Aviso para Alexis; si falla, no detiene nada */

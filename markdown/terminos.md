@@ -12,7 +12,9 @@ En corto
 
 - Tu lugar queda apartado cuando se confirma tu pago.
 
-- Si la primera clase no es para ti o cancelo el curso, te devuelvo todo.
+- En los cursos, si la primera clase no es para ti, te devuelvo todo.
+
+- El taller de página web no tiene reembolso, salvo que yo lo cancele.
 
 - Las clases son en vivo y quedan grabadas.
 
@@ -48,7 +50,9 @@ Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 50 lugares
 
 ## Reembolsos
 
-Te devuelvo todo tu dinero en estos casos:
+El taller de página web no tiene reembolso, salvo que yo lo cancele. Sus reglas están en [Taller de página web](https://alexisoubran.com/terminos/#taller).
+
+En los cursos te devuelvo todo tu dinero en estos casos:
 
 - Cancelo el curso. O cambio las fechas y las nuevas no te quedan.
 
@@ -78,7 +82,17 @@ Se entrega con folio al terminar el trabajo que indica la página de cada curso.
 
 ## Taller de página web
 
-Cuesta $280 MXN con IVA si pagas a más tardar el 29 de diciembre de 2026, y $380 MXN desde el 30. Hay 50 lugares por fecha. Se da el martes 29 de diciembre de 2026 y el martes 5 de enero de 2027, de 7:00 a 8:00 pm. Eliges una fecha al pagar. Si sigues el taller y no terminas con tu página publicada, escríbeme dentro de los 5 días siguientes y te devuelvo lo que pagaste por el taller. Si en la misma compra agregaste un curso, ese tiene su propia garantía de la primera clase.
+Cuesta $280 MXN con IVA si pagas a más tardar el 29 de diciembre de 2026, y $380 MXN desde el 30. Hay 50 lugares por fecha. Se da el martes 29 de diciembre de 2026 y el martes 5 de enero de 2027, de 7:00 a 8:00 pm. Eliges una fecha al pagar.
+
+Incluye: una hora en vivo, los pasos para armar y publicar una página sencilla, las instrucciones para Claude y la grabación.
+
+No incluye: dominio propio, planes de paga de otros servicios, tienda en línea, cobros o reservaciones, que yo te haga la página ni asesoría uno a uno. Que tu página quede publicada ese día depende de que tengas tus cuentas listas y sigas los pasos.
+
+No tiene reembolso. No se devuelve si no entras, si llegas tarde o si cambias de opinión. Si pagaste el del 29 de diciembre y me avisas antes de que empiece, te cambio al 5 de enero, si hay lugar. Si yo cancelo el taller, eliges entre otra fecha y tu dinero completo.
+
+Si en la misma compra agregaste un curso, la garantía de la primera clase devuelve lo del curso, no lo del taller.
+
+Si tienes dudas, escríbeme a [alexisoubran@gmail.com](mailto:alexisoubran@gmail.com).
 
 Las cuentas que crees en Claude, GitHub y Vercel son tuyas, y cada servicio tiene sus propias condiciones y planes.
 

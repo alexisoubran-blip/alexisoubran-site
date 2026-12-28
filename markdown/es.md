@@ -227,7 +227,7 @@ Cursos en vivo
 
 ## Cursos en vivo, con tu negocio como caso.
 
-Los doy yo, en vivo. Y si la primera clase no es para ti, te devuelvo tu dinero.
+Los doy yo, en vivo. En los cursos, si la primera clase no es para ti, te devuelvo tu dinero.
 
 [Ver todos ↗](https://alexisoubran.com/cursos/)
 

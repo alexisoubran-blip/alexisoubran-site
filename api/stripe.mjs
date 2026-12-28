@@ -1,5 +1,5 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
-import { SEG, CURSOS, DIAS, alumno, taller, enviar, avisar, contacto, agregar, quitar } from './_correo.mjs';
+import { SEG, CURSOS, DIAS, alumno, taller, seguimiento, enviar, avisar, contacto, agregar, quitar } from './_correo.mjs';
 
 const LIGAS = { plink_1UrTU1JTZeWmhjLL2CdsK0uJ: 'medicion', plink_1UrTU2JTZeWmhjLLHMpQio19: 'medicion', plink_1UrTU3JTZeWmhjLLKhdHYQAf: 'geo', plink_1UrTU3JTZeWmhjLLwFUcswnp: 'geo', plink_1UrTU4JTZeWmhjLL17yJLR5v: 'pack' };
 /* Taller de página web, solo o con cursos: [fecha, curso] */
@@ -35,6 +35,7 @@ export async function POST(req) {
     if (t) await enviar(email, taller(corto, t), `taller/${x.id}`);
     if (k) await enviar(email, alumno(corto, k), `alumno/${x.id}`);
     await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Compra', [t && `taller del ${DIAS[t]}`, k && CURSOS[k].que].filter(Boolean).join(' + ')], ['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
+    if (t) for (const m of seguimiento(corto, t)) await enviar(email, m, `${m.clave}/${x.id}`, { scheduled_at: new Date(m.cuando).toISOString() });
     return new Response('ok');
   } catch (e) { console.error('stripe', e.message); return new Response('Reintentar', { status: 500 }); }
 }
