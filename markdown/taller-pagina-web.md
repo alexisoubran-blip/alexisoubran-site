@@ -16,7 +16,7 @@ La hacemos con
 
 - Vercel
 
-[Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/taller-pagina-web/#quien)
+[Lo da Alexis SoubranCEO de Minimalist. Varios años dando cursos a directivos y especialistas de Latinoamérica](https://alexisoubran.com/taller-pagina-web/#quien)
 
 ## Aparta tu lugar
 
@@ -138,7 +138,7 @@ Alexis Soubran con micrófono en el escenario de Merca2.0
 
 Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
 
-Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+Llevo varios años dando cursos a directivos y especialistas de Latinoamérica. Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en [Colectivo 23](https://www.linkedin.com/posts/bienvenidos-a-colectivo23-ugcPost-7448477691336560640-Lcz_/) y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
 El taller lo doy yo, en vivo. Este sitio está hecho con Claude, GitHub y Vercel, y te enseño los mismos pasos.
 

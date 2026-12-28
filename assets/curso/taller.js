@@ -18,10 +18,10 @@
       $('t-c').textContent = `El precio de $150 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
     };
     [...R, ...C].forEach(i => i.addEventListener('change', pon)); reloj(); setInterval(reloj, 30000);
-    p.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'begin_checkout', currency: 'MXN', value: total, curso: 'taller' + (item ? '+' + item : '') }));
+    p.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'begin_checkout', currency: 'MXN', value: total, curso: 'taller' + ({ m: '+medicion', g: '+geo', mg: '+paquete' }[item] || '') }));
   }
   const q = new URLSearchParams(location.search), d = q.get('dia'), c = q.get('c') || '';
   if (d === '5' || d === '29') document.querySelectorAll('[data-dia]').forEach(e => { e.hidden = e.dataset.dia !== d; });
   document.querySelectorAll('[data-c]').forEach(e => { e.hidden = !(e.dataset.c === '' ? !c : c.includes(e.dataset.c)); });
-  document.querySelectorAll('[data-cal]').forEach(a => a.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'clase_gratis_calendario', calendario: a.dataset.cal })));
+  document.querySelectorAll('[data-cal]').forEach(a => a.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'taller_calendario', calendario: a.dataset.cal })));
 })();
