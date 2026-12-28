@@ -6,7 +6,7 @@ Taller en vivo, 7:00 pm, hora de CDMX
 
 # Haz tu página web en una hora.
 
-Para tu negocio, tu consultorio o tu trabajo. La armamos juntos, sin saber programar, y sales con una liga que ya puedes mandar.
+Por menos de lo que gastas en una cena para dos, aprendes a hacer tu propia página, personalizada y sin programar. Publicarla es gratis.
 
 La hacemos con
 
@@ -20,21 +20,21 @@ La hacemos con
 
 ## Aparta tu lugar
 
-$150$300 MXNUn solo pago, con IVA
+$280$380 MXNUn solo pago, con IVA
 
 Mandarla a hacer$3,000 a $10,000 MXN
 
-Si apartas hoy$150 MXN
+Si apartas hoy$280 MXN
 
-Desde el 30 de diciembre$300 MXN
+Desde el 30 de diciembre$380 MXN
 
-Hacerla en el taller$300 MXN
+Hacerla en el taller$380 MXN
 
-Solo 50 lugares por fecha. El precio de $150 termina el 29 de diciembre a medianoche.
+Solo 50 lugares por fecha. El precio de $280 termina el 29 de diciembre a medianoche.
 
 ¿Qué día puedes?Martes 29de diciembreMartes 5de enero ¿Te interesa medirla o que ChatGPT la recomiende? Medir quién llega y quién compraCurso de medición: 7, 12 y 14 de enero+ $1,990 MXN Que ChatGPT te recomiende (GEO)Curso en vivo: 19, 21 y 26 de enero+ $1,990 MXN
 
-[Pagar $150 MXN con tarjeta](https://buy.stripe.com/5kQ8wQ9Su1Su3drcYH7N608)
+[Pagar $280 MXN con tarjeta](https://buy.stripe.com/14AeVe5Cebt415j1fZ7N60k)
 
 Sales con tu página o te devuelvo lo del taller. Si sigues los pasos y no queda publicada, me escribes y listo.
 
@@ -174,10 +174,10 @@ Sí. Después de pagar, mándame tu constancia de situación fiscal y el uso de 
 
 ## Sal con tu página en internet.
 
-Hoy cuesta $150 MXN. Desde el 30 de diciembre, $300 MXN. $300 MXN, con IVA. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX.
+Cuesta menos que una cena para dos, y lo que aprendes te sirve para hacer las que quieras. Hoy cuesta $280 MXN. Desde el 30 de diciembre, $380 MXN. $380 MXN, con IVA. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX.
 
 [Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
 
-$150 MXN$300 MXNdesde el 30 de diciembre, $300 MXNmartes 5 de enero, 7:00 pm[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
+$280 MXN$380 MXNdesde el 30 de diciembre, $380 MXNmartes 5 de enero, 7:00 pm[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
 
 [WhatsApp](https://wa.me/525539013827)

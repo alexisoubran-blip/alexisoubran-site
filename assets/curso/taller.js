@@ -3,10 +3,10 @@
   const FIN = new Date('2026-12-30T00:00:00-06:00'), $ = i => document.getElementById(i), b = $('lugar');
   const mx = n => '$' + n.toLocaleString('en-US') + ' MXN';
   if (b) {
-    const p = $('t-p'), L = JSON.parse(p.dataset.ligas), R = [...b.querySelectorAll('input[name=dia]')], C = [...b.querySelectorAll('.cx-add input')]; let total = 150, item = '';
+    const p = $('t-p'), L = JSON.parse(p.dataset.ligas), R = [...b.querySelectorAll('input[name=dia]')], C = [...b.querySelectorAll('.cx-add input')]; let total = 280, item = '';
     const pon = () => {
       const subio = Date.now() >= FIN, d = R.find(r => r.checked).value; item = C.filter(c => c.checked).map(c => c.value).join('');
-      total = (subio ? 300 : 150) + ({ '': 0, m: 1990, g: 1990, mg: 2990 })[item];
+      total = (subio ? 380 : 280) + ({ '': 0, m: 1990, g: 1990, mg: 2990 })[item];
       p.href = 'https://buy.stripe.com/' + L[subio ? '5b' : d][item]; p.textContent = `Pagar ${mx(total)} con tarjeta`;
       $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN. Ahorras $990.' : '';
     };
@@ -15,7 +15,7 @@
       document.querySelectorAll('[data-antes]').forEach(e => { e.hidden = subio; }); document.querySelectorAll('[data-desp]').forEach(e => { e.hidden = !subio; });
       b.querySelectorAll('[data-pasa]').forEach(l => { if (n > new Date(l.dataset.pasa)) { l.hidden = true; l.querySelector('input').disabled = true; R[1].checked = true; } });
       const m = Math.max(0, Math.floor((FIN - n) / 60000)), dd = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), u = (x, t) => `${x} ${t}${x === 1 ? '' : 's'}`;
-      $('t-c').textContent = `El precio de $150 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
+      $('t-c').textContent = `El precio de $280 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
     };
     [...R, ...C].forEach(i => i.addEventListener('change', pon)); reloj(); setInterval(reloj, 30000);
     p.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'begin_checkout', currency: 'MXN', value: total, curso: 'taller' + ({ m: '+medicion', g: '+geo', mg: '+paquete' }[item] || '') }));
