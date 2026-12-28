@@ -6,7 +6,7 @@ Taller en vivo, 7:00 pm, hora de CDMX
 
 # Haz tu página web en una hora.
 
-Por menos de lo que gastas en una cena para dos, aprendes a hacer tu propia página, personalizada y sin programar. Publicarla es gratis.
+La dejas como tú la quieres y, cuando algo cambie, se lo pides a Claude. Sin depender de un programador y sin pagarle una mensualidad a un creador de páginas.
 
 La hacemos con
 
@@ -195,6 +195,10 @@ No. Tú escribes lo que quieres y Claude arma la página. Yo te digo qué pedirl
 ¿Tengo que pagar algo más?
 
 Si es tu página personal, puedes usar el plan gratis de Vercel. Ese plan no permite uso comercial: si la página es de tu negocio, necesitas el de paga, o la alternativa gratuita que también te enseño. Tu propio dominio se paga aparte.
+
+¿La puedo cambiar desde mi celular?
+
+Sí. Con el plan gratis le pides el cambio a Claude, copias lo que te da y lo pegas en GitHub desde el navegador del celular. Si pagas Claude Pro, conectas tu GitHub y Claude prepara el cambio en tu página; tú solo lo apruebas. Para el taller sí necesitas computadora.
 
 ¿Y si no puedo entrar ese día?
 
