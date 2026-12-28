@@ -64,7 +64,7 @@ This case shows the difference between performance marketing and financial disci
 
 The Credijusto model applies to fintech, insurance, B2B SaaS, real estate, education, automotive, and any category where a conversion is only the first gate in a longer commercial qualification process.
 
-[RelatedBitsoMobile acquisition quality system.](https://alexisoubran.com/work/bitso/) [RelatedEdenredB2B TikTok conversion system.](https://alexisoubran.com/work/edenred/) [RelatedAutomotive DCEFrom leads to qualified buyer intent.](https://alexisoubran.com/work/automotive-demand-control/)
+[RelatedBitsoMobile acquisition quality system.](https://alexisoubran.com/work/bitso/) [RelatedAutomotive DCEFrom leads to qualified buyer intent.](https://alexisoubran.com/work/automotive-demand-control/)
 
 Client
 

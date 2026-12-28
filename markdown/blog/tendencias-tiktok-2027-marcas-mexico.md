@@ -210,7 +210,7 @@ PreguntaQué mirarSi va mal
 
 ¿Compran?Ventas con pixel, códigos o «¿cómo nos conociste?»Falta el siguiente paso: link, horario o precio
 
-La última fila es la que más se olvida. En Minimalist, con Edenred, las conversiones desde TikTok [subieron 259% contra el periodo anterior](https://alexisoubran.com/es/casos/edenred/), y lo sabemos porque se estaban midiendo. Si todavía no tienes ese paso, empieza por [qué instalar primero](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#orden).
+La última fila es la que más se olvida. Si todavía no tienes ese paso, empieza por [qué instalar primero](https://alexisoubran.com/blog/que-les-falta-a-las-startups-antes-de-levantar-capital/#orden).
 
 ## Preguntas frecuentes
 

@@ -188,12 +188,6 @@ AMD — high-intent performance
 
 Unit sales growth supported by 154K high-intent clicks, +152% YoY click growth, and -33% CPL through a Click eTailer system.
 
-+259%
-
-Edenred — B2B on TikTok
-
-Conversion volume growth with -65% cost reduction and a 12:1 ROI by treating B2B demand as a system, not a platform exception.
-
 19×
 
 Credijusto — fintech growth
@@ -367,7 +361,6 @@ Consulting project with We Do Marketing.
 
 ### Partner campaigns
 
-H-E-B through Edenred.
 Edox through Temposatis / Club de Alta Relojería.
 
 ### Venture

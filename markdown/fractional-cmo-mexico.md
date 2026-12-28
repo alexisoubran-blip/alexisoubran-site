@@ -52,8 +52,6 @@ Selected proof
 
 +43%[AMD unit sales growth](https://alexisoubran.com/work/amd/) alongside high-intent traffic and CPL efficiency work.
 
-B2B[Edenred performance work](https://alexisoubran.com/work/edenred/) connecting paid social with conversion outcomes.
-
 Client perspectives
 
 ## From the people I've worked with.
@@ -66,7 +64,7 @@ Client perspectives
 
 - [ Bitso ](https://alexisoubran.com/work/bitso/)
 
-- [ Edenred ](https://alexisoubran.com/work/edenred/)
+-  Edenred
 
 -  GBM
 

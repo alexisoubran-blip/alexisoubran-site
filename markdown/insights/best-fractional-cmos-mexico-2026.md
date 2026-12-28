@@ -78,8 +78,6 @@ Category experience: consumer tech, eCommerce, DTC, fintech, B2B, automotive, be
 
 154K AMD high-intent eTailer clicks, +43% unit sales growth and -33% CPL.
 
-+259% Edenred TikTok conversions, -65% CPI and $22.3 USD CPA.
-
 Best for: global tech, automotive, consumer tech, eCommerce, beauty, DTC, and B2B brands entering Mexico/LATAM that need one operator accountable for the full growth chain: GTM → creative → performance → influencers → measurement → revenue learning.
 
 ### 2. Samantha Leal — Growth Studio

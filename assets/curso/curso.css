@@ -176,7 +176,7 @@ body.site-page main.cx.cx .cx-who h2{margin-bottom:26px}
 .cx .cx-press a:hover:not(.btn){background:rgba(254,44,85,.13);border-color:var(--you);transform:translateY(-4px)}
 .cx-press .lg{display:flex;align-items:center}.cx-press .tx{font-size:17px;line-height:1.45}.cx-press small{font-size:14.5px;color:var(--m)}
 .cx-mini{margin-top:76px}.cx-mini>p{margin:0;color:var(--m);font-size:16px}
-.cx-mini ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line)}
+.cx-mini ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));border-block:1px solid var(--line)}
 .cx-mini li{margin:0}.cx-mini li+li{border-left:1px solid var(--line);padding-left:32px}
 .cx .cx-mini a:not(.btn){display:grid;gap:6px;padding:28px 20px 28px 0;color:var(--t);text-decoration:none}
 .cx-mini strong{font-family:var(--display);font-size:clamp(44px,5.2vw,76px);line-height:1;letter-spacing:-.06em;color:var(--you)}.cx-mini span{font-size:16px;line-height:1.4;color:var(--m)}.cx-mini b{font-size:17px}
@@ -199,7 +199,7 @@ body.site-page main.cx.cx .cx-who h2{margin-bottom:26px}
 .cx-calc strong{display:block;font-family:var(--display);font-size:clamp(38px,4.4vw,64px);font-weight:700;letter-spacing:-.05em;line-height:1;color:var(--t);margin-bottom:12px;font-variant-numeric:tabular-nums}
 .cx-calc .y{background:var(--you);border-color:var(--you);color:#fe2c55}.cx-calc .y strong{color:var(--ink)}
 .cx-mad.n{max-width:19em}.cx-mad.n input{min-width:1.6em}
-.cx-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:60px}
+.cx-res{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:60px}
 .cx-res article{padding:clamp(26px,3vw,42px);border-radius:36px;background:#fff;display:flex;flex-direction:column;border:1px solid #dcdcdf}
 .cx-res article:first-child{background:var(--ink);color:var(--t)}
 .cx-res strong{font-family:var(--display);font-size:clamp(54px,5.6vw,80px);line-height:.95;letter-spacing:-.065em;font-weight:700;color:#c4083f}

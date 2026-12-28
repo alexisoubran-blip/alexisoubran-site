@@ -34,7 +34,7 @@ Algunas marcas con las que he trabajado
 
 - [ Bitso ](https://alexisoubran.com/es/casos/bitso/)
 
-- [ Edenred ](https://alexisoubran.com/es/casos/edenred/)
+-  Edenred
 
 -  GBM
 
@@ -211,7 +211,6 @@ Proyecto de consultoría con We Do Marketing.
 
 ### Campañas con partners
 
-H-E-B a través de Edenred.
 Edox a través de Temposatis / Club de Alta Relojería.
 
 ### Proyecto propio

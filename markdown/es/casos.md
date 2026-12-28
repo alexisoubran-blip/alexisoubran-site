@@ -78,22 +78,6 @@ Tecnología / RetailMéxico
 
 ](https://alexisoubran.com/es/casos/amd/) [
 
-Edenred · B2B en TikTok
-
-### Cómo Edenred consiguió leads B2B en TikTok.
-
-Creadores y Lead Ads de TikTok para que lo B2B se sintiera natural, sin descuidar la conversión.
-
-B2B / Beneficios para empleadosMéxico
-
-+259%en conversiones
-
--65%CPI
-
-543en conversiones
-
-](https://alexisoubran.com/es/casos/edenred/) [
-
 Suzuki · Evento y amplificación digital
 
 ### Cómo el lanzamiento de Suzuki Grand Vitara se volvió un momento cultural.

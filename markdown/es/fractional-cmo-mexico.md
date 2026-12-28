@@ -52,8 +52,6 @@ Resultados
 
 +43%[en unidades vendidas de AMD](https://alexisoubran.com/es/casos/amd/) junto con más clics con intención de compra y menor costo por lead.
 
-B2B[Performance para Edenred](https://alexisoubran.com/es/casos/edenred/) que conectó los anuncios en redes con conversiones.
-
 Lo que dicen los clientes
 
 ## Las personas con las que he trabajado.
@@ -66,7 +64,7 @@ Lo que dicen los clientes
 
 - [ Bitso ](https://alexisoubran.com/es/casos/bitso/)
 
-- [ Edenred ](https://alexisoubran.com/es/casos/edenred/)
+-  Edenred
 
 -  GBM
 

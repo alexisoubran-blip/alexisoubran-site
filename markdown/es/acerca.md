@@ -188,12 +188,6 @@ AMD: clics que terminan en tienda
 
 Más unidades vendidas, con 154K clics con intención de compra, +152% de clics contra el año anterior y -33% de CPL midiendo el clic hacia la tienda.
 
-+259%
-
-Edenred: B2B en TikTok
-
-Más conversiones, con -65% de costo y un ROI de 12:1, tratando la demanda B2B como un sistema.
-
 19×
 
 Credijusto: crecimiento fintech
@@ -367,7 +361,6 @@ Proyecto de consultoría con We Do Marketing.
 
 ### Campañas con partners
 
-H-E-B a través de Edenred.
 Edox a través de Temposatis / Club de Alta Relojería.
 
 ### Proyecto propio

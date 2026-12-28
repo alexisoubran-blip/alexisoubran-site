@@ -37,12 +37,6 @@
     <priority>0.72</priority>
   </url>
   <url>
-    <loc>https://alexisoubran.com/work/edenred/</loc>
-    <lastmod>2026-09-22</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.72</priority>
-  </url>
-  <url>
     <loc>https://alexisoubran.com/work/suzuki-grand-vitara/</loc>
     <lastmod>2026-09-22</lastmod>
     <changefreq>yearly</changefreq>
@@ -358,12 +352,6 @@
   </url>
   <url>
     <loc>https://alexisoubran.com/es/casos/amd/</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://alexisoubran.com/es/casos/edenred/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

@@ -34,7 +34,7 @@ Selected brand & consulting experience
 
 - [ Bitso ](https://alexisoubran.com/work/bitso/)
 
-- [ Edenred ](https://alexisoubran.com/work/edenred/)
+-  Edenred
 
 -  GBM
 
@@ -211,7 +211,6 @@ Consulting project with We Do Marketing.
 
 ### Partner campaigns
 
-H-E-B through Edenred.
 Edox through Temposatis / Club de Alta Relojería.
 
 ### Venture

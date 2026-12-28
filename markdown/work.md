@@ -78,22 +78,6 @@ Consumer tech / RetailMexico
 
 ](https://alexisoubran.com/work/amd/) [
 
-Edenred · B2B TikTok Conversion System
-
-### How Edenred made B2B lead generation work on TikTok.
-
-A creator-led TikTok Lead Ads system that made B2B demand feel native without losing conversion discipline.
-
-B2B / Employee benefitsMexico
-
-+259%conversions
-
--65%CPI
-
-543conversions
-
-](https://alexisoubran.com/work/edenred/) [
-
 Suzuki · Brand Experience + Digital Amplification
 
 ### How Suzuki Grand Vitara turned a vehicle launch into a cultural moment.

@@ -146,13 +146,7 @@ Por eso en el curso trabajamos con tus números, no con los de alguien más.
 
 ## Así trabajamos la medición en la agencia.
 
-En estas tres campañas de Minimalist, la agencia que dirijo, conectar bien los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
-
-+259%conversiones en TikTok para Edenred
-
-Conectamos cada formulario con su CRM para saber de qué anuncio venía cada contacto. Comparado con el periodo anterior.
-
-[Ver el caso de Edenred](https://www.minimalist.mx/casos-de-exito/edenred-impulsamos-conversiones-en-tiktok)
+En estas dos campañas de Minimalist, la agencia que dirijo, conectar bien los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
 
 +400%en tasa de conversión para Bitso
 

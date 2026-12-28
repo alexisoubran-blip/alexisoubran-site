@@ -1,6 +1,24 @@
 {
   "routes": [
     {
+      "src": "/work/edenred(?:/.*)?",
+      "status": 308,
+      "headers": {
+        "Location": "/work/"
+      }
+    },
+    {
+      "src": "/es/casos/edenred(?:/.*)?",
+      "status": 308,
+      "headers": {
+        "Location": "/es/casos/"
+      }
+    },
+    {
+      "src": "/markdown/(?:work|es/casos)/edenred\\.md",
+      "status": 410
+    },
+    {
       "src": "/whale-tank",
       "headers": {
         "X-Robots-Tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
@@ -401,28 +419,6 @@
         }
       ],
       "dest": "/markdown/work/amd.md",
-      "headers": {
-        "Content-Type": "text/markdown; charset=utf-8"
-      }
-    },
-    {
-      "src": "(?:/work/edenred/|/work/edenred|/work/edenred/index\\.html)",
-      "headers": {
-        "Vary": "Accept",
-        "Vercel-CDN-Cache-Control": "no-store"
-      },
-      "continue": true
-    },
-    {
-      "src": "(?:/work/edenred/|/work/edenred|/work/edenred/index\\.html)",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
-        }
-      ],
-      "dest": "/markdown/work/edenred.md",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8"
       }
@@ -1633,28 +1629,6 @@
         }
       ],
       "dest": "/markdown/es/casos/amd.md",
-      "headers": {
-        "Content-Type": "text/markdown; charset=utf-8"
-      }
-    },
-    {
-      "src": "(?:/es/casos/edenred/|/es/casos/edenred|/es/casos/edenred/index\\.html)",
-      "headers": {
-        "Vary": "Accept",
-        "Vercel-CDN-Cache-Control": "no-store"
-      },
-      "continue": true
-    },
-    {
-      "src": "(?:/es/casos/edenred/|/es/casos/edenred|/es/casos/edenred/index\\.html)",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
-        }
-      ],
-      "dest": "/markdown/es/casos/edenred.md",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8"
       }

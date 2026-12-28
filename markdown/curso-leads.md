@@ -84,13 +84,7 @@ Es una estimación, no una promesa. Si no sabes con cuántos habló ventas, por 
 
 ## Ver más allá del lead cambia los números.
 
-En estas tres campañas de Minimalist, la agencia que dirijo, conectar los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
-
-+259%conversiones en TikTok para Edenred
-
-Conectamos cada formulario con su CRM para saber de qué anuncio venía cada contacto. Comparado con el periodo anterior.
-
-[Ver el caso de Edenred](https://www.minimalist.mx/casos-de-exito/edenred-impulsamos-conversiones-en-tiktok)
+En estas dos campañas de Minimalist, la agencia que dirijo, conectar los datos fue parte del trabajo. En el curso te enseño la versión que puedes hacer tú.
 
 +400%en tasa de conversión para Bitso
 

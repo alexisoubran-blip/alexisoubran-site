@@ -270,8 +270,6 @@ Este curso lo imparto yo, de principio a fin. Si me escribes, también te contes
 
 Resultados publicados por Minimalist con sus clientes
 
-- [+259%conversiones en TikTok, contra el periodo anteriorEdenred](https://www.minimalist.mx/casos-de-exito/edenred-impulsamos-conversiones-en-tiktok)
-
 - [+400%tasa de conversión, contra campañas a sitio webBitso](https://www.minimalist.mx/casos-de-exito/bitso-minimalist-agency)
 
 - [−33%costo por lead, primer semestre de 2025AMD](https://www.minimalist.mx/casos-de-exito/caso-exito-amd-minimalist-latam)
