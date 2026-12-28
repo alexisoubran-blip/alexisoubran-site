@@ -1,13 +1,27 @@
-/* Taller: la fecha elegida decide la liga de pago; la que ya pasó se quita. */
+/* Taller: fecha, cursos agregados y precio deciden la liga de pago. */
 (() => {
-  const b = document.getElementById('lugar');
+  const FIN = new Date('2026-12-30T00:00:00-06:00'), $ = i => document.getElementById(i), b = $('lugar');
+  const mx = n => '$' + n.toLocaleString('en-US') + ' MXN';
   if (b) {
-    const R = [...b.querySelectorAll('input[name=dia]')], A = b.querySelectorAll('[data-d]');
-    const pon = () => { const v = (R.find(r => r.checked) || {}).value; A.forEach(a => { a.hidden = a.dataset.d !== v; }); };
-    b.querySelectorAll('[data-pasa]').forEach(l => { if (Date.now() > new Date(l.dataset.pasa)) { l.hidden = true; l.querySelector('input').disabled = true; R[1].checked = true; } });
-    R.forEach(r => r.addEventListener('change', pon)); pon();
+    const p = $('t-p'), L = JSON.parse(p.dataset.ligas), R = [...b.querySelectorAll('input[name=dia]')], C = [...b.querySelectorAll('.cx-add input')]; let total = 150, item = '';
+    const pon = () => {
+      const subio = Date.now() >= FIN, d = R.find(r => r.checked).value; item = C.filter(c => c.checked).map(c => c.value).join('');
+      total = (subio ? 300 : 150) + ({ '': 0, m: 1990, g: 1990, mg: 2990 })[item];
+      p.href = 'https://buy.stripe.com/' + L[subio ? '5b' : d][item]; p.textContent = `Pagar ${mx(total)} con tarjeta`;
+      $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN. Ahorras $990.' : '';
+    };
+    const reloj = () => {
+      const n = Date.now(), subio = n >= FIN;
+      document.querySelectorAll('[data-antes]').forEach(e => { e.hidden = subio; }); document.querySelectorAll('[data-desp]').forEach(e => { e.hidden = !subio; });
+      b.querySelectorAll('[data-pasa]').forEach(l => { if (n > new Date(l.dataset.pasa)) { l.hidden = true; l.querySelector('input').disabled = true; R[1].checked = true; } });
+      const m = Math.max(0, Math.floor((FIN - n) / 60000)), dd = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), u = (x, t) => `${x} ${t}${x === 1 ? '' : 's'}`;
+      $('t-c').textContent = `El precio de $150 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
+    };
+    [...R, ...C].forEach(i => i.addEventListener('change', pon)); reloj(); setInterval(reloj, 30000);
+    p.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'begin_checkout', currency: 'MXN', value: total, curso: 'taller' + (item ? '+' + item : '') }));
   }
-  const d = new URLSearchParams(location.search).get('dia');
+  const q = new URLSearchParams(location.search), d = q.get('dia'), c = q.get('c') || '';
   if (d === '5' || d === '29') document.querySelectorAll('[data-dia]').forEach(e => { e.hidden = e.dataset.dia !== d; });
+  document.querySelectorAll('[data-c]').forEach(e => { e.hidden = !(e.dataset.c === '' ? !c : c.includes(e.dataset.c)); });
   document.querySelectorAll('[data-cal]').forEach(a => a.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'clase_gratis_calendario', calendario: a.dataset.cal })));
 })();

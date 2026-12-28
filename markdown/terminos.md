@@ -78,7 +78,7 @@ Se entrega con folio al terminar el trabajo que indica la página de cada curso.
 
 ## Taller de página web
 
-Cuesta $150 MXN con IVA y se da el martes 29 de diciembre de 2026 y el martes 5 de enero de 2027, de 7:00 a 8:00 pm. Eliges una fecha al pagar. Si sigues el taller y no terminas con tu página publicada, escríbeme dentro de los 5 días siguientes y te devuelvo todo.
+Cuesta $150 MXN con IVA si pagas a más tardar el 29 de diciembre de 2026, y $300 MXN desde el 30. Hay 50 lugares por fecha. Se da el martes 29 de diciembre de 2026 y el martes 5 de enero de 2027, de 7:00 a 8:00 pm. Eliges una fecha al pagar. Si sigues el taller y no terminas con tu página publicada, escríbeme dentro de los 5 días siguientes y te devuelvo lo que pagaste por el taller. Si en la misma compra agregaste un curso, ese tiene su propia garantía de la primera clase.
 
 Las cuentas que crees en Claude, GitHub y Vercel son tuyas, y cada servicio tiene sus propias condiciones y planes.
 

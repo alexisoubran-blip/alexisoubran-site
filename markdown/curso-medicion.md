@@ -238,7 +238,7 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
 ## ¿No tienes página? La hacemos antes.
 
-En el taller de $150 MXN la armamos en una hora, con Claude, GitHub y Vercel. Si compras el curso, la grabación ya viene incluida.
+En el taller en vivo la armamos en una hora, con Claude, GitHub y Vercel. Si compras el curso, la grabación ya viene incluida.
 
 -
 
@@ -338,7 +338,7 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Instrucciones para usar IA en cada paso, listas para copiar
 
-- La grabación del taller para hacer tu página, que cuesta $150 MXN
+- La grabación del taller para hacer tu página, que se vende aparte
 
 - Las grabaciones de las 3 clases
 

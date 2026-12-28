@@ -1,7 +1,11 @@
 import { createHmac, timingSafeEqual } from 'node:crypto';
 import { SEG, CURSOS, DIAS, alumno, taller, enviar, avisar, contacto, agregar, quitar } from './_correo.mjs';
 
-const LIGAS = { plink_1UrTU1JTZeWmhjLL2CdsK0uJ: 'medicion', plink_1UrTU2JTZeWmhjLLHMpQio19: 'medicion', plink_1UrTU3JTZeWmhjLLKhdHYQAf: 'geo', plink_1UrTU3JTZeWmhjLLwFUcswnp: 'geo', plink_1UrTU4JTZeWmhjLL17yJLR5v: 'pack', plink_1UrTjDJTZeWmhjLLhjGbb6VJ: 'taller29', plink_1UrTjEJTZeWmhjLLhYD8xcyb: 'taller5' }; /* enero 2027 */
+const LIGAS = { plink_1UrTU1JTZeWmhjLL2CdsK0uJ: 'medicion', plink_1UrTU2JTZeWmhjLLHMpQio19: 'medicion', plink_1UrTU3JTZeWmhjLLKhdHYQAf: 'geo', plink_1UrTU3JTZeWmhjLLwFUcswnp: 'geo', plink_1UrTU4JTZeWmhjLL17yJLR5v: 'pack' };
+/* Taller de página web, solo o con cursos: [fecha, curso] */
+const T = { plink_1UrTjDJTZeWmhjLLhjGbb6VJ: ['taller29'], plink_1UrTqlJTZeWmhjLLCRsdzJLW: ['taller29', 'medicion'], plink_1UrTqmJTZeWmhjLLVrdXthxC: ['taller29', 'geo'], plink_1UrTqmJTZeWmhjLLjknv2bl6: ['taller29', 'pack'],
+  plink_1UrTjEJTZeWmhjLLhYD8xcyb: ['taller5'], plink_1UrTqnJTZeWmhjLL543hY25H: ['taller5', 'medicion'], plink_1UrTqoJTZeWmhjLLYArzGCV9: ['taller5', 'geo'], plink_1UrTqpJTZeWmhjLLVDZD9mlr: ['taller5', 'pack'],
+  plink_1UrTqqJTZeWmhjLL3irBtqX7: ['taller5'], plink_1UrTqqJTZeWmhjLLUe2Sb9X4: ['taller5', 'medicion'], plink_1UrTqrJTZeWmhjLL5Tr8I3mj: ['taller5', 'geo'], plink_1UrTqsJTZeWmhjLLEmb6tbLu: ['taller5', 'pack'] };
 
 export function firma(cuerpo, cabecera, secreto, ahora = Date.now() / 1000) {
   const p = (cabecera || '').split(',').map(x => x.split('=')), t = p.find(x => x[0] === 't')?.[1];
@@ -16,18 +20,19 @@ export async function POST(req) {
   const cuerpo = await req.text();
   if (!firma(cuerpo, req.headers.get('stripe-signature'), s)) return new Response('Firma inválida', { status: 400 });
   const ev = JSON.parse(cuerpo), x = ev.data?.object;
-  if (ev.type !== 'checkout.session.completed' || x.payment_status !== 'paid' || !Object.hasOwn(LIGAS, x.payment_link || '')) return new Response('Sin acción');
+  if (ev.type !== 'checkout.session.completed' || x.payment_status !== 'paid' || !(Object.hasOwn(LIGAS, x.payment_link || '') || Object.hasOwn(T, x.payment_link || ''))) return new Response('Sin acción');
   const email = (x.customer_details?.email || '').toLowerCase(), nombre = x.customer_details?.name || '', corto = nombre.split(/\s+/)[0] || 'qué tal';
   const campo = k => { const c = (x.custom_fields || []).find(f => f.key === k); return c?.text?.value || c?.dropdown?.value || ''; };
   if (!email) return new Response('Sin correo');
   try {
-    const k = LIGAS[x.payment_link], t = Object.hasOwn(DIAS, k);
-    await contacto(email, corto, { pagina: campo('pagina'), dia: t ? DIAS[k] : '' });
+    const [t, k] = Object.hasOwn(T, x.payment_link) ? T[x.payment_link] : [null, LIGAS[x.payment_link]];
+    await contacto(email, corto, { pagina: campo('pagina'), dia: t ? DIAS[t] : '' });
     /* Quien compra el taller recibe después la oferta de los cursos; quien ya es alumno, no */
-    if (t) await agregar(email, SEG.registrados);
+    if (!k) await agregar(email, SEG.registrados);
     else { await agregar(email, SEG.alumnos); await quitar(email, SEG.registrados); }
-    await enviar(email, t ? taller(corto, k) : alumno(corto, k), `alumno/${x.id}`);
-    await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Compra', t ? `Taller, ${DIAS[k]}` : CURSOS[k].que], ['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
+    if (t) await enviar(email, taller(corto, t), `taller/${x.id}`);
+    if (k) await enviar(email, alumno(corto, k), `alumno/${x.id}`);
+    await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Compra', [t && `taller del ${DIAS[t]}`, k && CURSOS[k].que].filter(Boolean).join(' + ')], ['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
     return new Response('ok');
   } catch (e) { console.error('stripe', e.message); return new Response('Reintentar', { status: 500 }); }
 }
