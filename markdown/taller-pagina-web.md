@@ -196,7 +196,7 @@ Una hora, de 7:00 a 8:00 pm, hora de CDMX. Entra unos minutos antes, con tus tre
 
 ¿Qué pasa si agrego un curso?
 
-Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos, cuestan $2,990 MXN (aprox. $155 USD) en lugar de $3,980 MXN (aprox. $210 USD). Son en enero, a las 7:00 pm, y si la primera clase no es para ti, te devuelvo lo del curso, no lo del taller.
+Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos cursos, pagas por ellos $2,990 MXN (aprox. $155 USD) en lugar de $3,980 MXN (aprox. $210 USD), más lo del taller. Son en enero, a las 7:00 pm, y si la primera clase no es para ti, te devuelvo lo del curso, no lo del taller.
 
 ¿Dan factura?
 

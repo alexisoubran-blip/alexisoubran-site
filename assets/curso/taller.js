@@ -9,7 +9,7 @@
       const subio = Date.now() >= FIN, d = R.find(r => r.checked).value; item = C.filter(c => c.checked).map(c => c.value).join('');
       total = (subio ? 380 : 280) + ({ '': 0, m: 1990, g: 1990, mg: 2990 })[item];
       p.href = 'https://buy.stripe.com/' + L[subio ? '5b' : d][item]; p.textContent = `Pagar ${mx(total)} con tarjeta`; $('t-u').textContent = `Total: ${mx(total)} ${usd(total)}`;
-      $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN (aprox. $155 USD). Ahorras $990 MXN (aprox. $50 USD).' : '';
+      $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN (aprox. $155 USD), más el taller. Ahorras $990 MXN (aprox. $50 USD).' : '';
     };
     const reloj = () => {
       const n = Date.now(), subio = n >= FIN;
