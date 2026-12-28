@@ -8,7 +8,15 @@ Blog
 
 Guías prácticas sobre anuncios, medición, TikTok e inteligencia artificial, con datos reales y sin rodeos.
 
-[TikTok · Tendencias
+[Google Ads · Medición
+
+## Quality Score: el script que te dice qué landing te está costando
+
+Script gratis de Google Ads: junta el Quality Score de tus palabras clave por página y te dice cuál arreglar primero, según lo que gastas en ella.
+
+27 de diciembre de 20266 minEn español
+
+](https://alexisoubran.com/blog/quality-score-script-landing-google-ads/) [TikTok · Tendencias
 
 ## Tendencias de TikTok 2027: qué haría con ellas una marca en México
 

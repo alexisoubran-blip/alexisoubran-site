@@ -136,6 +136,8 @@ Blog hub:
 https://alexisoubran.com/blog/
 
 Posts:
+- Quality Score: el script que te dice qué landing te está costando (español): script gratis de Google Ads que agrupa el Quality Score por página de destino y ordena por gasto con experiencia de página inferior al promedio.
+  https://alexisoubran.com/blog/quality-score-script-landing-google-ads/
 - Tendencias de TikTok 2027: qué haría con ellas una marca en México (español): lectura crítica de TikTok Next 2027, método para convertir comentarios en una serie, ideas por tipo de negocio, reglas para usar IA y plan de 90 días.
   https://alexisoubran.com/blog/tendencias-tiktok-2027-marcas-mexico/
 - Estructuras de Meta Ads: cuál usar según tu presupuesto (español): regla para calcular el máximo de conjuntos (presupuesto semanal ÷ 50 veces el costo por resultado), diferencias entre ABO, CBO, prueba y escala, y ventas Advantage+.

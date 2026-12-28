@@ -29,6 +29,13 @@
       }
     },
     {
+      "src": "/qs/?",
+      "status": 307,
+      "headers": {
+        "Location": "/blog/quality-score-script-landing-google-ads/?utm_source=facebook&utm_medium=grupo&utm_campaign=quality_score"
+      }
+    },
+    {
       "src": "/ig/?",
       "status": 307,
       "headers": {
@@ -1700,6 +1707,28 @@
         }
       ],
       "dest": "/markdown/es/casos/nintendo.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8"
+      }
+    },
+    {
+      "src": "(?:/blog/quality\\-score\\-script\\-landing\\-google\\-ads/|/blog/quality\\-score\\-script\\-landing\\-google\\-ads|/blog/quality\\-score\\-script\\-landing\\-google\\-ads/index\\.html)",
+      "headers": {
+        "Vary": "Accept",
+        "Vercel-CDN-Cache-Control": "no-store"
+      },
+      "continue": true
+    },
+    {
+      "src": "(?:/blog/quality\\-score\\-script\\-landing\\-google\\-ads/|/blog/quality\\-score\\-script\\-landing\\-google\\-ads|/blog/quality\\-score\\-script\\-landing\\-google\\-ads/index\\.html)",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
+        }
+      ],
+      "dest": "/markdown/blog/quality-score-script-landing-google-ads.md",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8"
       }
