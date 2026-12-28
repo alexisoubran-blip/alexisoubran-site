@@ -112,6 +112,22 @@ La campaña está lista y la landing no. Aprende a publicar una el mismo día, s
 
 Con una liga pueden ver tu trabajo desde el celular y escribirte ahí mismo.
 
+## Así se ve lo que vas a hacer.
+
+Mariana, nutrióloga en CoyoacánPlanes para comer bien sin dejar de vivir. Consulta en línea o en persona, $600.Agendar por WhatsApp
+
+Qué hagoPreciosInstagramCómo llegar
+
+Una página sencilla, con lo que haces y cómo contactarte.Tu nombre, tu foto, tus precios, tus ligas y un botón a WhatsApp. Es lo que armamos en la hora.Ejemplo ilustrativo. La tuya sale con tus datos, tus colores y tu foto.
+
+### Y hasta dónde puede llegar
+
+Sitios en los que he trabajado. Estos llevan más horas y más gente que un taller, pero empiezan igual: contando bien qué haces.
+
+[ Portada del sitio de Tulum Innovation Fest ](https://www.tuluminnovationfest.com/)Tulum Innovation FestFestival de innovación[ Portada del sitio de Kilpatrick Executive ](https://www.kilpatrickexecutive.com/)Kilpatrick ExecutiveBúsqueda de directivos, Suiza[ Portada de la propuesta de sitio para Tripton ](https://www.doremini-reports.com/propuestas/tripton-geo-2026/index.html)TriptonPropuesta de sitio para un estudio visual, Medellín
+
+[Quiero hacer la mía](https://alexisoubran.com/taller-pagina-web/#lugar)
+
 ## Qué te llevas del taller
 
 -
