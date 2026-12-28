@@ -14,7 +14,11 @@
         const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) }), j = await r.json();
         if (!r.ok || String(j.success) !== 'true') throw 0;
         put('registro', '1'); location.href = '/clase-gratis/gracias/';
-      } catch (x) { err.hidden = false; b.disabled = false; b.textContent = t; dl({ event: 'clase_gratis_error' }); }
+      } catch (x) {
+        /* Si falla, sus datos se van listos en el mensaje de WhatsApp */
+        const v = n => (f.elements[n] ? f.elements[n].value.trim() : ''), w = err.querySelector('a[href*="wa.me"]');
+        if (w) w.href = 'https://wa.me/525539013827?text=' + encodeURIComponent(`Hola Alexis, quiero entrar a la clase gratis del 7 de enero.\nNombre: ${v('nombre')}\nCorreo: ${v('correo') || v('email')}\nA qué me dedico: ${v('negocio')}${v('pagina') ? '\nMi página: ' + v('pagina') : ''}`);
+        err.hidden = false; b.disabled = false; b.textContent = t; dl({ event: 'clase_gratis_error' }); }
     });
   }
   /* El registro cuenta una sola vez y solo si de verdad se envió */
