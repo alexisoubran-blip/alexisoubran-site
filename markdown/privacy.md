@@ -2,48 +2,130 @@ Source: https://alexisoubran.com/privacy/
 
 [Skip to content](https://alexisoubran.com/privacy/#main)
 
-[Home](https://alexisoubran.com/) / Privacy Policy
+# Privacy policy
 
-# Privacy Policy.
+What data I ask for, how I use it, and how to have it deleted.
 
-This page explains how alexisoubran.com may collect and use basic information through analytics, contact links, and scheduling tools.
+In short
 
-## Information collected
+- I use your data to give you what you asked for: a class, a course, a call or a proposal.
 
-This website may collect limited technical and usage information such as pages visited, device type, browser type, approximate location, referral source, and interactions with links or forms. This data is used to understand website performance and improve the user experience.
+- I do not sell your data.
 
-## Analytics and tracking
+- Card payments are handled by Stripe. I never see or store your full card number.
 
-This website may use Google Tag Manager and related analytics tools to measure traffic, conversions, and user interactions. These tools may use cookies or similar technologies depending on the visitor’s browser and consent settings.
+- You can stop my emails or ask me to delete your data at any time.
 
-## Contact and scheduling
+## Who is responsible
 
-If you contact Alexis Soubran by email or book a call through Calendly, the information you provide may be used to respond to your inquiry, manage scheduling, and follow up on professional opportunities.
+Alexis Rivera Soubran, known as Alexis Soubran, in Mexico City, Mexico. For anything about personal data, write to [alexis@minimalist.mx](mailto:alexis@minimalist.mx) or on [WhatsApp at +52 55 3901 3827](https://wa.me/525539013827).
 
-## Class registrations
+## What I collect
 
-If you register for a free class, your name, email, business description and the campaign that brought you are sent to Alexis Soubran by email through FormSubmit, a form-processing service. They are used to send you information about the class and his courses. You can ask to be removed at any time by writing to the address below.
+WhenWhat
 
-## Third-party services
+You register for a free classYour name, email, line of work, city, website if you share it, and the ad or link that brought you.
 
-This website may link to third-party platforms such as LinkedIn, Medium, Instagram, Amazon, Calendly, and Cavane. These platforms have their own privacy policies and data practices.
+You buy a courseYour name, email, phone, website if you share it, and your payment details: amount, date and status.
 
-## Data use
+You ask for an invoiceThe details in your Mexican tax certificate and the invoice use code.
 
-Information collected through this website is used for analytics, communication, scheduling, site improvement, and business development. It is not sold to third parties.
+You write to me or book a callWhatever you share by email, WhatsApp or Calendly.
 
-## Data retention
+You join a live classYour on-screen name, and your voice, image or messages if you take part.
 
-Information may be retained only as long as reasonably necessary for the purposes described above, unless a longer retention period is required by law or operational needs.
+You visit the sitePages viewed, clicks, device and browser type, approximate location and referral source.
 
-## Your choices
+I do not ask for sensitive data, such as health, religion or political opinions. Please do not send it.
 
-You may disable cookies in your browser settings or use privacy tools to limit tracking. You may also contact Alexis Soubran to request information about data submitted directly through email or scheduling tools.
+## How I use it
 
-## Contact
+To give you what you asked for. I cannot serve you without these uses:
 
-For privacy-related questions, contact [alexis@minimalist.mx](mailto:alexis@minimalist.mx).
+- Registering you and sending you the link to the class.
 
-Last updated: May 18, 2026.
+- Taking payment, confirming your seat, invoicing and refunding you when it applies.
+
+- Teaching, reviewing your case, and sharing materials and recordings.
+
+- Answering your messages and preparing proposals.
+
+- Meeting tax and legal obligations.
+
+To improve and sell. These are optional and you can say no:
+
+- Emailing you about my classes, courses and services.
+
+- Measuring which pages and ads work, and showing you my ads on other platforms.
+
+Saying no to the optional uses does not affect your seat or your purchase.
+
+## Who processes it
+
+I use these services to operate. Each one receives only what it needs, and some store information outside Mexico.
+
+ServicePurpose
+
+StripeCard payments and fraud prevention.
+
+FormSubmitDelivering free class registrations to my inbox.
+
+GoogleEmail, and site measurement with Tag Manager and Analytics.
+
+MetaMeasuring and showing ads on Facebook and Instagram, and WhatsApp.
+
+CalendlyScheduling calls.
+
+VercelHosting this site.
+
+Video call platformRunning and recording live classes.
+
+I may also share data with my accountant for invoicing, or with an authority when the law requires it. I do not sell or rent your data.
+
+## Class recordings
+
+Course classes are recorded so the group can watch them later. If you would rather not appear, turn off your camera and microphone and send me your question by message. I will not use your image or voice in advertising without your permission.
+
+## Cookies and measurement
+
+The site uses Google Tag Manager, Google Analytics and the Meta pixel to learn which pages are visited and which ads bring registrations and purchases. It also stores small pieces of data in your browser, such as the ad that brought you.
+
+You can delete or block cookies in your browser settings and the site will still work. For ads, adjust your preferences in [Google](https://myadcenter.google.com/) and in your Meta account settings.
+
+## How I protect it
+
+The site uses an encrypted connection (HTTPS), and Stripe collects your full card details on its own page. Your data is kept in password-protected accounts and seen only by those who need it to deliver the class or service.
+
+No system is infallible. If a security problem affects you in a significant way, I will tell you.
+
+## How long I keep it
+
+As long as it serves the purpose you gave it for. Payment and invoice records are kept for as long as tax law requires. If you unsubscribe, I stop emailing you.
+
+## How to correct or delete it
+
+You can ask to see your data, correct it, delete it or object to its use. You can also withdraw your permission. It is free.
+
+Write to [alexis@minimalist.mx](mailto:alexis@minimalist.mx) with:
+
+- Your name and an email for the reply.
+
+- Identification, so I can confirm it is you. If someone writes on your behalf, also the document that authorizes them.
+
+- What you want and which data it concerns. For a correction, include the right information and something that supports it.
+
+I reply within 20 business days and, if the request applies, complete it within the following 15 business days. The law allows each period to be extended once, and I will tell you why if that happens.
+
+To stop emails, just reply "unsubscribe" to any of them.
+
+If you are not satisfied, you can contact Mexico’s data protection authority, the Secretaría Anticorrupción y Buen Gobierno.
+
+## Changes
+
+If I change something, I publish it here with the new date. If the change is important and I have your email, I also write to you.
+
+Buying a course? Read the [terms of service (in Spanish)](https://alexisoubran.com/terminos/).
+
+Last updated: December 27, 2026.
 
 [WhatsApp](https://wa.me/525539013827)

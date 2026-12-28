@@ -340,6 +340,8 @@ Precio de preventa si pagas a más tardar el 31 de enero. Desde el 1 de febrero 
 
 Si para el 5 de febrero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
+Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
+
 ### Te sirve si vendes un servicio
 
 Despachos, agencias, consultoras, clínicas, inmobiliarias, software. También si llevas el marketing o el SEO de una empresa así. No necesitas saber programar.

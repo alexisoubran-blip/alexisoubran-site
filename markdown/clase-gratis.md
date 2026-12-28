@@ -16,7 +16,7 @@ Tu nombre Tu correo A qué te dedicas y en qué ciudad Tu página, si quieres qu
 
 No se pudo enviar tu registro. Inténtalo otra vez o [regístrate por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20registrarme%20a%20la%20clase%20gratis%20del%20jueves%207%20de%20enero.%20Mi%20correo%20es%3A%20).
 
-Te voy a escribir sobre esta clase y mis cursos. [Aviso de privacidad](https://alexisoubran.com/privacy/)
+Alexis Rivera Soubran usa tus datos para darte la clase y escribirte sobre sus cursos. Puedes darte de baja cuando quieras. [Aviso de privacidad](https://alexisoubran.com/privacidad/)
 
 ## Primero, entramos como cliente.
 

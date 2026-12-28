@@ -97,8 +97,20 @@
     <priority>0.82</priority>
   </url>
   <url>
+    <loc>https://alexisoubran.com/privacidad/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://alexisoubran.com/terminos/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
     <loc>https://alexisoubran.com/privacy/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>

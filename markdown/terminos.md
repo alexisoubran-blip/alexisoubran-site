@@ -1,0 +1,107 @@
+Source: https://alexisoubran.com/terminos/
+
+[Ir al contenido](https://alexisoubran.com/terminos/#main)
+
+# Términos de servicio
+
+Qué incluye tu compra, cómo se paga y cuándo te devuelvo tu dinero.
+
+En corto
+
+- Los precios de los cursos están en pesos mexicanos y ya incluyen IVA.
+
+- Tu lugar queda apartado cuando se confirma tu pago.
+
+- Si no se junta el grupo mínimo o cancelo el curso, te devuelvo todo.
+
+- Las clases son en vivo y quedan grabadas.
+
+## Con quién contratas
+
+Con Alexis Rivera Soubran, conocido como Alexis Soubran, en Ciudad de México, México. Para dudas, aclaraciones o quejas, escribe a [alexis@minimalist.mx](mailto:alexis@minimalist.mx) o por [WhatsApp al 55 3901 3827](https://wa.me/525539013827).
+
+Al comprar un curso o registrarte a una clase aceptas estas condiciones. Para comprar necesitas ser mayor de edad.
+
+## Cursos en vivo
+
+El temario, las fechas, el horario, el precio y lo que incluye cada curso están en su página. Valen las condiciones publicadas el día que pagas. Estos son los grupos con inscripciones abiertas:
+
+CursoClasesPrecio con IVAPara abrir el grupo
+
+[Medición con IA](https://alexisoubran.com/curso-medicion/)19, 21 y 26 de enero de 2027, de 7:00 a 9:00 pm$3,000 hasta el 10 de enero; después, $4,500Mínimo 5 personas al 15 de enero
+
+[Que ChatGPT te recomiende](https://alexisoubran.com/curso-geo/)9, 11 y 16 de febrero de 2027, de 7:00 a 9:00 pm$3,000 hasta el 31 de enero; después, $4,500Mínimo 5 personas al 5 de febrero
+
+Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 20 lugares. Necesitas internet y una computadora. Lo que gastes en anuncios o en herramientas de paga va por tu cuenta.
+
+## Pago y factura
+
+- Es un solo pago por persona, por transferencia o por los medios que aparezcan en la página del curso.
+
+- Si se habilita el pago con tarjeta, el cobro lo procesa Stripe. Si tu tarjeta es de otra moneda, tu banco puede aplicar su tipo de cambio o comisión.
+
+- Tu lugar queda apartado cuando se confirma el pago, no antes.
+
+- Si necesitas factura, mándame tu constancia de situación fiscal y el uso de CFDI al pagar.
+
+- Si pagas cuando el grupo ya se llenó, te devuelvo todo.
+
+## Reembolsos
+
+Te devuelvo todo tu dinero en estos casos:
+
+- No se junta el grupo. Si no llegamos al mínimo en la fecha publicada, no se abre.
+
+- Cancelo el curso. O cambio las fechas y las nuevas no te quedan.
+
+- Garantía de la primera clase, en Medición con IA. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero de 2027 a las 7:00 pm.
+
+- Te arrepientes a tiempo. En cualquier curso, tienes 5 días hábiles después de pagar para cancelar, si al comprar faltaban más de 10 días hábiles para la primera clase.
+
+Para pedirlo, escríbeme a [alexis@minimalist.mx](mailto:alexis@minimalist.mx) o por WhatsApp con tu nombre y la fecha de tu pago. No tienes que explicar por qué. Lo devuelvo por el mismo medio con el que pagaste; el tiempo en que lo veas depende de tu banco.
+
+Fuera de estos casos no hay reembolso, salvo que la ley diga otra cosa. Si se te complica algo, escríbeme y lo vemos.
+
+## Si faltas a una clase
+
+Las clases quedan grabadas y la grabación se comparte con el grupo. Puedes verla después y traer tus dudas a la siguiente clase.
+
+Si yo no puedo dar una clase por enfermedad o una falla técnica, la repongo en otra fecha y te aviso por correo.
+
+## Material y grabaciones
+
+Las plantillas, guías y grabaciones son para ti y para tu negocio. Puedes adaptarlas y usarlas en tu trabajo. No puedes revenderlas, publicarlas ni compartir tu acceso.
+
+Lo que muestres de tu negocio sigue siendo tuyo. No compartas en clase contraseñas ni datos de tus clientes, y respeta lo que otros compañeros cuenten de sus negocios.
+
+## Constancia
+
+Se entrega con folio al terminar el trabajo que indica la página de cada curso. La emito yo; no es un título ni tiene validez oficial.
+
+## Clase gratis
+
+No cuesta nada y no te obliga a comprar. Si dejas la liga de tu página al registrarte, puedo revisarla en vivo frente al grupo. Si prefieres que no, avísame antes de la clase.
+
+## Resultados
+
+Enseño lo que uso en mi trabajo, pero no puedo garantizar ventas, posiciones en Google ni que una IA te recomiende. Eso también depende de tu negocio, tu mercado y lo que apliques. Los casos que muestro son ejemplos, no promesas.
+
+## Consultoría y talleres para empresas
+
+Se contratan aparte, con una propuesta por escrito que define alcance, precio, IVA, plazo y forma de terminar. Si esa propuesta dice algo distinto a esta página, vale la propuesta.
+
+## Tus datos
+
+Los uso como explica el [aviso de privacidad](https://alexisoubran.com/privacidad/).
+
+## Quejas y ley aplicable
+
+Escríbeme primero y buscamos resolverlo. Estos términos se rigen por las leyes de México, y siempre puedes acudir a la Procuraduría Federal del Consumidor (Profeco). Nada de lo que dice esta página te quita los derechos que te da la ley.
+
+## Cambios
+
+Puedo actualizar estos términos para compras futuras. A tu compra se le aplican los que estaban publicados el día que pagaste.
+
+Última actualización: 27 de diciembre de 2026.
+
+[WhatsApp](https://wa.me/525539013827)

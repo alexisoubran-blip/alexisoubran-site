@@ -344,6 +344,8 @@ Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme a
 
 Si para el 15 de enero no somos al menos 5, no se abre el grupo y te devuelvo todo tu dinero.
 
+Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
+
 ### Te sirve si ya pagas anuncios
 
 Tus clientes llenan un formulario, agendan una cita o compran en tu tienda en línea, y quieres saber qué anuncio los trae. También si llevas las campañas de una empresa.
