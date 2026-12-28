@@ -8,6 +8,13 @@
       }
     },
     {
+      "src": "/li/?",
+      "status": 307,
+      "headers": {
+        "Location": "/taller-pagina-web/?utm_source=linkedin&utm_medium=social&utm_campaign=taller_web"
+      }
+    },
+    {
       "src": "/fb/?",
       "status": 307,
       "headers": {
