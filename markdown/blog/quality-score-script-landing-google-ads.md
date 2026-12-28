@@ -10,6 +10,26 @@ Casi todos revisan el Quality Score palabra por palabra. Si lo juntas por págin
 
 27 de diciembre de 20266 minCon script gratis
 
+Alexis SoubranCEO de Minimalist, agencia Google Premier Partner
+
+Algunas marcas con las que he trabajado
+
+-  SharkNinja
+
+-  Nintendo
+
+-  AMD
+
+-  Bitso
+
+-  Edenred
+
+-  GBM
+
+-  Zeekr
+
+-  Geely
+
 Tienes 200 palabras clave y un Quality Score distinto en cada una. Ordenas de menor a mayor, arreglas la que tiene 2 y resulta que gastaba $40 al mes. Mientras, una sola página recibe la mitad de tu presupuesto y nadie la ha tocado en un año.
 
 Respuesta cortaNo ordenes por Quality Score. Agrupa tus palabras por página de destino y ordena por el dinero que gastan las que tienen la experiencia de la página «inferior al promedio». La primera de la lista es la landing que arreglas esta semana. El script de abajo lo hace por ti.
@@ -104,11 +124,41 @@ Porque Google todavía no tiene datos suficientes para darles un nivel de calida
 
 Google no da un plazo fijo. Compara contra otros anunciantes en los últimos 90 días, así que no esperes verlo de un día para otro. Mide también la conversión, que suele moverse antes.
 
-Alexis Soubran
+Alexis Soubran con micrófono en el escenario de Merca2.0
 
-Sobre el autor
+## ¿Quién escribe esto?
 
-Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Meta Business Partner y TikTok Marketing Partner), profesor en EDEM y Colectivo 23 y autor de Oops, I Bought It. [Más sobre Alexis](https://alexisoubran.com/es/acerca/).
+Soy Alexis Soubran. Dirijo Minimalist y llevo más de 10 años haciendo crecer marcas en México y Latinoamérica. Doy clases en la Escuela de Mercadotecnia y en Colectivo 23, y escribí Oops, I Bought It. [Más sobre mí](https://alexisoubran.com/es/acerca/).
+
+Partner de Google, Meta y TikTok con Minimalist, la agencia que dirijo
+
+-  Google Partner Premier 2026
+
+-  Meta Business Partner
+
+-  TikTok Agency Partner
+
+Medios, escuelas y eventos donde he participado
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
+Alexis Soubran dando un taller en vivo
 
 ## Haz tu propia landing en una hora
 

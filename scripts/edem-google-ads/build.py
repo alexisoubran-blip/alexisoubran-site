@@ -41,7 +41,7 @@ def head(title, desc):
 <link rel="stylesheet" href="/edem/google-ads/gads.css">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
-<meta property="og:image" content="https://alexisoubran.com/alexis-soubran.jpg">
+<meta property="og:image" content="https://alexisoubran.com/alexis-soubran-escenario.jpg">
 </head>
 <body>
 {GTM_BODY}
