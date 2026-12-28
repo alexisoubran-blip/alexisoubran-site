@@ -164,11 +164,11 @@ Como referencia para Latinoamérica, entre $24,000 y $80,000 pesos al mes, segú
 
 Horas por semanaAl mes, en pesosQué suele incluir
 
-8 a 10 horas$24,000 a $36,000Estrategia, plan y revisión mensual
+8 a 10 horas$24,000 a $36,000 (aprox. $1,250 a $1,900 USD)Estrategia, plan y revisión mensual
 
-16 a 20 horas$36,000 a $56,000Estrategia, dirección del equipo y reportes a dirección
+16 a 20 horas$36,000 a $56,000 (aprox. $1,900 a $2,950 USD)Estrategia, dirección del equipo y reportes a dirección
 
-24 a 32 horas$56,000 a $80,000Casi un director completo, para lanzamientos o crecimiento fuerte
+24 a 32 horas$56,000 a $80,000 (aprox. $2,950 a $4,200 USD)Casi un director completo, para lanzamientos o crecimiento fuerte
 
 Conversión de los rangos en dólares que publicó [Alan Melnick](https://www.alanmelnick.com/blog/cuanto-cuesta-cmo-fractional) en julio de 2026 (1,200 a 4,000 dólares), a unos 19.9 pesos por dólar en diciembre de 2026.
 

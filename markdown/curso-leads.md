@@ -12,7 +12,7 @@ Entre el anuncio y la venta se pierden clientes que ya pagaste. En 4 clases, mar
 
 [Avísame cuando abra](https://wa.me/525539013827?text=Hola%20Alexis%2C%20av%C3%ADsame%20cuando%20abra%20el%20curso%20de%20leads%20de%20marzo.%20Mi%20empresa%20es%3A%20)[Ver cuántos se me caen](https://alexisoubran.com/curso-leads/#prueba)
 
-Lista de espera abierta. Preventa de $4,000 MXN; precio regular, $6,000. 20 lugares.
+Lista de espera abierta. Preventa de $4,000 MXN (aprox. $210 USD); precio regular, $6,000 MXN (aprox. $315 USD). 20 lugares.
 
 El reporteLo que pasó
 
@@ -249,6 +249,8 @@ Empezamos el martes 9 de marzo, 7:00 pm
 $6,000 precio regular
 
 $4,000MXN
+
+(aprox. $210 USD)
 
 Precio de preventa hasta el 28 de febrero. Todavía no se paga nada: a la lista le aviso primero cuando abra.
 

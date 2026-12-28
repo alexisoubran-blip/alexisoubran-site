@@ -1,14 +1,15 @@
 /* Taller: fecha, cursos agregados y precio deciden la liga de pago. */
 (() => {
   const FIN = new Date('2026-12-30T00:00:00-06:00'), $ = i => document.getElementById(i), b = $('lugar');
+  const usd = n => `(aprox. $${5 * Math.round(n * 0.0524 / 5)} USD)`; // tipo de cambio que muestra Stripe, dic 2026
   const mx = n => '$' + n.toLocaleString('en-US') + ' MXN';
   if (b) {
     const p = $('t-p'), L = JSON.parse(p.dataset.ligas), R = [...b.querySelectorAll('input[name=dia]')], C = [...b.querySelectorAll('.cx-add input')]; let total = 280, item = '';
     const pon = () => {
       const subio = Date.now() >= FIN, d = R.find(r => r.checked).value; item = C.filter(c => c.checked).map(c => c.value).join('');
       total = (subio ? 380 : 280) + ({ '': 0, m: 1990, g: 1990, mg: 2990 })[item];
-      p.href = 'https://buy.stripe.com/' + L[subio ? '5b' : d][item]; p.textContent = `Pagar ${mx(total)} con tarjeta`;
-      $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN. Ahorras $990.' : '';
+      p.href = 'https://buy.stripe.com/' + L[subio ? '5b' : d][item]; p.textContent = `Pagar ${mx(total)} con tarjeta`; $('t-u').textContent = `Total: ${mx(total)} ${usd(total)}`;
+      $('t-a').textContent = item === 'mg' ? 'Llevas los dos cursos por $2,990 MXN (aprox. $155 USD). Ahorras $990 MXN (aprox. $50 USD).' : '';
     };
     const reloj = () => {
       const n = Date.now(), subio = n >= FIN;

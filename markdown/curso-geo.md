@@ -12,7 +12,7 @@ Tus clientes ya le preguntan a la IA a quién contratar. En 3 clases armas tu pl
 
 [Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)[Hacer la prueba gratis](https://alexisoubran.com/curso-geo/#prueba)
 
-$1,990 MXN con IVA. Desde el 13 de enero, $2,990 MXN.$2,990 MXN con IVA.
+$1,990 MXN (aprox. $105 USD) con IVA. Desde el 13 de enero, $2,990 MXN (aprox. $155 USD).$2,990 MXN (aprox. $155 USD) con IVA.
 
 HoyLa meta
 
@@ -328,23 +328,27 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 Empezamos el martes 19 de enero, 7:00 pm
 
-$1,990$2,990MXN
+$1,990$2,990 MXN (aprox. $155 USD)MXN
 
-Si pagas hoy$1,990 MXN
+(aprox. $105 USD)(aprox. $155 USD)
 
-Desde el 13 de enero$2,990 MXN
+Si pagas hoy$1,990 MXN (aprox. $105 USD)
+
+Desde el 13 de enero$2,990 MXN (aprox. $155 USD)
 
 Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
 
 [Pagar $1,990 MXN con tarjeta](https://buy.stripe.com/8x2dRaaWy8gScO17En7N605)[Pagar $2,990 MXN con tarjeta](https://buy.stripe.com/aFaaEY8Oq9kWbJXaQz7N606)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20ChatGPT%20del%2019%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
 
+Los dólares son aproximados. El cobro es en pesos; si pagas desde otro país, Stripe puede mostrarte el total en tu moneda.
+
 Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del jueves 21 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
 
-### Llévate los dos cursos por $2,990 MXN
+### Llévate los dos cursos por $2,990 MXN (aprox. $155 USD)
 
-Medición y ChatGPT, 6 clases en vivo. Por separado cuestan $3,980 MXN en preventa: ahorras $990. Este paquete se vende hasta el 5 de enero.
+Medición y ChatGPT, 6 clases en vivo. Por separado cuestan $3,980 MXN (aprox. $210 USD) en preventa: ahorras $990 MXN (aprox. $50 USD). Este paquete se vende hasta el 5 de enero.
 
 [Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 
@@ -400,6 +404,6 @@ Empezamos el martes 19 de enero, a las 7:00 pm. Son 50 lugares.
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 19 de enero. $1,990 MXNdesde el 13 de enero, $2,990 MXN$2,990 MXN[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)
+Empieza el 19 de enero. $1,990 MXN (aprox. $105 USD)desde el 13 de enero, $2,990 MXN$2,990 MXN (aprox. $155 USD)[Apartar mi lugar](https://alexisoubran.com/curso-geo/#precio)
 
 [WhatsApp](https://wa.me/525539013827)

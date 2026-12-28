@@ -20,25 +20,27 @@ La hacemos con
 
 ## Aparta tu lugar
 
-$280$380 MXNUn solo pago, con IVA
+$280$380 MXN (aprox. $20 USD) MXN(aprox. $15 USD).(aprox. $20 USD). Un solo pago, con IVA
 
-Mandarla a hacer$3,000 a $10,000 MXN
+Mandarla a hacer$3,000 a $10,000 MXN (aprox. $155 a $525 USD)
 
-Si apartas hoy$280 MXN
+Si apartas hoy$280 MXN (aprox. $15 USD)
 
-Desde el 30 de diciembre$380 MXN
+Desde el 30 de diciembre$380 MXN (aprox. $20 USD)
 
-Hacerla en el taller$380 MXN
+Hacerla en el taller$380 MXN (aprox. $20 USD)
 
 Solo 50 lugares por fecha. El precio de $280 termina el 29 de diciembre a medianoche.
 
-¿Qué día puedes?Martes 29de diciembreMartes 5de enero ¿Te interesa medirla o que ChatGPT la recomiende? Medir quién llega y quién compraCurso de medición: 7, 12 y 14 de enero+ $1,990 MXN Que ChatGPT te recomiende (GEO)Curso en vivo: 19, 21 y 26 de enero+ $1,990 MXN
+¿Qué día puedes?Martes 29de diciembreMartes 5de enero ¿Te interesa medirla o que ChatGPT la recomiende? Medir quién llega y quién compraCurso de medición: 7, 12 y 14 de enero+ $1,990 MXN (aprox. $105 USD) Que ChatGPT te recomiende (GEO)Curso en vivo: 19, 21 y 26 de enero+ $1,990 MXN (aprox. $105 USD)
 
 [Pagar $280 MXN con tarjeta](https://buy.stripe.com/14AeVe5Cebt415j1fZ7N60k)
 
+Total: $280 MXN (aprox. $15 USD)
+
 El taller no tiene reembolso. Si no puedes entrar, te quedas con la grabación. Antes de pagar, revisa [qué incluye y qué no](https://alexisoubran.com/taller-pagina-web/#incluye).
 
-Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). La garantía de la primera clase es solo para los cursos. Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
+Los dólares son aproximados. El cobro es en pesos; si pagas desde otro país, Stripe puede mostrarte el total en tu moneda. Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). La garantía de la primera clase es solo para los cursos. Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
 
 ## Le cuentas a Claude quién eres.
 
@@ -194,7 +196,7 @@ Una hora, de 7:00 a 8:00 pm, hora de CDMX. Entra unos minutos antes, con tus tre
 
 ¿Qué pasa si agrego un curso?
 
-Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos, cuestan $2,990 MXN en lugar de $3,980. Son en enero, a las 7:00 pm, y si la primera clase no es para ti, te devuelvo lo del curso, no lo del taller.
+Pagas todo junto y ya no tienes que apartarlo después. Si agregas los dos, cuestan $2,990 MXN (aprox. $155 USD) en lugar de $3,980 MXN (aprox. $210 USD). Son en enero, a las 7:00 pm, y si la primera clase no es para ti, te devuelvo lo del curso, no lo del taller.
 
 ¿Dan factura?
 
@@ -202,10 +204,10 @@ Sí. Después de pagar, mándame tu constancia de situación fiscal y el uso de 
 
 ## Sal con tu página en internet.
 
-Cuesta menos que una cena para dos, y lo que aprendes te sirve para hacer las que quieras. Hoy cuesta $280 MXN. Desde el 30 de diciembre, $380 MXN. $380 MXN, con IVA. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX.
+Cuesta menos que una cena para dos, y lo que aprendes te sirve para hacer las que quieras. Hoy cuesta $280 MXN (aprox. $15 USD). Desde el 30 de diciembre, $380 MXN (aprox. $20 USD). $380 MXN (aprox. $20 USD), con IVA. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX.
 
 [Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
 
-$280 MXN$380 MXNdesde el 30 de diciembre, $380 MXNmartes 5 de enero, 7:00 pm[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
+$280 MXN (aprox. $15 USD)$380 MXN (aprox. $20 USD)desde el 30 de diciembre, $380 MXNmartes 5 de enero, 7:00 pm[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
 
 [WhatsApp](https://wa.me/525539013827)
