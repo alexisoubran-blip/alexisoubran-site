@@ -8,17 +8,45 @@ Alexis Soubran
 
 Dirijo Minimalist y llevo varios años dando cursos a directivos y especialistas de Latinoamérica.
 
+[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/)
+
+Haz tu página web en una horaMartes 29 de diciembre, 7:00 pm. $280 MXNMartes 5 de enero, 7:00 pm. $280 MXNMartes 5 de enero, 7:00 pm. $380 MXN
+
+[Ver los cursos](https://alexisoubran.com/cursos/#cursos-vivo)
+
+Algunas marcas con las que he trabajado
+
+-  SharkNinja
+
+-  Nintendo
+
+-  AMD
+
+-  Bitso
+
+-  Edenred
+
+-  GBM
+
+-  Zeekr
+
+-  Geely
+
+También he dado clases en la Escuela de Mercadotecnia, Kätedra y Colectivo 23.
+
 - [
 
-Empieza aquí
+Taller en vivo, 1 hora
 
 ## Haz tu página web en una hora
 
-La armamos en vivo con Claude, GitHub y Vercel, sin saber programar.
+La armamos juntos con Claude, GitHub y Vercel, sin saber programar. Publicarla es gratis.
 
-Cuándo29 de diciembre o 5 de enero, 7:00 pm
+29 de diciembre o 5 de enero, 7:00 pm5 de enero, 7:00 pm
 
-Precio$280 MXN (aprox. $15 USD). Desde el 30 de diciembre, $380 MXN (aprox. $20 USD).
+$280 MXNaprox. $15 USD. Sube a $380 el 30 de diciembre
+
+$380 MXNaprox. $20 USD
 
 Apartar mi lugar
 
@@ -26,15 +54,17 @@ Apartar mi lugar
 
 - [
 
-Preventa
+Curso de medición, 3 clases en vivo
 
 ## Deja de adivinar qué te vende
 
 Tag Manager, analítica y medición con IA. Sabes qué anuncio te trae clientes.
 
-Cuándo7, 12 y 14 de enero, 7:00 a 9:00 pm
+7, 12 y 14 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN (aprox. $105 USD) en preventa. Desde el 6 de enero, $2,990 MXN (aprox. $155 USD).
+$1,990 MXNaprox. $105 USD. Sube a $2,990 el 6 de enero
+
+$2,990 MXNaprox. $155 USD
 
 Apartar mi lugar
 
@@ -42,43 +72,29 @@ Apartar mi lugar
 
 - [
 
-Preventa
+Curso de ChatGPT para tu negocio, 3 clases en vivo
 
 ## Que ChatGPT te recomiende
 
 Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
 
-Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
+19, 21 y 26 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN (aprox. $105 USD) en preventa. Desde el 13 de enero, $2,990 MXN (aprox. $155 USD).
+$1,990 MXNaprox. $105 USD. Sube a $2,990 el 13 de enero
+
+$2,990 MXNaprox. $155 USD
 
 Apartar mi lugar
 
 ](https://alexisoubran.com/curso-geo/)
 
-- [
+### Llévate los dos cursos por $2,990 MXN
 
-Lista de espera
-
-## Tus leads sí sirven. Se te están cayendo
-
-Marketing y ventas con la misma lista, para no perder clientes que ya pagaste.
-
-Cuándo9, 11, 16 y 18 de marzo, 7:00 a 9:00 pm
-
-Precio$4,000 MXN (aprox. $210 USD) en preventa. Después, $6,000 MXN (aprox. $315 USD).
-
-Avísame cuando abra
-
-](https://alexisoubran.com/curso-leads/)
-
-### Llévate los dos cursos por $2,990 MXN (aprox. $155 USD)
-
-Medición y ChatGPT, 6 clases en vivo. Por separado cuestan $3,980 MXN (aprox. $210 USD) en preventa: ahorras $990 MXN (aprox. $50 USD). Este paquete se vende hasta el 5 de enero.
+Medición y ChatGPT, 6 clases en vivo. Ahorras $990 MXN contra comprarlos por separado. Aprox. $155 USD. Hasta el 5 de enero.
 
 [Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 
-[¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)
+[¿Es para tu equipo? Voy a tu empresa.Workshops con tus campañas, tus reportes y tus leads. Presencial o en línea.Ver workshops](https://alexisoubran.com/workshops-empresas/)[En marzo: curso para no perder clientes que ya pagasteMarketing y ventas con la misma lista. 9, 11, 16 y 18 de marzo.Avísame cuando abra](https://alexisoubran.com/curso-leads/)
 
 Horario de la Ciudad de México. Los precios ya incluyen IVA. Los grupos de enero son de hasta 50 personas. Todos los cursos incluyen grabaciones y constancia con folio. ¿No sabes cuál te toca? [Pregúntame por WhatsApp](https://wa.me/525539013827?text=Hola%20Alexis%2C%20%C2%BFcu%C3%A1l%20curso%20me%20conviene%3F%20Mi%20negocio%20es%3A%20).
 
