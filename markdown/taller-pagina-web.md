@@ -162,7 +162,7 @@ Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Part
 
 Llevo varios años dando cursos a directivos y especialistas de Latinoamérica. Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en [Colectivo 23](https://www.linkedin.com/posts/bienvenidos-a-colectivo23-ugcPost-7448477691336560640-Lcz_/) y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
 
-El taller lo doy yo, en vivo. Este sitio está hecho con Claude, GitHub y Vercel, y te enseño los mismos pasos.
+El taller lo doy yo, en vivo. Este sitio está hecho con Claude, GitHub y Vercel, y te enseño los mismos pasos. [Conoce más de mí](https://alexisoubran.com/es/acerca/).
 
 ## Aquí respondo tus dudas
 

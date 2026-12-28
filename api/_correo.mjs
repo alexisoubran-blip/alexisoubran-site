@@ -48,14 +48,18 @@ export const taller = (n, d) => ({ asunto: `Tu lugar para el ${DIAS[d]}`, html: 
   '¿Tienes dudas o necesitas factura? Responde este correo. Para la factura, mándame tu constancia de situación fiscal y el uso de CFDI.', REDES, 'Alexis'], PIE_ALUMNO) });
 /* Se programan al comprar: la mañana del taller y el día siguiente (hora de CDMX) */
 const FECHA = { taller29: ['2026-12-29T10:00:00-06:00', '2026-12-30T11:00:00-06:00'], taller5: ['2027-01-05T10:00:00-06:00', '2027-01-06T11:00:00-06:00'] };
-export const seguimiento = (n, d, ahora = Date.now()) => [
+/* Oferta del curso de medición, solo para quien compró el taller sin cursos */
+const OFERTA = d => ['<b>Ya tienes página. Lo que sigue es saber qué te trae clientes.</b>',
+  `El 7 de enero empieza el curso de medición, 3 clases en vivo. Cuesta ${d === 'taller29' ? '$1,990 MXN hasta el 5 de enero, después $2,990' : '$2,990 MXN'}, con IVA. Si ya lo apartaste, no hagas nada.`,
+  { boton: 'Apartar mi lugar en el curso', url: 'https://alexisoubran.com/curso-medicion/?utm_source=correo&amp;utm_medium=email&amp;utm_campaign=despues-del-taller' }];
+export const seguimiento = (n, d, ofrecer = false, ahora = Date.now()) => [
   { clave: 'recordatorio', cuando: FECHA[d][0], asunto: 'Hoy hacemos tu página, 7:00 pm', html: carta([
     `Hola ${esc(n)}, hoy es el taller: de 7:00 a 8:00 pm, hora de CDMX.`, { boton: 'Entrar al taller', url: ENTRAR },
     'Entra unos minutos antes, desde una computadora y con tus cuentas de Claude, GitHub y Vercel abiertas. Así usamos la hora completa en tu página.',
     'Si algo no te deja entrar, responde este correo.', 'Alexis'], PIE_ALUMNO) },
   { clave: 'despues', cuando: FECHA[d][1], asunto: '¿Cómo quedó tu página?', html: carta([
     `Hola ${esc(n)}, gracias por tomar el taller.`, 'Respóndeme con la liga de tu página, me da gusto ver cómo quedó. Si te atoraste, dime en qué paso y qué te aparece en la pantalla.',
-    `En cuanto esté lista, la grabación queda en ${A(ENTRAR, 'la misma página por donde entraste')}.`, REDES, 'Alexis'], PIE_ALUMNO) },
+    `En cuanto esté lista, la grabación queda en ${A(ENTRAR, 'la misma página por donde entraste')}.`, ...(ofrecer ? OFERTA(d) : []), REDES, 'Alexis'], ofrecer ? `${PIE_ALUMNO}. Si no quieres que te ofrezca cursos, responde este correo.` : PIE_ALUMNO) },
 ].filter(x => new Date(x.cuando) - ahora > 3e5);
 
 const PAG = ['Respóndeme con la liga de tu página. Si no tienes, te mando la grabación del taller para hacerla.', 'Si alguien más administra tu página, pídele acceso desde hoy.'];

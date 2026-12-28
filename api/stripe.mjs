@@ -36,7 +36,7 @@ export async function POST(req) {
     if (t) await enviar(email, taller(corto, t), `taller/${x.id}`);
     if (k) await enviar(email, alumno(corto, k), `alumno/${x.id}`);
     await avisar(`Venta: ${nombre || email}, $${(x.amount_total / 100).toLocaleString('es-MX')}`, [['Compra', [t && `taller del ${DIAS[t]}`, k && CURSOS[k].que].filter(Boolean).join(' + ')], ['Nombre', nombre], ['Correo', email], ['Teléfono', x.customer_details?.phone], ['Página', campo('pagina')], ['Factura', campo('factura')], ['Pago', `$${x.amount_total / 100} ${String(x.currency).toUpperCase()}`]], email, `aviso-venta/${x.id}`);
-    if (t) for (const m of seguimiento(corto, t)) await enviar(email, m, `${m.clave}/${x.id}`, { scheduled_at: new Date(m.cuando).toISOString() });
+    if (t) for (const m of seguimiento(corto, t, !k)) await enviar(email, m, `${m.clave}/${x.id}`, { scheduled_at: new Date(m.cuando).toISOString() });
     return new Response('ok');
   } catch (e) { console.error('stripe', e.message); return new Response('Reintentar', { status: 500 }); }
 }
