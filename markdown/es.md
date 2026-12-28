@@ -8,7 +8,7 @@ Alexis Soubran · Estrategia y crecimiento
 
 Encuentro dónde se te va el dinero, lo corrijo con tu equipo y lo mido contra lo que de verdad vendiste. Trabajo con marcas que ya están en México y con las que vienen llegando.
 
-[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/es/#cursos)
+[Agendar llamada gratis ↗](https://calendly.com/alexis-soubran/contact)[Cursos en vivo ↓](https://alexisoubran.com/es/#cursos)
 
 Diagnóstico de 30 minutos, gratis. Sales con las tres cosas que arreglaría primero.
 
@@ -383,7 +383,7 @@ Performance y growth marketing · Ciclo de vida del cliente
 
 GBM
 
-[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO en México ↗](https://alexisoubran.com/es/fractional-cmo-mexico/)
+[Agendar llamada gratis ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO en México ↗](https://alexisoubran.com/es/fractional-cmo-mexico/)
 
 Cómo trabajamos
 
@@ -519,7 +519,7 @@ Hablemos
 
 Trae tu mercado, tu meta de ventas y lo que hoy no puedes medir. En 30 minutos, sin costo, te digo las tres cosas que arreglaría primero.
 
-[Agendar diagnóstico gratis ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Agendar llamada gratis ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 Para CMOs, directores de país y líderes de crecimiento en México y LATAM.
 

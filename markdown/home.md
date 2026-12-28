@@ -8,7 +8,7 @@ Alexis Soubran · Strategy & growth leadership
 
 Paying for marketing and still guessing what sells? I find where the money leaks, fix it with your team and measure it against real sales.
 
-[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
+[Book a free call ↗](https://calendly.com/alexis-soubran/contact)[Explore the work](https://alexisoubran.com/#systems)
 
 Free 30-minute diagnostic. You leave with the three things I’d fix first.
 
@@ -319,7 +319,7 @@ GBM
 
 Quotes translated from Spanish.
 
-[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
+[Book a free call ↗](https://calendly.com/alexis-soubran/contact)[Fractional CMO in Mexico ↗](https://alexisoubran.com/fractional-cmo-mexico/)
 
 Engagements
 
@@ -455,7 +455,7 @@ Let's talk
 
 Bring your market, commercial target and current measurement gaps. In 30 minutes, free of charge, I’ll tell you the three things I’d fix first.
 
-[Book a free diagnostic ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
+[Book a free call ↗](https://calendly.com/alexis-soubran/contact)[WhatsApp · 55 3901 3827](https://wa.me/525539013827)[alexis@minimalist.mx](mailto:alexis@minimalist.mx)
 
 For CMOs, country managers and growth leads entering or scaling in Mexico + LATAM.
 
