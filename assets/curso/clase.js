@@ -4,6 +4,7 @@
   const get = k => { try { return sessionStorage.getItem(k); } catch (e) { return null; } }, put = (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) { /* sin almacenamiento */ } };
   const q = new URLSearchParams(location.search), utm = ['utm_source', 'utm_campaign', 'utm_content'].map(k => q.get(k)).filter(Boolean).join(' / ').slice(0, 200);
   if (utm) put('origen', utm);
+  const PROPIO = q.has('prueba');
   const f = document.getElementById('registro');
   if (f) {
     f.elements.origen.value = get('origen') || 'directo';
@@ -11,6 +12,11 @@
     f.addEventListener('submit', async e => {
       e.preventDefault(); const b = f.querySelector('button'), err = f.querySelector('.err'), t = b.textContent; b.disabled = true; b.textContent = 'Guardando tu lugar…'; err.hidden = true;
       try {
+        /* Registro propio; si no responde, sale por FormSubmit como respaldo */
+        if (PROPIO) {
+          const n = await fetch('/api/registro', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(f))) }).then(x => x.json()).catch(() => ({}));
+          if (n.success === true) { put('registro', '1'); location.href = '/clase-gratis/gracias/'; return; }
+        }
         const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) }), j = await r.json();
         if (!r.ok || String(j.success) !== 'true') throw 0;
         put('registro', '1'); location.href = '/clase-gratis/gracias/';
