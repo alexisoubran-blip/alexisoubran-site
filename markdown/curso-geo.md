@@ -248,7 +248,7 @@ Constancia de participación
 
 Tu nombre
 
-Que ChatGPT te recomiende. Curso en vivo de 6 horas, febrero de 2027.
+Que ChatGPT te recomiende. Curso en vivo de 6 horas, enero de 2027.
 
 Alexis SoubranFolio de ejemplo
 
