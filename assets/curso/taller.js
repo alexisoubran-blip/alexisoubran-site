@@ -18,7 +18,11 @@
       const m = Math.max(0, Math.floor((FIN - n) / 60000)), dd = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), u = (x, t) => `${x} ${t}${x === 1 ? '' : 's'}`;
       $('t-c').textContent = `El precio de $280 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
     };
-    [...R, ...C].forEach(i => i.addEventListener('change', pon)); reloj(); setInterval(reloj, 30000);
+    [...R, ...C].forEach(i => i.addEventListener('change', pon)); 
+    const mide = (event, value) => (window.dataLayer = window.dataLayer || []).push({ event, currency: 'MXN', value });
+    R.forEach(i => i.addEventListener('change', () => mide('taller_fecha_' + i.value, total)));
+    C.forEach(i => i.addEventListener('change', () => mide(`taller_${i.checked ? 'agrega' : 'quita'}_${i.value === 'm' ? 'medicion' : 'geo'}`, total)));
+    reloj(); setInterval(reloj, 30000);
     p.addEventListener('click', () => (window.dataLayer = window.dataLayer || []).push({ event: 'begin_checkout', currency: 'MXN', value: total, curso: 'taller' + ({ m: '+medicion', g: '+geo', mg: '+paquete' }[item] || '') }));
   }
   const q = new URLSearchParams(location.search), d = q.get('dia'), c = q.get('c') || '';
