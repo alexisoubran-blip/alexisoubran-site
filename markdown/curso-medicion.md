@@ -8,11 +8,25 @@ Curso en vivo: 7, 12 y 14 de enero de 2027
 
 Para negocios que ya pagan anuncios y no saben cuál les trae las ventas. En 3 clases lo mides con Tag Manager y analítica, y usas IA para mejorar.
 
+Trabajamos con
+
+- Tag Manager
+
+- Analytics (GA4)
+
+- Google Ads
+
+- Meta Ads
+
+- Google Sheets
+
+- Claude
+
 [Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/curso-medicion/#quien)
 
 [Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)[Calcular mi costo por cliente](https://alexisoubran.com/curso-medicion/#prueba)
 
-$1,990 MXN con IVA hasta el 5 de enero. Después, $2,990.$2,990 MXN con IVA.
+$1,990 MXN con IVA. Desde el 6 de enero, $2,990 MXN.$2,990 MXN con IVA.
 
 Lo que ves hoyLo que te vendió
 
@@ -87,6 +101,12 @@ Pagaste por llevarlos hasta ahí. Si no sabes en qué campo se cansan, no lo pue
 ### Subes la campaña equivocada
 
 La que trae más formularios no siempre es la que trae a los que compran.
+
+-
+
+### Tu jefe pregunta qué anuncio vendió
+
+Y tú pasas la tarde pegando números de tres plataformas que no coinciden. En el curso armas una sola tabla para contestarle.
 
 -
 
@@ -218,7 +238,7 @@ Te llevasTu lista de cambios al formulario y tu tabla de costo por cliente.
 
 ## ¿No tienes página? La hacemos antes.
 
-En la clase gratis la armamos en una hora, con Claude, GitHub y Vercel. Si no puedes entrar, tu lugar en el curso incluye la grabación.
+En el taller de $150 MXN la armamos en una hora, con Claude, GitHub y Vercel. Si compras el curso, la grabación ya viene incluida.
 
 -
 
@@ -238,7 +258,7 @@ Sencilla, clara y pensada para el celular. Le pides cambios escribiendo, sin pro
 
 Queda en internet y lista para medirla. Los planes gratis son para páginas personales; para la de tu negocio, revisa el de paga.
 
-[Ir a la clase gratis](https://alexisoubran.com/clase-gratis/)
+[Ver el taller](https://alexisoubran.com/taller-pagina-web/)
 
 Alexis Soubran con micrófono en el escenario de Merca2.0
 
@@ -318,7 +338,7 @@ Entrevistas, clases y artículos que puedes revisar en su fuente original.
 
 - Instrucciones para usar IA en cada paso, listas para copiar
 
-- La grabación de la clase para hacer tu página con Claude
+- La grabación del taller para hacer tu página, que cuesta $150 MXN
 
 - Las grabaciones de las 3 clases
 
@@ -330,17 +350,21 @@ Empezamos el jueves 7 de enero, 7:00 pm
 
 $1,990$2,990MXN
 
-Precio de preventa hasta el 5 de enero. Desde el 6 de enero cuesta $2,990. Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
+Si pagas hoy$1,990 MXN
 
-[Pagar con tarjeta, $1,990](https://buy.stripe.com/28E14o2q2dBc8xLf6P7N603)[Pagar con tarjeta, $2,990](https://buy.stripe.com/00wbJ2c0CeFgbJX7En7N604)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%207%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
+Desde el 6 de enero$2,990 MXN
+
+Ya incluye IVA. Es un solo pago, y con eso queda tu lugar.
+
+[Pagar $1,990 MXN con tarjeta](https://buy.stripe.com/28E14o2q2dBc8xLf6P7N603)[Pagar $2,990 MXN con tarjeta](https://buy.stripe.com/00wbJ2c0CeFgbJX7En7N604)[Prefiero pagar por transferencia](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20apartar%20mi%20lugar%20en%20el%20curso%20de%20medici%C3%B3n%20del%207%20de%20enero.%20Prefiero%20pagar%20por%20transferencia.%20Mi%20negocio%20es%3A%20)
 
 Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme antes del martes 12 de enero a las 7:00 pm y te devuelvo todo tu dinero.
 
 Al pagar aceptas los [términos de servicio](https://alexisoubran.com/terminos/).
 
-### Llévate los dos cursos por $2,990
+### Llévate los dos cursos por $2,990 MXN
 
-Medición y ChatGPT, 6 clases en vivo. Por separado, en preventa, son $3,980. Hasta el 5 de enero, con IVA incluido.
+Medición y ChatGPT, 6 clases en vivo. Por separado cuestan $3,980 MXN en preventa: ahorras $990. Este paquete se vende hasta el 5 de enero.
 
 [Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 
@@ -350,7 +374,7 @@ Tus clientes llenan un formulario, agendan una cita o compran en tu tienda en l�
 
 ### No te sirve si solo vendes por mensajes
 
-Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la hacemos en la [clase gratis](https://alexisoubran.com/clase-gratis/). Si ya tienes y no sabes si se le puede pegar código, mándame la liga antes de pagar.
+Trabajamos sobre una página con formulario, citas o compras. Si no tienes, la hacemos en el [taller de página web](https://alexisoubran.com/taller-pagina-web/). Si ya tienes y no sabes si se le puede pegar código, mándame la liga antes de pagar.
 
 ## Aquí respondo tus dudas
 
@@ -404,6 +428,6 @@ Empezamos el jueves 7 de enero, a las 7:00 pm. Son 50 lugares.
 
 ¿Tienes dudas? Escríbeme y te digo con honestidad si te sirve.
 
-Empieza el 7 de enero. $1,990 MXNhasta el 5 de enero$2,990 MXN[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
+Empieza el 7 de enero. $1,990 MXNdesde el 6 de enero, $2,990 MXN$2,990 MXN[Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
 [WhatsApp](https://wa.me/525539013827)

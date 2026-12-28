@@ -24,9 +24,7 @@ Alexis Rivera Soubran, known as Alexis Soubran, in Mexico City, Mexico. For anyt
 
 WhenWhat
 
-You register for a free classYour name, email, website if you share it, your ad spend if you answer, and the ad or link that brought you.
-
-You buy a courseYour name, email, whether you need an invoice, and your payment details: amount, date and status.
+You buy a workshop or courseYour name, email, whether you need an invoice, and your payment details: amount, date and status.
 
 You ask for an invoiceThe details in your Mexican tax certificate and the invoice use code.
 
@@ -69,8 +67,6 @@ ServicePurpose
 StripeCard payments and fraud prevention.
 
 ResendStoring your registration and sending you emails.
-
-FormSubmitReceiving your registration if the above fails.
 
 GoogleEmail, and site measurement with Tag Manager and Analytics.
 

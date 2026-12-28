@@ -256,7 +256,7 @@ Accesos o reportes de lo que vamos a revisar, y que vengan las personas que toma
 
 Sí. Factura para la empresa y constancia con folio para cada participante. La constancia la emito yo; no es un título oficial.
 
-[¿Es solo para ti?Hay cursos en vivo y una clase gratis para hacer tu página web.Ver los cursos](https://alexisoubran.com/cursos/)
+[¿Es solo para ti?Hay cursos en vivo y un taller para hacer tu página web.Ver los cursos](https://alexisoubran.com/cursos/)
 
 ## Un equipo que sabe qué vende.
 

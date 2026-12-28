@@ -20,7 +20,7 @@ En corto
 
 Con Alexis Rivera Soubran, conocido como Alexis Soubran, en Ciudad de México, México. Para dudas, aclaraciones o quejas, escribe a [alexis@minimalist.mx](mailto:alexis@minimalist.mx) o por [WhatsApp al 55 3901 3827](https://wa.me/525539013827).
 
-Al comprar un curso o registrarte a una clase aceptas estas condiciones. Para comprar necesitas ser mayor de edad.
+Al comprar un taller o un curso aceptas estas condiciones. Para comprar necesitas ser mayor de edad.
 
 ## Cursos en vivo
 
@@ -28,11 +28,11 @@ El temario, las fechas, el horario, el precio y lo que incluye cada curso están
 
 CursoClasesPrecio con IVA
 
-[Medición con IA](https://alexisoubran.com/curso-medicion/)7, 12 y 14 de enero de 2027, de 7:00 a 9:00 pm$1,990 hasta el 5 de enero; después, $2,990
+[Medición con IA](https://alexisoubran.com/curso-medicion/)7, 12 y 14 de enero de 2027, de 7:00 a 9:00 pm$1,990 MXN hasta el 5 de enero; $2,990 MXN desde el 6
 
-[Que ChatGPT te recomiende](https://alexisoubran.com/curso-geo/)19, 21 y 26 de enero de 2027, de 7:00 a 9:00 pm$1,990 hasta el 12 de enero; después, $2,990
+[Que ChatGPT te recomiende](https://alexisoubran.com/curso-geo/)19, 21 y 26 de enero de 2027, de 7:00 a 9:00 pm$1,990 MXN hasta el 12 de enero; $2,990 MXN desde el 13
 
-Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 50 lugares, y se abre sin importar cuántos se inscriban. Hasta el 5 de enero puedes comprar los dos cursos juntos por $2,990. Necesitas internet y una computadora. Lo que gastes en anuncios o en herramientas de paga va por tu cuenta.
+Todos los horarios son de Ciudad de México. Cada grupo tiene máximo 50 lugares, y se abre sin importar cuántos se inscriban. Hasta el 5 de enero puedes comprar los dos cursos juntos por $2,990 MXN. Necesitas internet y una computadora. Lo que gastes en anuncios o en herramientas de paga va por tu cuenta.
 
 ## Pago y factura
 
@@ -76,9 +76,11 @@ Lo que muestres de tu negocio sigue siendo tuyo. No compartas en clase contrase�
 
 Se entrega con folio al terminar el trabajo que indica la página de cada curso. La emito yo; no es un título ni tiene validez oficial.
 
-## Clase gratis
+## Taller de página web
 
-No cuesta nada y no te obliga a comprar. Las cuentas que crees en Claude, GitHub y Vercel son tuyas, y cada servicio tiene sus propias condiciones y planes.
+Cuesta $150 MXN con IVA y se da el martes 29 de diciembre de 2026 y el martes 5 de enero de 2027, de 7:00 a 8:00 pm. Eliges una fecha al pagar. Si sigues el taller y no terminas con tu página publicada, escríbeme dentro de los 5 días siguientes y te devuelvo todo.
+
+Las cuentas que crees en Claude, GitHub y Vercel son tuyas, y cada servicio tiene sus propias condiciones y planes.
 
 ## Resultados
 

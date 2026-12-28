@@ -156,7 +156,7 @@ Este es mi curso en vivo. En 3 clases dejas midiendo tu propia página.
 
 $1,990$2,990MXN
 
-Hasta el 5 de enero. Después, $2,990. Ya incluye IVA.
+Desde el 6 de enero, $2,990 MXN. Ya incluye IVA.
 
 [Apartar mi lugar](https://alexisoubran.com/curso-medicion/#precio)
 
@@ -168,6 +168,6 @@ Garantía de la primera clase. Si la tomas y ves que no es para ti, escríbeme a
 
 Soy Alexis Soubran. Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica, y di Analítica Web en el diplomado de la Escuela de Mercadotecnia.
 
-Curso en vivo, 7 de enero. $1,990 MXNhasta el 5 de enero$2,990 MXN[Ver el curso](https://alexisoubran.com/curso-medicion/)
+Curso en vivo, 7 de enero. $1,990 MXNdesde el 6 de enero, $2,990 MXN$2,990 MXN[Ver el curso](https://alexisoubran.com/curso-medicion/)
 
 [WhatsApp](https://wa.me/525539013827)

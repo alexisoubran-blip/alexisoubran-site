@@ -97,7 +97,7 @@
   }).join('');
 
   const groups = es ? [
-    ['Aprende', [['Clase gratis', '/clase-gratis/'], ['Cursos en vivo', '/cursos/'], ['Workshops para empresas', '/workshops-empresas/'], ['Blog', '/blog/']]],
+    ['Aprende', [['Taller de página web', '/taller-pagina-web/'], ['Cursos en vivo', '/cursos/'], ['Workshops para empresas', '/workshops-empresas/'], ['Blog', '/blog/']]],
     ['Trabajemos juntos', [['Fractional CMO', '/es/fractional-cmo-mexico/'], ['Casos', '/es/casos/'], ['Cotizador GEO', '/cotizador-geo/'], ['Acerca de Alexis', '/es/acerca/'], ['English site', '/']]]
   ] : [
     ['Explore', [['Engagements', '/#what'], ['Selected work', '/work/'], ['Insights', '/insights/'], ['Fractional CMO', '/fractional-cmo-mexico/'], ['Sitio en español', '/es/']]],

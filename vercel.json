@@ -1,6 +1,20 @@
 {
   "routes": [
     {
+      "src": "/clase-gratis(/gracias|/entrar)?/?",
+      "status": 308,
+      "headers": {
+        "Location": "/taller-pagina-web$1/"
+      }
+    },
+    {
+      "src": "/clase-gratis/.*",
+      "status": 308,
+      "headers": {
+        "Location": "/taller-pagina-web/"
+      }
+    },
+    {
       "src": "/work/edenred(?:/.*)?",
       "status": 308,
       "headers": {
@@ -1392,7 +1406,7 @@
       }
     },
     {
-      "src": "(?:/clase\\-gratis/|/clase\\-gratis|/clase\\-gratis/index\\.html)",
+      "src": "(?:/taller\\-pagina\\-web/|/taller\\-pagina\\-web|/taller\\-pagina\\-web/index\\.html)",
       "headers": {
         "Vary": "Accept",
         "Vercel-CDN-Cache-Control": "no-store"
@@ -1400,7 +1414,7 @@
       "continue": true
     },
     {
-      "src": "(?:/clase\\-gratis/|/clase\\-gratis|/clase\\-gratis/index\\.html)",
+      "src": "(?:/taller\\-pagina\\-web/|/taller\\-pagina\\-web|/taller\\-pagina\\-web/index\\.html)",
       "has": [
         {
           "type": "header",
@@ -1408,7 +1422,7 @@
           "value": "(?:.*,[ \\t]*)?[Tt][Ee][Xx][Tt]/[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn](?![ \\t]*;[ \\t]*[qQ]=0(?:\\.0*)?[ \\t]*(?:,|$))(?:[ \\t]*;[^,]*)?[ \\t]*(?:,.*)?"
         }
       ],
-      "dest": "/markdown/clase-gratis.md",
+      "dest": "/markdown/taller-pagina-web.md",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8"
       }

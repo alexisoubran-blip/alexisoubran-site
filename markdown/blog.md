@@ -46,8 +46,8 @@ Caso real con datos de Temso: qué medimos, qué descubrimos sobre las fuentes q
 
 ## ¿Quieres saber qué te está vendiendo?
 
-Empieza con la clase gratis, o agenda una llamada para ver tu caso.
+Empieza con el taller de $150 MXN para hacer tu página, o agenda una llamada para ver tu caso.
 
-[Registrarme gratis](https://alexisoubran.com/clase-gratis/) [Agendar una llamada](https://calendly.com/alexis-soubran/contact)
+[Ver el taller](https://alexisoubran.com/taller-pagina-web/) [Agendar una llamada](https://calendly.com/alexis-soubran/contact)
 
 [WhatsApp](https://wa.me/525539013827)

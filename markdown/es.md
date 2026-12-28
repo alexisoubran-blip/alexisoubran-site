@@ -241,7 +241,7 @@ Tag Manager, analítica y medición con IA. Sabes qué anuncio te trae clientes.
 
 Cuándo7, 12 y 14 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN hasta el 5 de enero. Después, $2,990.
+Precio$1,990 MXN en preventa. Desde el 6 de enero, $2,990 MXN.
 
 Apartar mi lugar
 
@@ -249,7 +249,7 @@ Apartar mi lugar
 
 - [
 
-Gratis
+Empieza aquí
 
 ### Haz tu página web en una hora
 
@@ -257,11 +257,11 @@ La armamos en vivo con Claude, GitHub y Vercel, sin saber programar.
 
 Cuándo29 de diciembre o 5 de enero, 7:00 pm
 
-PrecioGratis
+Precio$150 MXN, con IVA
 
-Registrarme gratis
+Apartar mi lugar
 
-](https://alexisoubran.com/clase-gratis/)
+](https://alexisoubran.com/taller-pagina-web/)
 
 - [
 
@@ -273,7 +273,7 @@ Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
 
 Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN hasta el 12 de enero. Después, $2,990.
+Precio$1,990 MXN en preventa. Desde el 13 de enero, $2,990 MXN.
 
 Apartar mi lugar
 

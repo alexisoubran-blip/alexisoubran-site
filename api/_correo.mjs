@@ -1,8 +1,4 @@
 /* Correos y contactos (Resend). La clave vive en Vercel como RESEND_API_KEY. */
-import { createHmac, timingSafeEqual } from 'node:crypto';
-/* Pase firmado: solo quien acaba de registrarse puede completar sus datos */
-export const pase = email => createHmac('sha256', process.env.RESEND_API_KEY).update(`gasto:${email}`).digest('hex');
-export const paseOk = (email, p) => /^[0-9a-f]{64}$/.test(p || '') && timingSafeEqual(Buffer.from(pase(email), 'hex'), Buffer.from(p, 'hex'));
 export const DE = 'Alexis Soubran <hola@alexisoubran.com>', RESPONDE = 'alexisoubran@gmail.com';
 export const SEG = { registrados: 'aa552d33-e87a-4fa5-b523-df37ad61f760', alumnos: '0497fa8e-4988-4282-a5fa-efc77f8636c0' };
 const API = 'https://api.resend.com';
@@ -31,22 +27,21 @@ export function carta(bloques, pie) {
 export const plano = h => h.replace(/<title>.*?<\/title>/s, '').replace(/<a [^>]*href="([^"]*)"[^>]*>(.*?)<\/a>/gs, (_, u, t) => (t === u ? u : `${t}: ${u}`)).replace(/<li[^>]*>/g, '- ').replace(/<\/(p|li|ul|ol|table)>/g, '\n\n').replace(/<[^>]+>/g, '').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\n{3,}/g, '\n\n').trim();
 
 const PRIV = '<a href="https://alexisoubran.com/privacidad/" style="color:#5f5f66">Aviso de privacidad</a>';
-export const PIE_REGISTRO = `Te llega porque te registraste en alexisoubran.com. Si ya no quieres correos, responde "baja". ${PRIV}`;
-export const PIE_ALUMNO = `Te llega porque compraste el curso en alexisoubran.com. ${PRIV}`;
+export const PIE_ALUMNO = `Te llega por tu compra en alexisoubran.com. ${PRIV}`;
 export const PIE_LISTA = `Te llega porque te registraste o compraste en alexisoubran.com. <a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#5f5f66">Darme de baja</a>. ${PRIV}`;
 
-/* Fechas de la clase gratis; al pasar la primera, solo queda la segunda */
-export const DIAS = { '29 de diciembre': 'martes 29 de diciembre', '5 de enero': 'martes 5 de enero' };
-export const diaClase = (d, ahora = Date.now()) => (ahora > Date.parse('2026-12-29T20:00:00-06:00') || !DIAS[d] ? (ahora > Date.parse('2026-12-29T20:00:00-06:00') ? '5 de enero' : '29 de diciembre') : d);
+/* Taller de página web */
+export const DIAS = { taller29: 'martes 29 de diciembre', taller5: 'martes 5 de enero' };
 const A = (u, t) => `<a href="${u}" style="color:#c4083f">${t}</a>`;
-export const registro = (n, d) => ({ asunto: `Tu lugar para el ${DIAS[d]}`, html: carta([
-  `Hola ${esc(n)}, ya tienes lugar en la clase del ${DIAS[d]}, 7:00 pm, hora de CDMX. En una hora vas a tener tu página en internet.`,
-  'Ese día entras desde aquí:', { boton: 'Entrar a la clase', url: 'https://alexisoubran.com/clase-gratis/entrar/' },
+export const taller = (n, d) => ({ asunto: `Tu lugar para el ${DIAS[d]}`, html: carta([
+  `Hola ${esc(n)}, recibí tu pago. Ya tienes lugar en el taller del ${DIAS[d]}, 7:00 pm, hora de CDMX. En una hora vas a tener tu página en internet.`,
+  'Ese día entras desde aquí:', { boton: 'Entrar al taller', url: 'https://alexisoubran.com/taller-pagina-web/entrar/' },
   'Para no perder tiempo, crea antes estas tres cuentas gratis:',
   { ol: [A('https://claude.ai/', 'Claude') + ', para armar la página.', A('https://github.com/signup', 'GitHub') + ', para guardarla.', A('https://vercel.com/signup', 'Vercel') + ', para ponerla en internet. Entra con tu cuenta de GitHub.'] },
-  'Ten a la mano una foto tuya, tres líneas sobre lo que haces y las ligas que quieras mostrar.', 'Si algo no te deja crear una cuenta, respóndeme y lo vemos antes.', 'Alexis'], PIE_REGISTRO) });
+  'Ten a la mano una foto tuya o de tu negocio, tres líneas sobre lo que haces y las ligas que quieras mostrar.', 'Si algo no te deja crear una cuenta, respóndeme y lo vemos antes.',
+  '¿Necesitas factura? Mándame tu constancia de situación fiscal y el uso de CFDI.', 'Alexis'], PIE_ALUMNO) });
 
-const PAG = ['Respóndeme con la liga de tu página. Si no tienes, entra a la ' + A('https://alexisoubran.com/clase-gratis/', 'clase gratis') + ' o te mando la grabación para hacerla.', 'Si alguien más administra tu página, pídele acceso desde hoy.'];
+const PAG = ['Respóndeme con la liga de tu página. Si no tienes, te mando la grabación del taller para hacerla.', 'Si alguien más administra tu página, pídele acceso desde hoy.'];
 export const CURSOS = {
   medicion: { que: 'Medición con IA', clases: 'jueves 7, martes 12 y jueves 14 de enero', ics: 'curso-medicion', n: 3, ol: PAG, limite: 'martes 12 de enero' },
   geo: { que: 'Que ChatGPT te recomiende', clases: 'martes 19, jueves 21 y martes 26 de enero', ics: 'curso-geo', n: 3, ol: ['Respóndeme con la liga de tu página, qué servicio vendes y en qué ciudad.', 'Pregúntale a ChatGPT a quién recomienda para lo que vendes, y guarda la respuesta.'], limite: 'jueves 21 de enero' },
@@ -73,4 +68,3 @@ export async function contacto(email, nombre, propiedades) {
 }
 export const agregar = (email, s) => api('POST', `/contacts/${encodeURIComponent(email)}/segments/${s}`);
 export const quitar = (email, s) => api('DELETE', `/contacts/${encodeURIComponent(email)}/segments/${s}`).catch(e => { if (e.status !== 404) throw e; });
-export const enSegmento = async (email, s) => { const r = await api('GET', `/contacts/${encodeURIComponent(email)}/segments`).catch(e => { if (e.status === 404) return { data: [] }; throw e; }); return (r.data || []).some(x => x.id === s); };

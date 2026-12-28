@@ -8,7 +8,7 @@ Que la IA te recomiende, saber qué anuncio vende y no perder los leads que ya p
 
 - [
 
-Gratis
+Empieza aquí
 
 ## Haz tu página web en una hora
 
@@ -16,11 +16,11 @@ La armamos en vivo con Claude, GitHub y Vercel, sin saber programar.
 
 Cuándo29 de diciembre o 5 de enero, 7:00 pm
 
-PrecioGratis
+Precio$150 MXN, con IVA
 
-Registrarme gratis
+Apartar mi lugar
 
-](https://alexisoubran.com/clase-gratis/)
+](https://alexisoubran.com/taller-pagina-web/)
 
 - [
 
@@ -32,7 +32,7 @@ Tag Manager, analítica y medición con IA. Sabes qué anuncio te trae clientes.
 
 Cuándo7, 12 y 14 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN hasta el 5 de enero. Después, $2,990.
+Precio$1,990 MXN en preventa. Desde el 6 de enero, $2,990 MXN.
 
 Apartar mi lugar
 
@@ -48,7 +48,7 @@ Sales con un plan para que la IA encuentre, entienda y nombre a tu negocio.
 
 Cuándo19, 21 y 26 de enero, 7:00 a 9:00 pm
 
-Precio$1,990 MXN hasta el 12 de enero. Después, $2,990.
+Precio$1,990 MXN en preventa. Desde el 13 de enero, $2,990 MXN.
 
 Apartar mi lugar
 
@@ -70,9 +70,9 @@ Avísame cuando abra
 
 ](https://alexisoubran.com/curso-leads/)
 
-### Llévate los dos cursos por $2,990
+### Llévate los dos cursos por $2,990 MXN
 
-Medición y ChatGPT, 6 clases en vivo. Por separado, en preventa, son $3,980. Hasta el 5 de enero, con IVA incluido.
+Medición y ChatGPT, 6 clases en vivo. Por separado cuestan $3,980 MXN en preventa: ahorras $990. Este paquete se vende hasta el 5 de enero.
 
 [Pagar los dos, $2,990](https://buy.stripe.com/7sY14o4yaeFg15j4sb7N607)
 

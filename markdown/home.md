@@ -229,7 +229,7 @@ Courses and workshops
 
 I teach live, in Spanish, using your own campaigns, reports and leads.
 
-[Workshops for companiesMeasurement, leads and sales, AI and e-commerce. On site or online.See workshops (in Spanish)](https://alexisoubran.com/workshops-empresas/)[Live coursesSmall groups of up to 20 people, starting with a free class.See courses (in Spanish)](https://alexisoubran.com/cursos/)
+[Workshops for companiesMeasurement, leads and sales, AI and e-commerce. On site or online.See workshops (in Spanish)](https://alexisoubran.com/workshops-empresas/)[Live coursesLive groups of up to 50 people, starting with a one-hour website workshop.See courses (in Spanish)](https://alexisoubran.com/cursos/)
 
 Media, schools and events that have featured Alexis
 

@@ -24,9 +24,7 @@ Alexis Rivera Soubran, conocido como Alexis Soubran, en Ciudad de México, Méxi
 
 CuándoQué datos
 
-Te registras a una clase gratisTu nombre, tu correo, tu página si la dejas, cuánto inviertes en anuncios si lo contestas, y el anuncio o la liga por la que llegaste.
-
-Compras un cursoTu nombre, tu correo, si necesitas factura y los datos de tu pago: monto, fecha y estado.
+Compras un taller o un cursoTu nombre, tu correo, si necesitas factura y los datos de tu pago: monto, fecha y estado.
 
 Pides facturaLos datos de tu constancia de situación fiscal y el uso de CFDI.
 
@@ -69,8 +67,6 @@ ServicioPara qué
 StripeCobrar con tarjeta y prevenir fraudes.
 
 ResendGuardar tu registro y mandarte los correos.
-
-FormSubmitRecibir tu registro si lo anterior falla.
 
 GoogleCorreo, y medición del sitio con Tag Manager y Analytics.
 

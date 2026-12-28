@@ -1,0 +1,171 @@
+Source: https://alexisoubran.com/taller-pagina-web/
+
+[Ir al contenido](https://alexisoubran.com/taller-pagina-web/#main)
+
+Taller en vivo, 7:00 pm, hora de CDMX
+
+# Haz tu página web en una hora.
+
+Para tu negocio, tu consultorio o tu trabajo. La armamos juntos, sin saber programar, y sales con una liga que ya puedes mandar.
+
+La hacemos con
+
+- Claude
+
+- GitHub
+
+- Vercel
+
+[Lo da Alexis SoubranCEO de Minimalist, agencia Google Premier, Meta y TikTok Partner](https://alexisoubran.com/taller-pagina-web/#quien)
+
+## Aparta tu lugar
+
+$150 MXNUn solo pago, con IVA
+
+Mandarla a hacer$3,000 a $10,000 MXN
+
+Hacerla en el taller$150 MXN
+
+¿Qué día puedes?Martes 29de diciembreMartes 5de enero [Pagar $150 MXN con tarjeta](https://buy.stripe.com/5kQ8wQ9Su1Su3drcYH7N608)[Pagar $150 MXN con tarjeta](https://buy.stripe.com/eVqcN6e8Kbt45lz2k37N609)
+
+Sales con tu página o te devuelvo tus $150. Si sigues el taller y no queda publicada, me escribes y listo.
+
+Precio de mandarla a hacer: página sencilla con un freelancer, según [GoDaddy](https://www.godaddy.com/resources/latam/clientes/cuanto-cuesta-una-pagina-web-mexico). Al pagar aceptas los [términos](https://alexisoubran.com/terminos/) y el [aviso de privacidad](https://alexisoubran.com/privacidad/). ¿Prefieres transferir? [Escríbeme](https://wa.me/525539013827?text=Hola%20Alexis%2C%20quiero%20entrar%20al%20taller%20de%20p%C3%A1gina%20web%20del%2029%20de%20diciembre%20o%205%20de%20enero.%20Prefiero%20transferir.).
+
+## Le cuentas a Claude quién eres.
+
+Qué haces, qué quieres mostrar y cómo quieres que se vea. Con eso te arma la primera versión.
+
+## La guardas en GitHub.
+
+Es donde viven los archivos de tu página. Así la puedes cambiar cuando quieras, y sigue siendo tuya.
+
+## Y Vercel la pone en internet.
+
+Sales del taller con una liga que ya puedes mandar.
+
+Marcas con las que he trabajado
+
+SharkNinja  Nintendo  Bitso  Edenred  GBM  Zeekr
+
+Google Premier PartnerMinimalist, la agencia que dirijo
+
+Meta Business PartnerMinimalist, la agencia que dirijo
+
+TikTok Marketing PartnerMinimalist, la agencia que dirijo
+
+Medios, escuelas y eventos donde he participado
+
+- [ Marketing4eCommerce ](https://marketing4ecommerce.mx/alexis-soubran-marketing-sistema-ingresos/)
+
+- [ Merca2.0 ](https://www.merca20.com/cnmd-2024-performance-produccion-e-influencers-integrado/)
+
+- [Emprendedor](https://emprendedor.com/elevator-pitch-5-pasos-para-vender-tu-idea-en-menos-de-60-segundos-un-minuto/)
+
+- [ ASEM, Emprendedores de México ](https://asem.mx/entrevistas_asem/alexis-soubran/)
+
+- [ Tulum Innovation Fest ](https://www.tuluminnovationfest.com/alexis-soubran-tif-cmo)
+
+- [ Escuela de Mercadotecnia ](https://escuelademercadotecnia.org/profesoresedem/)
+
+- [ YouScan ](https://youscan.io/es/blog/mundial-2026-en-mexico/)
+
+- [ Cultura Colectiva ](https://culturacolectiva.com/noticias/tecnologia/diplomado-de-edem-para-crear-videos-cortos/)
+
+- [ Influencer Magazine UK ](https://influencermagazine.uk/2026/05/meet-alexis-soubran-the-mexico-city-marketing-strategist-global-brands-are-calling-first-when-they-enter-latin-america/)
+
+## ¿Por qué necesitas una página si ya tienes redes?
+
+Porque alguien quiere contratarte y no sabe dónde ver qué haces, cuánto cuesta y cómo pedírtelo.
+
+-
+
+### Emprendes y vendes por Instagram
+
+Contestas lo mismo todo el día: qué vendes, cuánto cuesta, dónde estás. Tu página lo explica por ti y manda a quien ya quiere comprar.
+
+-
+
+### Tienes una pyme y te cotizaron miles de pesos
+
+Y cada cambio se cobra o se espera. Aquí la haces tú, y cuando cambie un precio lo corriges en minutos.
+
+-
+
+### Haces marketing y dependes de sistemas
+
+La campaña está lista y la landing no. Aprende a publicar una el mismo día, sin esperar turno.
+
+-
+
+### Trabajas por tu cuenta y mandas un PDF
+
+Con una liga pueden ver tu trabajo desde el celular y escribirte ahí mismo.
+
+## Qué te llevas por $150
+
+-
+
+### Tu página publicada
+
+Una sola página con lo que haces, tu foto, tus ligas y un botón para contactarte.
+
+-
+
+### Las instrucciones para Claude
+
+Listas para copiar. Te sirven para hacer otra página o cambiar esta.
+
+-
+
+### La grabación
+
+Por si te atoras en un paso o quieres repetirlo con calma.
+
+[Apartar mi lugar, $150 MXN](https://alexisoubran.com/taller-pagina-web/#lugar)
+
+Alexis Soubran con micrófono en el escenario de Merca2.0
+
+## Hola, soy Alexis Soubran.
+
+Dirijo Minimalist, una agencia que es Google Premier Partner, Meta Business Partner y TikTok Marketing Partner. Llevo más de 10 años haciendo crecer marcas en México y Latinoamérica.
+
+Doy clases en la [Escuela de Mercadotecnia](https://escuelademercadotecnia.org/profesoresedem/), en Colectivo 23 y en Kätedra, y escribí [Oops, I Bought It](https://alexisoubran.com/book/).
+
+El taller lo doy yo, en vivo. Este sitio está hecho con Claude, GitHub y Vercel, y te enseño los mismos pasos.
+
+## Aquí respondo tus dudas
+
+¿Qué necesito?
+
+Una computadora y tres cuentas gratis: Claude, GitHub y Vercel. Al pagar te paso las ligas para crearlas antes del taller.
+
+¿Necesito saber programar?
+
+No. Tú escribes lo que quieres y Claude arma la página. Yo te digo qué pedirle y dónde dar clic.
+
+¿Tengo que pagar algo más?
+
+Si es tu página personal, puedes usar el plan gratis de Vercel. Ese plan no permite uso comercial: si la página es de tu negocio, necesitas el de paga, o la alternativa gratuita que también te enseño. Tu propio dominio se paga aparte.
+
+¿Y si no puedo entrar ese día?
+
+Te queda la grabación. También puedes elegir la otra fecha: el taller del 5 de enero es el mismo que el del 29 de diciembre.
+
+¿Y si no me sale?
+
+Me dices en el taller y lo resolvemos. Si seguiste los pasos y tu página no quedó publicada, te devuelvo tus $150 MXN.
+
+¿Dan factura?
+
+Sí. Después de pagar, mándame tu constancia de situación fiscal y el uso de CFDI.
+
+## Sal con tu página en internet.
+
+$150 MXN, con IVA. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de CDMX.
+
+[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
+
+$150 MXN29 de diciembre o 5 de enero[Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/#lugar)
+
+[WhatsApp](https://wa.me/525539013827)

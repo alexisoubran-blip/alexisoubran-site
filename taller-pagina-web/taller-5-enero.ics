@@ -4,14 +4,14 @@ PRODID:-//Alexis Soubran//Clase gratis//ES
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:clase-web-20261229@alexisoubran.com
+UID:clase-web-20270105@alexisoubran.com
 SEQUENCE:2
 DTSTAMP:20261228T030000Z
-DTSTART:20261230T010000Z
-DTEND:20261230T020000Z
-SUMMARY:Clase gratis: haz tu página web en una hora
+DTSTART:20270106T010000Z
+DTEND:20270106T020000Z
+SUMMARY:Taller: haz tu página web en una hora
 DESCRIPTION:Con Alexis Soubran. Entra aquí:
-  https://alexisoubran.com/clase-gratis/entrar/
+  https://alexisoubran.com/taller-pagina-web/entrar/
 BEGIN:VALARM
 TRIGGER:-PT1H
 ACTION:DISPLAY
