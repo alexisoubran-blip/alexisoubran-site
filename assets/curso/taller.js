@@ -16,7 +16,7 @@
       document.querySelectorAll('[data-antes]').forEach(e => { e.hidden = subio; }); document.querySelectorAll('[data-desp]').forEach(e => { e.hidden = !subio; });
       b.querySelectorAll('[data-pasa]').forEach(l => { if (n > new Date(l.dataset.pasa)) { l.hidden = true; l.querySelector('input').disabled = true; R[1].checked = true; } });
       const m = Math.max(0, Math.floor((FIN - n) / 60000)), dd = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), u = (x, t) => `${x} ${t}${x === 1 ? '' : 's'}`;
-      $('t-c').textContent = `El precio de $280 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
+      if ($('t-c')) $('t-c').textContent = `El precio de $280 termina en ${dd ? u(dd, 'día') + (h ? ` y ${u(h, 'hora')}` : '') : `${u(h, 'hora')} y ${m % 60} min`}.`; pon();
     };
     [...R, ...C].forEach(i => i.addEventListener('change', pon)); 
     const mide = (event, value) => (window.dataLayer = window.dataLayer || []).push({ event, currency: 'MXN', value });

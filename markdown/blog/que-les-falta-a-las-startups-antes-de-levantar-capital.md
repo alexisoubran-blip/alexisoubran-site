@@ -144,7 +144,7 @@ Alexis Soubran es CEO y Partner de Minimalist Agency (Google Premier Partner, Me
 
 ## Taller: haz tu página web en una hora
 
-En vivo, con Claude, GitHub y Vercel. Martes 29 de diciembre o martes 5 de enero, 7:00 pm, hora de la Ciudad de México.
+En vivo, con Claude, GitHub y Vercel. Martes 5 de enero, 7:00 pm, hora de la Ciudad de México.
 
 [Apartar mi lugar](https://alexisoubran.com/taller-pagina-web/)
 

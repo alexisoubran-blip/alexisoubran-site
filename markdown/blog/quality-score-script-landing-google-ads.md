@@ -162,10 +162,10 @@ Alexis Soubran dando un taller en vivo
 
 ## Haz tu propia landing en una hora
 
-Taller en vivo con Claude, GitHub y Vercel, sin programar. Martes 29 de diciembre o 5 de enero, 7:00 pm. $280 MXN hasta el 29 y $380 desde el 30.
+Taller en vivo con Claude, GitHub y Vercel, sin programar. Martes 5 de enero, 7:00 pm. $380 MXN.
 
 [Ver el taller](https://alexisoubran.com/taller-pagina-web/)
 
-¿Nadie te cambia la landing?Hazla tú en una hora. Martes 29, 7 pm, $280.
+¿Nadie te cambia la landing?Hazla tú en una hora. Martes 5 de enero, 7 pm, $380.
 
 [Ver el taller](https://alexisoubran.com/taller-pagina-web/)×    [WhatsApp](https://wa.me/525539013827)

@@ -255,9 +255,9 @@ Empieza aquí
 
 La armamos en vivo con Claude, GitHub y Vercel, sin saber programar.
 
-Cuándo29 de diciembre o 5 de enero, 7:00 pm
+CuándoMartes 5 de enero, 7:00 pm
 
-Precio$280 MXN (aprox. $15 USD). Desde el 30 de diciembre, $380 MXN (aprox. $20 USD).
+Precio$380 MXN (aprox. $20 USD).
 
 Apartar mi lugar
 
